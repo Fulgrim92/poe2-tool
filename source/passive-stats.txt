@@ -1,0 +1,1703 @@
+52|Excess Life Recovery from Regeneration is applied to Energy Shield Energy Shield does not Recharge
+71|4% reduced Skill Effect Duration|8% increased Physical Damage
+94|15% increased Mana Regeneration Rate|Recover 2% of maximum Mana on Kill
+95|Minions deal 10% increased Damage
+116|18% increased maximum Energy Shield|12% increased Mana Regeneration Rate|6% increased Intelligence
+143|13% increased Fire Damage|13% increased Chaos Damage|Remove Ignite on you when you use a Mana Flask
+229|Minions have 6% increased maximum Life|Minions deal 6% increased Damage
+270|Inherent loss of Rage is 15% slower
+290|12% increased Fire Damage
+296|Damage Penetrates 3% of Enemy Elemental Resistances
+327|12% increased Evasion Rating|12% increased maximum Energy Shield
+338|Invocated skills have 30% increased Maximum Energy
+344
+419|10% increased Magnitude of Non-Damaging Ailments you inflict
+440|5% increased Block chance
+483|2% chance that if you would gain Endurance Charges, you instead gain up to maximum Endurance Charges
+517|Add 8% of maximum Energy Shield to your Stun Threshold|Add 8% of maximum Energy Shield to your Ailment Threshold
+535|15% increased Damage with Ambushing Skills
+541|15% increased Energy Shield Recharge Rate while Shapeshifted
+558|12% increased Fire Damage
+589|Gain 1 Rage on Melee Hit
+630|15% increased Critical Damage Bonus
+683|30% increased Mana Recovery from Flasks|10% increased Spell Damage if you have consumed an Elemental Infusion Recently
+703|Add 12% of maximum Energy Shield to your Stun Threshold
+752|Minions deal 6% increased Damage|6% increased Minion Duration
+829|25% increased Minion Duration
+858|13% increased Chaos Damage
+869|12% increased Armour|4% faster start of Energy Shield Recharge
+904|8% increased Mana Regeneration Rate|8% increased effect of Arcane Surge on you
+968|6% increased Fire Damage|5% increased Area of Effect
+1022|12% increased damage with Shades
+1040|12% increased Fire Damage
+1091|10% reduced Effect of Chill on you
+1104|20% chance when you gain a Power Charge to gain an additional Power Charge
+1130|10% increased Damage with Flails
+1143|15% increased Critical Spell Damage Bonus
+1144|8% increased Accuracy Rating
+1151|15% increased Freeze Buildup
+1207|+5 to any Attribute
+1218|Minions have 10% increased maximum Life
+1420|20% increased Attack Area Damage|10% increased Area of Effect for Attacks
+1433|+5 to any Attribute
+1447|Minions deal 10% increased Damage
+1459|16% increased Mana Regeneration Rate while stationary
+1468|10% increased Mana Regeneration Rate
+1506|10% chance to create an additional Remnant|Remnants can be collected from 50% further away
+1543|3% increased Cast Speed
+1546|3% increased Movement Speed|25% increased Armour|25% increased maximum Energy Shield
+1603|15% of Elemental Damage taken Recouped as Energy Shield
+1628|17% increased Stun Threshold
+1700|10% increased Cold Damage
+1755|8% increased Spell Damage
+1823|20% increased Light Radius|70% increased Energy Shield from Equipped Helmet
+1826|+5 to any Attribute
+1869|15% increased Freeze Buildup
+1878|12% increased maximum Energy Shield|+5% of Armour also applies to Elemental Damage
+1887|30% increased Armour while stationary
+1928|Minions have 5% increased Attack and Cast Speed
+2024|15% increased Damage with Ambushing Skills
+2071|10% increased Mana Regeneration Rate
+2138|29% increased Chaos Damage|20% increased Armour, Evasion and Energy Shield
+2226|10% reduced maximum Energy Shield|10% reduced maximum Life|41% increased Decay inflicted
+2244|5% chance to Gain Arcane Surge when you deal a Critical Hit
+2254|30% increased maximum Energy Shield|+10 to Intelligence
+2335|20% increased Spell Damage|15% increased Projectile Speed for Spell Skills
+2336|15% increased effect of Arcane Surge on you
+2344|Hits have 15% chance to treat Enemy Monster Elemental Resistance values as inverted
+2446|10% increased Elemental Damage
+2508|4% of Damage taken Recouped as Life
+2606|Minions have 10% increased maximum Life
+2653|Channelling Skills deal 8% increased Damage|2% increased Skill Speed with Channelling Skills
+2672|15% increased Critical Spell Damage Bonus
+2732|8% increased Mana Cost Efficiency
+2857|Targets can be affected by two of your Shocks at the same time|25% less Magnitude of Shock you inflict
+2967|Enemies Pinned by you deal 25% reduced Damage|Curses on Enemies Pinned by you do not expire
+2999|20% increased Cast Speed when on Low Life|10% reduced Cast Speed when on Full Life
+3025|+5 to any Attribute
+3041|+5 to any Attribute
+3051|Offerings have 30% increased Maximum Life
+3091|15% increased Spell Damage if you have consumed an Elemental Infusion Recently
+3128|4% increased Cast Speed with Cold Skills
+3203|Gain Deflection Rating equal to 5% of Evasion Rating|4% faster start of Energy Shield Recharge
+3215|40% increased maximum Energy Shield|10% reduced maximum Mana
+3242|10% increased Mana Regeneration Rate
+3251|+5 to any Attribute
+3281|2% increased Spell Damage per 10 Strength
+3332|Minions have +20% to Cold Resistance|Minions have +3% to Maximum Cold Resistances
+3348|Damage Penetrates 12% of Enemy Elemental Resistances while Shapeshifted|6% increased Skill Speed while Shapeshifted
+3355|4% reduced Slowing Potency of Debuffs on You|Debuffs on you expire 3% faster
+3363|Minions have 10% increased maximum Life
+3367
+3414|Minions have +20% to Lightning Resistance
+3418|12% increased Impale Magnitude
+3437|17% increased Decay inflicted
+3438|Invocated Spells deal 15% increased Damage
+3443|Minions deal 10% increased Damage
+3463|+5 to any Attribute
+3472|15% increased Spell Damage if you've dealt a Critical Hit Recently
+3492|29% increased Chaos Damage|Enemies you Curse have -3% to Chaos Resistance
+3567|8% increased maximum Mana|10% increased Mana Cost of Skills
+3628|6% faster start of Energy Shield Recharge
+3630|12% increased Evasion Rating|4% faster start of Energy Shield Recharge
+3681|17% increased Elemental Ailment Threshold
+3688|40% increased Damage if you've Triggered a Skill Recently|Meta Skills gain 15% increased Energy
+3823|+3% to all Elemental Resistances|20% increased Elemental Damage
+3866|Minions have 12% increased maximum Life
+3894|Add 15% of maximum Energy Shield to your Stun Threshold|Add 15% of maximum Energy Shield to your Ailment Threshold|3% increased maximum Life, Mana and Energy Shield
+3918|10% increased Mana Regeneration Rate
+3936|10% increased Melee Damage
+4017|10% increased Mana Regeneration Rate
+4059|+5 to any Attribute
+4061|15% increased maximum Energy Shield
+4091|20% increased speed of Recoup Effects
+4113|15% increased Freeze Buildup
+4140|+5 to any Attribute
+4157|15% increased Critical Damage Bonus
+4203|+5 to any Attribute
+4271|Minions have +8% to all Elemental Resistances
+4295|20% reduced Life Regeneration rate|20% of Damage taken Recouped as Mana
+4328|+5 to any Attribute
+4345|Minions deal 6% increased Damage|Minions have 8% increased Cooldown Recovery Rate for Command Skills
+4346|15% increased Damage with Ambushing Skills
+4407|Minions have 12% additional Physical Damage Reduction|Minions have 25% increased Evasion Rating
+4456|+5 to any Attribute
+4519|15% increased Damage with Ambushing Skills
+4552|10% increased Mana Regeneration Rate
+4579|+10% to Cold Resistance|+2% to Maximum Cold Resistance if you have at least 5 Blue Support Gems Socketed
+4621|11% increased Stun Threshold|11% increased Elemental Ailment Threshold
+4623|15% of Spell Mana Cost Converted to Life Cost
+4627|Gain 25% of Cold Damage as Extra Fire Damage against Frozen targets|20% increased Freeze Buildup
+4681|2% chance that if you would gain Frenzy Charges, you instead gain up to your maximum number of Frenzy Charges
+4725|10% increased Damage|Minions deal 10% increased Damage
+4739|10% increased Spell Damage
+4748|6% faster start of Energy Shield Recharge
+4776|Damage Penetrates 6% Lightning Resistance
+4810|Every 3 seconds, Consume a Corpse in your Presence to gain 1 Defiler
+4828|10% increased Mana Regeneration Rate
+4833|12% increased Cold Damage
+4847|3% increased Cast Speed
+4850|6% increased Mana Regeneration Rate|10% increased Magnitude of Shock you inflict
+4873|Meta Skills gain 20% increased Energy
+4925|13% increased Chaos Damage
+4931|+8% to Chaos Resistance|12% faster start of Energy Shield Recharge
+4959|20% increased Freeze Buildup|Hits ignore non-negative Elemental Resistances of Frozen Enemies
+4970|10% increased Life Regeneration rate|10% increased Mana Regeneration Rate
+5009|20% increased Stun Buildup|20% increased Daze Duration|20% increased Magnitude of Daze
+5084|30% increased Flammability Magnitude
+5088|3% increased Attack and Cast Speed with Elemental Skills
+5186|13% increased Chaos Damage
+5188|12% increased Evasion Rating|4% faster start of Energy Shield Recharge
+5257|30% increased Elemental Damage if you've Chilled an Enemy Recently
+5284|10% increased Critical Damage Bonus for each Enemy you've Pinned in the past 8 seconds
+5314|+5 to any Attribute
+5335|Add 30% of maximum Energy Shield to your Ailment Threshold|10% reduced duration of Ailments on you
+5398|Spells Cast by Totems have 4% increased Cast Speed
+5501|20% increased Critical Spell Damage Bonus|20% increased Spell Damage if you've dealt a Critical Hit Recently
+5594|20% increased duration of Ailments you inflict against Cursed enemies
+5655|6% increased Impale Magnitude|6% increased Magnitude of Poison you inflict
+5695|15% increased Archon Buff duration
+5703|30% increased Elemental Damage if you've Shocked an Enemy Recently
+5728|60% increased Armour from Equipped Body Armour|60% increased Energy Shield from Equipped Body Armour
+5766|15% increased Spell Damage while wielding a Martial Weapon
+5777|Minions deal 15% increased Damage|Minions gain 20% increased Movement Speed if they have dealt a Critical Hit Recently
+5936|10% increased Elemental Damage
+6006|15% increased maximum Energy Shield
+6008|10% increased Spell Damage
+6010|12% increased Accuracy Rating
+6077|Minions have 20% increased Cooldown Recovery Rate for Command Skills
+6079|4% of Damage taken Recouped as Life
+6088|50% chance to Poison on Hit against Enemies that are not Poisoned|30% increased Magnitude of Poison you inflict on targets that are not Poisoned
+6133|20% reduced maximum Energy Shield|30% increased Block chance
+6238|15% increased Shade duration
+6294|3% increased Cast Speed
+6355|15% increased Totem Damage
+6356|4% increased Skill Effect Duration|8% increased Physical Damage
+6490|10% increased Physical Damage
+6686|10% increased Mana Regeneration Rate
+6695|20% increased Mana Recovery from Flasks|2% of Damage is taken from Mana before Life if you've used a Mana Flask in the past 8 seconds
+6715|10% increased maximum Energy Shield|6% increased Mana Regeneration Rate
+6735|10% increased Armour while Shapeshifted|+5% of Armour also applies to Elemental Damage while Shapeshifted
+6744|+5 to any Attribute
+6748|4% of Damage is taken from Mana before Life
+6752|12% increased Fire Damage
+6789|8% increased Projectile Damage
+6800|13% increased Chaos Damage
+6898|15% increased Stun Threshold if you've been Stunned Recently|10% increased Damage|+5 to Strength and Intelligence
+6949|Fragment Skills have 10% increased Detonation Time
+6950|15% increased Exposure Effect
+6999|Totems gain +2% to all Maximum Elemental Resistances
+7054|6% increased Attack Area Damage|4% increased Area of Effect for Attacks
+7104|15% increased Effect of Puppet Master
+7128|Gain 10% of Damage as Extra Physical Damage
+7246|12% increased Mana Regeneration Rate
+7258|10% increased Spell Damage|+10 to Strength
+7302|Echoed Spells have 25% increased Area of Effect
+7338|20% increased Stun Recovery|Add 30% of maximum Energy Shield to your Stun Threshold
+7344|Recover 3% of maximum Life on Kill
+7378|12% increased Fire Damage
+7405|6% increased Mana Regeneration Rate|10% increased Magnitude of Shock you inflict
+7424|15% increased maximum Energy Shield
+7432|10% increased Fire Damage|20% increased Mana Recovery from Flasks
+7527|8% increased speed of Recoup Effects
+7553|Companions have 20% increased maximum Life|5% of Damage from Hits is taken from your Damageable Companion's Life before you
+7554|+3% of Armour also applies to Elemental Damage|5% faster start of Energy Shield Recharge
+7576|8% increased Attack Damage
+7706|+12% to Chaos Resistance|25% increased Damage if you have Consumed a Corpse Recently
+7777|10% increased Duration of Elemental Ailments on Enemies|30% increased Magnitude of Non-Damaging Ailments you inflict
+7782|Physical Spell Critical Hits build Pin
+7947|Add 15% of maximum Energy Shield to your Freeze Threshold
+7960
+7971|10% increased Mana Regeneration Rate
+7998|20% increased chance to Shock
+8145|Damage Penetrates 6% Fire Resistance
+8349|+8 to Intelligence
+8357|Minions Revive 10% faster
+8382|4% faster start of Energy Shield Recharge|8% increased Elemental Damage
+8397|40% increased Spell Damage if a Minion has been killed Recently
+8406|+5 to any Attribute
+8480|17% increased Decay inflicted
+8483|35% increased Spell Area Damage|Spell Skills have 10% reduced Area of Effect
+8509|Hits against you have 15% reduced Critical Damage Bonus
+8522|Meta Skills gain 8% increased Energy
+8531|35% increased Critical Damage Bonus against Enemies that have exited your Presence Recently
+8535|25% increased Damage with Flails
+8540|10% increased Area of Effect of Curses
+8553|12% increased Cold Damage
+8569|+5 to any Attribute
+8616|+5 to any Attribute
+8631|15% increased Critical Damage Bonus
+8660|Spell Skills have 15% increased Area of Effect
+8723|21% increased Stun Threshold|21% increased Elemental Ailment Threshold|30% increased Mana Regeneration Rate while Shocked|+500 to Armour while Frozen|30% increased Life Regeneration rate while Ignited
+8737|Minions deal 10% increased Damage
+8782|35% increased Spell Damage if you have consumed an Elemental Infusion Recently
+8821|12% increased Lightning Damage
+8831|15% increased effect of Fully Broken Armour|+10 to Strength|20% increased Physical Damage
+8850|12% increased Elemental Damage while Shapeshifted
+8867|You have Arcane Surge
+8908|12% increased Evasion Rating|12% increased maximum Energy Shield
+8938|15% increased Damage if you have Consumed a Corpse Recently
+8957|Spells Gain 5% of Damage as extra Chaos Damage|Minions have 20% increased Area of Effect|Minions have 10% chance to inflict Withered on Hit
+8975|+5 to any Attribute
+8982|10% increased Freeze Buildup|6% increased Skill Effect Duration
+8983|Minions deal 12% increased Damage
+9009|25% increased Damage if you've Killed Recently|20% increased Skill Effect Duration for Plant Skills
+9018|20% increased Presence Area of Effect|3% reduced Area of Effect
+9050|3% increased Attack Speed
+9065|Minions deal 10% increased Damage
+9069|Triggered Spells deal 14% increased Spell Damage
+9141|10% increased Elemental Damage
+9226|10% of Damage is taken from Mana before Life|+15 to Intelligence
+9323|+15 maximum Rage if you've used a Skill that Requires Glory in the past 20 seconds
+9324|8% increased Ignite Duration on Enemies
+9328|50% increased Damage against Immobilised Enemies while Shapeshifted|25% increased Stun buildup while Shapeshifted
+9426|15% increased Mana Recovery from Flasks|12% increased Spell Damage if you've used a Mana Flask in the past 8 seconds
+9485|+5 to any Attribute
+9510|5% of Elemental Damage taken Recouped as Energy Shield
+9554|21% increased Chaos Damage|11% increased Life Cost of Skills|3% of Skill Mana Costs Converted to Life Costs
+9642|28% increased maximum Energy Shield|Add 12% of maximum Energy Shield to your Stun Threshold|Add 12% of maximum Energy Shield to your Ailment Threshold
+9652|20% faster start of Energy Shield Recharge when not on Full Life|20% of Damage taken from Deflected Hits Recouped as Life
+9782|15% increased Damage with Ambushing Skills
+9884|12% increased Fire Damage
+9896|Enemies in your Presence have 75% reduced Life Regeneration rate
+10011|Enemies Blinded by you have 15% reduced Critical Hit Chance
+10029|Area Skills have 20% chance to Knock Enemies Back on Hit|20% increased Spell Area Damage
+10055|Minions have 8% increased maximum Life|Minions have +7% to Chaos Resistance
+10079|10% increased Mana Regeneration Rate
+10131|+5 to any Attribute
+10156|+5 to any Attribute
+10159|10% increased Mana Regeneration Rate
+10192|10% increased Elemental Damage
+10242|4% of Damage taken Recouped as Life
+10260|Channelling Skills deal 12% increased Damage
+10295|16% increased Cast Speed|15% increased Mana Cost of Skills
+10314|10% increased Mana Regeneration Rate
+10320|Minions Revive 10% faster
+10364|10% increased Attack Damage
+10382|+5 to any Attribute
+10398|8% increased Cast Speed if you've dealt a Critical Hit Recently|25% increased Spell Damage if you've dealt a Critical Hit Recently
+10451|-1 second to Energy Shield Recharge Delay when you enter Stealth|40% increased Mana Regeneration rate while in Stealth
+10452|10% increased Armour|10% increased maximum Energy Shield
+10552|Add 12% of maximum Energy Shield to your Stun Threshold
+10612|Immune to Freeze and Chill while affected by an Archon Buff
+10636|8% increased Block chance
+10641|Skills have 5% chance to not remove Elemental Infusions but still count as consuming them
+10677|25% increased Stun Threshold if you haven't been Stunned Recently
+10681|+4% to maximum Block chance
+10713|30% increased Armour while stationary
+10727|12% increased Attack Damage for each different Non-Instant Spell you've used in the past 8 seconds
+10742|Minions Revive 10% faster
+10881|40% increased Energy Shield from Equipped Focus
+11027|10% increased Endurance Charge Duration|10% increased Armour if you've consumed an Endurance Charge in the past 8 seconds
+11048|Minions deal 8% increased Damage|8% increased Minion Duration
+11160|Gain 21% of Damage as Extra Chaos Damage|53% increased Life Cost of Skills
+11184|Sinister Jewel Socket
+11230|Invocation Skills instead Trigger Spells every 2 seconds Invocation Skills cannot gain Energy while Triggering Spells Invoked Spells consume 50% less Energy
+11248|+5 to any Attribute
+11284|10% increased Elemental Infusion duration
+11330|Debuffs on you expire 10% faster
+11337|15% increased Magnitude of Chill you inflict
+11366|Gain 8% of Damage as Extra Fire Damage|+20% to Fire Resistance
+11376|Enemies your Undead Minions Critically Hit have 75% reduced Life Regeneration Rate for 4 seconds
+11428|Archon recovery period expires 30% slower|15% increased effect of Archon Buffs on you|Archon Buffs also grant 30% increased Critical Damage Bonus
+11525|15% increased Flammability Magnitude|8% increased Ignite Magnitude
+11556|Shades have 15% increased maximum Life
+11572|5% increased Life Regeneration rate|10% increased effect of Arcane Surge on you
+11580|25% increased Life Regeneration rate
+11604|+5 to any Attribute
+11645|Fragment Skills have 10% increased Area of Effect per second of Detonation Time
+11672|+5 to any Attribute
+11679|+5 to any Attribute
+11722|Sealed Skills have 10% increased Seal gain frequency
+11736|12% increased Lightning Damage
+11741|+5 to any Attribute
+11788|10% increased Spell Area Damage
+11836|15% increased Damage with Hits against Blinded Enemies
+11838|25% increased Spell Damage while on Full Energy Shield|75% increased Energy Shield from Equipped Focus
+11861|10% increased Spell Damage|+10 to Strength
+11871|15% increased Damage with Hits against Blinded Enemies
+11873|8% increased Mana Regeneration Rate|8% increased Elemental Damage
+11938|10% increased Mana Regeneration Rate
+12080|3% increased Movement Speed while in Stealth
+12099|12% increased Cold Damage
+12166|4% increased Cast Speed with Cold Skills
+12189|12% increased Damage with Plant Skills
+12237|6% increased Impale Magnitude|6% increased Magnitude of Poison you inflict
+12249|12% increased Evasion Rating|12% increased maximum Energy Shield
+12324|5% chance when collecting an Elemental Infusion to gain an additional Elemental Infusion of the same type
+12367|13% increased Chaos Damage
+12412|16% increased Cooldown Recovery Rate
+12419|7% increased Chaos Damage|5% increased Skill Effect Duration
+12430|10% increased Melee Damage
+12462|Aura Skills have 5% increased Magnitudes
+12471|12% increased Elemental Damage with Attacks
+12488|Remnants can be collected from 25% further away
+12601|2% chance that if you would gain Endurance Charges, you instead gain up to maximum Endurance Charges
+12610|Meta Skills gain 20% increased Energy
+12661|Stun Threshold is based on 30% of your Energy Shield instead of Life
+12683|50% increased Damage if you've Triggered a Skill Recently
+12761|12% increased Evasion Rating|12% increased maximum Energy Shield
+12777|12% increased Armour|12% increased maximum Energy Shield
+12778|12% increased Physical Damage
+12851|10% increased Physical Damage
+12882|Trigger Elemental Storm on Critical Hit with Spells|Grants Skill: <underline>{Elemental Storm}
+12918|10% increased Mana Regeneration Rate
+12925|15% increased chance to Shock
+12940|30% increased Fire Damage|30% increased Cold Damage|30% increased Lightning Damage|30% increased Chaos Damage|30% increased Physical Damage
+12964|Aura Skills have 14% increased Magnitudes|Your Aura Buffs do not affect Allies
+12992|Damage Penetrates 6% Lightning Resistance
+13108|3% reduced Skill Speed|Allies in your Presence have 6% increased Attack Speed|Allies in your Presence have 6% increased Cast Speed
+13123|15% Surpassing Chance to gain a Puppet Master stack whenever you use a Command Skill
+13233|10% increased Area of Effect|12% increased Immobilisation Buildup
+13294|10% increased Skill Effect Duration
+13307|Add 8% of maximum Energy Shield to your Stun Threshold|Add 8% of maximum Energy Shield to your Ailment Threshold
+13333|10% increased Cold Damage
+13359|4% faster start of Energy Shield Recharge|8% increased Elemental Damage
+13367|8% increased Accuracy Rating
+13397|+5 to any Attribute
+13411|+5 to any Attribute
+13419|15% increased Critical Damage Bonus
+13457|40% faster start of Energy Shield Recharge if you've been Stunned Recently|40% increased Evasion Rating if you have been Hit Recently
+13468|Allies in your Presence Regenerate 2% of your Maximum Life per second|30% increased Life Cost of Skills
+13500|3% of Damage taken Recouped as Mana
+13505|20% increased Life Regeneration rate|6% of Damage taken Recouped as Life
+13511
+13515|Gain 15% of Damage as Extra Lightning Damage while on Shocked Ground|40% reduced effect of Shock on you
+13537|15% increased maximum Energy Shield
+13542|20% of Elemental Damage taken Recouped as Life
+13576|3% increased Attack and Cast Speed with Lightning Skills
+13634|Offering Skills have 30% increased Duration
+13673|25% increased Chill Duration on Enemies
+13693|20% increased Cold Damage|5% Surpassing chance per monster Power for Freeze you inflict to be Consumable +1 time before being removed
+13696|15% increased Damage with Hits against Pinned Enemies
+13711|12% increased Evasion Rating|12% increased maximum Energy Shield
+13724|40% increased Critical Damage Bonus with Ambushing Skills|8% increased Movement Speed while in Stealth
+13738|14% increased Lightning Damage|6% increased Attack and Cast Speed with Lightning Skills
+13748|10% increased Elemental Damage
+13769|10% increased Mana Regeneration Rate
+13777|20% increased Power Charge Duration
+13828|+16 to Evasion Rating
+13844|1% increased Chaos Damage over Time per 1% Capped Chaos Resistance
+13855|+10 to Armour|+5 to maximum Energy Shield
+13909|Remnants can be collected from 20% further away
+13918|Fragment Skills have 10% increased Detonation Time
+14026|20% increased Damage against Immobilised Enemies while Shapeshifted
+14033|10% increased Spell Damage|Minions deal 10% increased Damage
+14082|10% increased Physical Damage
+14096|3% increased Cast Speed
+14110|15% increased Totem Damage
+14127|8% reduced Skill Effect Duration
+14231|Triggered Spells deal 14% increased Spell Damage
+14258|35% Surpassing Chance to gain a Puppet Master stack whenever you use a Command Skill
+14265|20% increased Fire Damage|10% increased Cast Speed while Ignited|5% reduced Movement Speed Penalty from using Fire Skills while moving
+14294|15% increased Life Cost of Skills|40% increased Spell Damage with Spells that cost Life
+14310|12% increased Cold Damage
+14324|15% increased Mana Recovery rate
+14328|12% increased maximum Energy Shield|+5% of Armour also applies to Elemental Damage
+14342|12% increased Armour|12% increased maximum Energy Shield
+14355|10% increased Spell Area Damage
+14363|Damage Penetrates 6% Lightning Resistance
+14391|Fragment Skills have 8% increased Area of Effect
+14432|40% increased Mana Regeneration Rate while Shapeshifted
+14439|12% increased Armour|12% increased maximum Energy Shield
+14446|+5 to any Attribute
+14509|Gain 1 Rage on Melee Hit
+14543|+5 to any Attribute
+14548|Minions Revive 10% faster
+14559|When you create a Shade consume all your Power Charges to create an additional Shade per Power Charge consumed|20% chance to gain a Power Charge when your Shades die
+14575|Minions have +20% to Lightning Resistance|Minions have +3% to Maximum Lightning Resistances
+14598|Minions deal 6% increased Damage|Minions have 8% increased Cooldown Recovery Rate for Command Skills
+14666|Add 8% of maximum Energy Shield to your Stun Threshold|Add 8% of maximum Energy Shield to your Ailment Threshold
+14686|15% Surpassing Chance to gain a Puppet Master stack whenever you use a Command Skill
+14712|Minions have 12% increased maximum Life
+14725|3% increased Skill Speed
+14739|6% faster start of Energy Shield Recharge
+14799|Enemies you Kill inflict 20% of their Decay on another enemy within 3 metres
+14890|10% increased Chill Duration on Enemies|10% increased Magnitude of Chill you inflict
+14934|10% increased Cast Speed|+13% to Chaos Resistance
+14945|Minions have 20% increased Area of Effect|Minions have 20% increased Cooldown Recovery Rate
+14952|10% increased Skill Effect Duration
+14958|20% increased Critical Damage Bonus if you haven't dealt a Critical Hit Recently
+15083|25% increased Shock Duration|25% increased Magnitude of Shock you inflict
+15114|Plants have a 20% chance to immediately Overgrow
+15141|20% increased Damage with Plant Skills
+15180|10% chance to Hinder Enemies on Hit with Spells
+15194|Minions have +20% to Fire Resistance
+15287|Hits ignore Physical Damage Reduction of Pinned Enemy Monsters
+15304|3% increased Cast Speed
+15358|Minions have 8% increased maximum Life|Minions Revive 8% faster
+15408|15% increased maximum Energy Shield
+15424|15% increased Stun Threshold
+15443|12% of Physical Damage taken Recouped as Life|20% increased Physical Damage
+15580|15% increased Damage|Minions deal 15% increased Damage
+15618|15% increased Critical Spell Damage Bonus
+15628|15% increased effect of Arcane Surge on you
+15672|Totems gain +2% to all Maximum Elemental Resistances
+15740|30% chance to gain a random Elemental Infusion when you use a Mana Flask
+15782|+5 to any Attribute
+15801|8% increased speed of Recoup Effects
+15809|Minions have 15% increased Critical Damage Bonus
+15838|10% increased chance to inflict Ailments
+15876|Add 15% of maximum Energy Shield to your Freeze Threshold
+15885|+5 to any Attribute
+15969|12% increased Damage with Hits against Enemies affected by Elemental Ailments
+15975|12% increased Evasion Rating|12% increased maximum Energy Shield
+15991|Immune to Shock while affected by an Archon Buff
+16024|Invocation Spells have 20% increased Critical Damage Bonus
+16109|12% increased Impale Magnitude
+16256|25% reduced Mana Regeneration Rate while stationary|50% increased Mana Regeneration Rate while moving|5% reduced Movement Speed Penalty from using Skills while moving
+16332|17% increased Stun Threshold
+16367|10% increased Elemental Damage
+16387|+5 to any Attribute
+16466|5% increased Cast Speed|15% increased Mana Regeneration Rate|+10 to Intelligence
+16485|Damage Penetrates 6% Lightning Resistance
+16498|Modifiers which add a percentage of maximum Energy Shield to your Stun or Ailment Threshold add a percentage of maximum Mana to your Stun or Ailment Threshold instead
+16499|40% increased Curse Duration|10% increased Curse Magnitudes
+16596|3% increased Attack and Cast Speed with Elemental Skills
+16615|30% increased Armour while stationary|30% increased Life Regeneration Rate while stationary
+16695|5% of Elemental Damage taken Recouped as Energy Shield
+16705|+5 to any Attribute
+16721|12% increased Damage with Plant Skills
+16790|15% increased Mana Regeneration Rate|20% increased Mana Cost Efficiency
+16820|30% increased Armour if you have been Hit Recently|15% increased speed of Recoup Effects
+16940|12% increased Area of Effect while you have Arcane Surge|30% increased Spell Damage while you have Arcane Surge
+16947|20% faster start of Energy Shield Recharge|15% increased Block chance
+17024|3% increased Attack and Cast Speed with Lightning Skills
+17025|10% increased Lightning Damage
+17044|8% increased Cold Damage|8% increased Lightning Damage
+17057|10% increased Lightning Damage
+17061|Archon recovery period expires 10% faster
+17088|+5 to any Attribute
+17107|10% increased Spell Area Damage
+17215|2% increased Attack Speed|5% increased Mana Regeneration Rate
+17229|20% increased Elemental Ailment Threshold|Minions have +20% to all Elemental Resistances
+17236|12% increased damage with Shades
+17248|+5 to any Attribute
+17254|15% increased Evasion Rating|8% increased Cast Speed
+17258|25% increased Mana Recovery from Flasks
+17282|16% increased Mana Regeneration Rate while stationary
+17366|12% increased Evasion Rating|12% increased maximum Energy Shield
+17367|12% increased Evasion Rating|12% increased maximum Energy Shield
+17378|Minions have 10% increased maximum Life
+17394|Minions cause 15% increased Stun Buildup
+17501|Minions deal 10% increased Damage
+17505|3% increased Cast Speed
+17517|5% increased Area of Effect
+17548|40% increased Critical Damage Bonus if you haven't dealt a Critical Hit Recently
+17584|6% increased Area of Effect for Attacks
+17602|Add 8% of maximum Energy Shield to your Stun Threshold|Add 8% of maximum Energy Shield to your Ailment Threshold
+17655|Aura Skills have 5% increased Magnitudes
+17668|2% increased Attack Speed|5% increased Mana Regeneration Rate
+17672|+5 to any Attribute
+17706|4% reduced Flask Charges used from Mana Flasks
+17711|Spell Skills have 6% increased Area of Effect
+17729|12% increased Spell Damage|8% increased Magnitude of Poison you inflict
+17796|5% increased Cooldown Recovery Rate
+17820
+17973|12% increased Energy Shield Recharge Rate|12% faster start of Energy Shield Recharge
+18086|Damage Penetrates 15% Cold Resistance|+10 to Intelligence
+18101|8% increased speed of Recoup Effects
+18160|Minions have 15% increased Critical Damage Bonus
+18245|Minions have 8% increased maximum Life|Minions have 8% additional Physical Damage Reduction
+18270|12% increased Damage with Plant Skills
+18286|You can apply +2 Maximum Impales on targets
+18357|4% increased Impale Magnitude per Impale you have extracted in the past 8 seconds, up to 40%
+18407|+5 to any Attribute
+18441|+3 to Maximum Rage
+18465|30% increased Critical Damage Bonus|20% increased Magnitude of Non-Damaging Ailments you inflict with Critical Hits
+18651|12% increased Lightning Damage
+18744|Remnants can be collected from 20% further away
+18746|5% increased Block chance
+18793|Skills have 5% chance to not remove Elemental Infusions but still count as consuming them
+18845|10% increased Spell Damage
+18846|Spell Skills have 6% increased Area of Effect
+18849|All Damage from Hits Contributes to Chill Magnitude
+18856|Invocated Spells deal 15% increased Damage
+18895|Add 12% of maximum Energy Shield to your Stun Threshold
+18913|7% increased Chaos Damage|5% increased Skill Effect Duration
+18959|+1 to Maximum Energy Shield per 8 Item Armour on Equipped Helmet
+18970|+8 to Evasion Rating|+5 to maximum Energy Shield
+18972|15% Surpassing chance for Shapeshift Slam Skills you use yourself to cause an Aftershock
+19003|12% increased Cold Damage
+19006|Minions have 6% increased maximum Life|Minions deal 6% increased Damage
+19044|3% increased Spell Damage per 100 maximum Mana
+19094|Fragment Skills have 8% increased Area of Effect
+19112|13% increased Chaos Damage
+19125|30% increased Spell Damage|5% reduced Cast Speed
+19156|50% increased Evasion Rating if Energy Shield Recharge has started in the past 2 seconds|30% increased Evasion Rating while you have Energy Shield
+19162|5% increased Skill Effect Duration|12% increased Physical Damage
+19203|Channelling Skills deal 12% increased Damage
+19240|+5 to any Attribute
+19277|10% increased Spell Area Damage
+19318|20% increased Effect of Puppet Master
+19355|15% increased maximum Energy Shield
+19426|10% increased Physical Damage
+19563|12% increased Damage while Shapeshifted
+19644|Attacks Gain 5% of Damage as extra Chaos Damage|Minions have 20% additional Physical Damage Reduction|Minions have +23% to Chaos Resistance
+19715|Gain 6% of Elemental Damage as Extra Fire Damage|Damage Penetrates 18% Fire Resistance
+19722|20% increased Freeze Buildup|50% increased Damage with Hits against Frozen Enemies
+19779|13% increased Chaos Damage
+19873|5% increased Area of Effect
+19936|12% increased Fire Damage
+19942|12% increased Elemental Damage with Attacks
+19955|+1 to Level of all Cold Skills
+19966|25% increased Minion Duration
+20024|15% increased Critical Damage Bonus
+20032|16% increased Cast Speed if you've dealt a Critical Hit Recently|10% reduced Critical Hit Chance
+20236|3% increased Movement Speed while in Stealth
+20289|Gain 8% of Damage as Extra Cold Damage while Shapeshifted
+20380|10% increased Cooldown Recovery Rate for throwing Traps
+20387|15% increased chance to Shock
+20388|8% of Damage taken Recouped as Life|Minions Recoup 15% of Damage taken as Life
+20391|8% increased Block chance
+20445|+3 to Maximum Darkness
+20495|Withered also causes enemies to deal 1% reduced Damage
+20511|Empowered Attacks Gain 15% of Physical Damage as Extra Fire damage
+20677|Collect all Remnants in your Presence when Stealth breaks|Remnants you create have 20% increased effect
+20718|10% increased Skill Effect Duration
+20782|13% increased Chaos Damage
+20791|20% increased Power Charge Duration
+20820|3% increased Attack Speed
+20848|12% increased Damage with Plant Skills
+20861|Invocated Spells deal 15% increased Damage
+21080|15% increased Freeze Buildup
+21081|12% increased Armour|12% increased maximum Energy Shield
+21142|6% increased Area of Effect for Attacks
+21164|Minions gain 15% of their maximum Life as Extra maximum Energy Shield|4% of Maximum Life Converted to Energy Shield
+21206|15% increased Area of Effect|Burning Enemies you kill have a 5% chance to Explode, dealing a tenth of their maximum Life as Fire Damage
+21208|3% increased Curse Magnitudes|10% faster Curse Activation
+21213|+10% of Armour also applies to Elemental Damage|10% faster start of Energy Shield Recharge|10% increased Light Radius|10% increased Accuracy Rating|10% increased Area of Effect
+21227|Gain Deflection Rating equal to 5% of Evasion Rating|4% faster start of Energy Shield Recharge
+21245|15% increased Critical Spell Damage Bonus
+21251|25% Chance to revive a random Permanent Minion whenever you use a Command Skill|25% Surpassing Chance to gain a Puppet Master stack whenever you use a Command Skill
+21327|20% increased Power Charge Duration
+21336|12% increased Evasion Rating|12% increased maximum Energy Shield
+21377|17% increased Decay inflicted
+21404|6% faster start of Energy Shield Recharge
+21540|4% of Damage taken Recouped as Life
+21549|20% increased Physical Damage
+21560|8% increased Cold Damage|8% increased Lightning Damage
+21568|+5 to any Attribute
+21606|Minions have 10% increased maximum Life
+21713|8% increased Accuracy Rating
+21748|40% faster Curse Activation|Your Curses have 20% increased Effect if 50% of Curse Duration expired
+21784|5% increased Attack Damage for each Minion in your Presence, up to a maximum of 80%
+21809|5% increased Skill Effect Duration|12% increased Physical Damage
+21877|Enemies within 2 metres of your Shades are Haunted
+21984
+21985|10% increased Skill Effect Duration
+22045|Regenerate 0.2% of maximum Life per second
+22141|4% of Damage taken Recouped as Life
+22152|3% increased Cast Speed
+22185|Debuffs on you expire 10% faster
+22219|Triggered Spells deal 14% increased Spell Damage
+22221|Minions deal 15% increased Damage
+22270|8% increased Accuracy Rating
+22271|15% increased chance to Shock
+22290|15% increased Spell Damage if you've dealt a Critical Hit Recently
+22314|8% increased Elemental Damage
+22331|Minions have +8% to all Elemental Resistances
+22359|10% increased Elemental Damage
+22393|Minions deal 10% increased Damage
+22419|+5 to any Attribute
+22439|10% increased Elemental Damage
+22484|Spells Cast by Totems have 4% increased Cast Speed
+22538|8% reduced Slowing Potency of Debuffs on You
+22613
+22682|6% chance for Spell Skills to fire 2 additional Projectiles
+22691|6% faster start of Energy Shield Recharge
+22710|20% increased Curse Duration
+22713|12% increased Cold Damage
+22783|Minions deal 10% increased Damage
+22784|10% reduced effect of Shock on you
+22821|10% increased Elemental Damage
+22851|8% increased Cold Damage|8% increased Lightning Damage
+22873|Damage Penetrates 4% of Enemy Elemental Resistances
+22949|Spell Skills have 6% increased Area of Effect
+23039|+3% of Armour also applies to Elemental Damage|5% faster start of Energy Shield Recharge
+23078|Minions have 25% increased maximum Life|10% increased Block chance
+23091|12% increased Fire Damage
+23195|10% increased Life Regeneration rate|10% increased Mana Regeneration Rate
+23331|Damage Penetrates 6% Fire Resistance
+23364|9% increased Presence Area of Effect|3% increased Area of Effect
+23382|+5 to any Attribute
+23427|20% increased Chill Duration on Enemies|30% increased Magnitude of Chill you inflict
+23436|10% increased Critical Damage Bonus|10% increased Archon Buff duration
+23450|12% increased Fire Damage
+23455|10% increased Cold Damage
+23738|Gain 8% of Physical Damage as extra Chaos Damage
+23764|25% increased Mana Regeneration Rate if you have Shocked an Enemy Recently|20% increased Magnitude of Shock you inflict
+23822|4% of Damage taken Recouped as Life
+23825|10% increased Life Regeneration rate
+23907|Gain 6% of Cold damage as Extra Lightning damage|15% reduced Effect of Chill on you|15% increased Magnitude of Chill you inflict
+23939|4% of Damage Taken Recouped as Life, Mana and Energy Shield
+23940|100% increased Armour, Evasion and Energy Shield from Equipped Shield
+23960
+24035|10% increased Elemental Damage
+24060|15% increased Spell Damage if you have consumed an Elemental Infusion Recently
+24062|6% increased Life Recovery rate|Recover 2% of maximum Life on Kill|+10 to Intelligence
+24087|Skills have 10% chance to not remove Elemental Infusions but still count as consuming them
+24165|+5 to any Attribute
+24325|5% increased Life Regeneration rate|10% increased Presence Area of Effect
+24338|12% increased Damage with Hits against Enemies affected by Elemental Ailments
+24483|40% increased Critical Damage Bonus against Unique Enemies
+24491|Invocated Spells have 40% chance to consume half as much Energy
+24570|Enemies Blinded by you have 15% reduced Critical Hit Chance
+24647|+5 to any Attribute
+24655|Damage Penetrates 15% Fire Resistance|+10 to Strength
+24721|20% increased Cold Damage|Enemies Frozen by you have -8% to Cold Resistance
+24764|10% chance when collecting an Elemental Infusion to gain an additional Elemental Infusion of the same type
+24767|40% increased Energy Shield from Equipped Focus
+24812|20% increased Power Charge Duration
+24958|+5 to any Attribute
+24993|21% increased Chaos Damage|11% increased Life Cost of Skills|3% of Skill Mana Costs Converted to Life Costs
+25026|10% increased Mana Regeneration Rate
+25058|2% chance that if you would gain Frenzy Charges, you instead gain up to your maximum number of Frenzy Charges
+25101|15% increased Exposure Effect
+25211|Debuffs on you expire 25% faster
+25226|20% increased Mana Regeneration rate while in Stealth
+25303|Minions have +3% to Maximum Fire Resistances|Minions have +20% to Fire Resistance
+25304|Meta Skills gain 8% increased Energy
+25337|12% increased Poison Duration
+25363|Add 8% of maximum Energy Shield to your Stun Threshold|Add 8% of maximum Energy Shield to your Ailment Threshold
+25429|16% increased Stun Threshold|16% increased Skill Effect Duration
+25503|10% increased Mana Regeneration Rate
+25520|Gain Power Charges instead of Frenzy Charges Gain Frenzy Charges instead of Endurance Charges Gain Endurance Charges instead of Power Charges
+25557|+5 to any Attribute
+25570|12% increased Damage
+25594|Offerings have 15% increased Maximum Life
+25618|20% increased Critical Spell Damage Bonus
+25620|15% chance to not destroy Corpses when Consuming them
+25678|21% increased Chaos Damage|11% increased Life Cost of Skills|3% of Skill Mana Costs Converted to Life Costs
+25729|3% increased Cast Speed
+25745|12% increased Armour|12% increased maximum Energy Shield
+25763|10% increased Fire Damage
+25809
+25827|4% chance for Spell Skills to fire 2 additional Projectiles
+25829|6% increased Spell Damage|2% increased Cast Speed
+25851|15% increased Stun Buildup
+25890|Recover 1% of maximum Mana when you consume a Power Charge
+25893|6% faster start of Energy Shield Recharge
+25927|Minions deal 20% increased Damage with Command Skills
+25970
+25971|4% increased Attack Speed|6% increased Attack Speed if you've been Hit Recently|+10 to Strength
+26061|Add 15% of maximum Energy Shield to your Freeze Threshold
+26104|20% increased Accuracy Rating while Shapeshifted|25% increased Elemental Damage while Shapeshifted
+26135|8% increased Spell Damage|8% increased Projectile Speed for Spell Skills
+26178
+26196
+26214|66% less effect of Archon Buffs on you|Archon Buffs have no recovery period after you lose one
+26228|10% chance that if you would gain Frenzy Charges, you instead gain up to your maximum number of Frenzy Charges
+26236|Meta Skills gain 8% increased Energy
+26268|20% increased Curse Duration
+26300|10% increased Critical Damage Bonus|10% increased Archon Buff duration
+26331|8% increased Cast Speed with Cold Skills|16% increased Skill Effect Duration
+26447|20% increased Mana Regeneration Rate|20% increased Mana Regeneration Rate while stationary
+26563|Bone Spells remove 1 Defiler if able to gain 30% increased Critical Hit Chance
+26596|3% increased Cast Speed
+26614|Add 8% of maximum Energy Shield to your Stun Threshold|Add 8% of maximum Energy Shield to your Ailment Threshold
+26682|15% increased Critical Spell Damage Bonus
+26739|10% increased Elemental Damage
+26762|10% increased Withered Magnitude
+26804|15% increased Damage if you have Consumed a Corpse Recently
+26863|Recover 1% of maximum Mana when you consume a Power Charge
+26885|13% increased Chaos Damage
+26905|12% increased Lightning Damage
+26926|15% chance to gain Archon of Undeath when you use a Command skill
+26931|Gain 3 Life per enemy killed
+26945|Minions have 15% increased Critical Damage Bonus
+27009|50% increased Minion Damage while you have at least two different active Offerings
+27068|10% increased Mana Regeneration Rate
+27095|15% increased Freeze Buildup
+27096|40% increased Totem Placement speed|Spells Cast by Totems have 6% increased Cast Speed|Attacks used by Totems have 6% increased Attack Speed
+27176|40% increased Critical Damage Bonus if you've gained a Power Charge Recently
+27186|10% reduced Magnitude of Ignite on you
+27216|10% faster start of Energy Shield Recharge while Shapeshifted
+27388|20% increased Mana Regeneration Rate|10% chance to Gain Arcane Surge when you deal a Critical Hit
+27434|Gain Elemental Archon after spending 100% of your Maximum Mana
+27491|40% increased maximum Energy Shield|5% of Damage taken bypasses Energy Shield
+27572|20% increased Chaos Damage
+27581|5% increased Block chance
+27611|12% increased Elemental Damage while Shapeshifted
+27626|40% increased effect of Arcane Surge on you
+27658|4% of Damage taken Recouped as Life
+27662|6% chance for Spell Skills to fire 2 additional Projectiles
+27671|6% faster start of Energy Shield Recharge
+27674|6% faster start of Energy Shield Recharge
+27779|Grant Elemental Archon to your Minions for 5 seconds when they Revive
+27785|Damage Penetrates 6% Lightning Resistance
+27900|4% increased Skill Effect Duration|8% increased Physical Damage
+27910|10% increased Attack Damage
+27955|15% increased Damage with Ambushing Skills
+27980|Gain 2 Rage when Hit by an Enemy
+28021|15% increased Damage with Ambushing Skills
+28087|15% increased Damage with Hits against Pinned Enemies
+28092|Archon recovery period expires 10% faster
+28195|40% increased Mana Recovery from Flasks|30% increased Spell Damage if you've used a Mana Flask in the past 8 seconds
+28201|5% increased Block chance|15% increased Armour while stationary
+28229|10% increased Area of Effect of Curses
+28256|10% increased Fire Damage|20% increased Mana Recovery from Flasks
+28267|25% increased Critical Damage Bonus|Hits against you have 25% reduced Critical Damage Bonus
+28441|20% increased Blind Effect|Enemies Blinded by you have 30% reduced Critical Hit Chance
+28446|6% increased Area of Effect for Attacks
+28458|Minions deal 10% increased Damage
+28464|Gain Deflection Rating equal to 5% of Evasion Rating|4% faster start of Energy Shield Recharge
+28482|10% increased Ignite Duration on Enemies|25% increased Damage with Hits against Ignited Enemies
+28489|Shapeshift Skills have 15% increased Skill Effect Duration
+28544
+28573|Minions have 10% increased maximum Life
+28578|8% increased Mana Regeneration Rate|8% increased effect of Arcane Surge on you
+28580|6% of Physical Damage taken Recouped as Life
+28774|3% increased Cast Speed
+28839|3% increased Cast Speed
+28950|15% increased Armour|+15% of Armour also applies to Elemental Damage|10% faster start of Energy Shield Recharge|+5 to Strength and Intelligence
+28975|10% more Maximum Lightning Damage
+28981|Gain 2 Rage when Hit by an Enemy
+29009|+5 to any Attribute
+29098|8% increased Spell Damage|8% increased Attack Damage
+29123
+29148|+5 to any Attribute
+29197|10% increased Critical Damage Bonus|10% increased Archon Buff duration
+29240|+5 to any Attribute
+29288|Invocation Spells have 50% increased Critical Damage Bonus
+29306|8% of Damage is taken from Mana before Life|15% increased Attack Speed while not on Low Mana
+29361|12% increased Evasion Rating|12% increased maximum Energy Shield
+29369|15% increased Magnitude of Chill you inflict
+29391|15% increased Spell Damage if you have consumed an Elemental Infusion Recently
+29398|25% increased Chill Duration on Enemies
+29408|8% increased Mana Cost Efficiency
+29432|15% increased maximum Energy Shield
+29502|3% increased Cast Speed
+29611|+5 to any Attribute
+29652|10% increased Spell Damage
+29695|6% faster start of Energy Shield Recharge
+29763|Damage Penetrates 6% Lightning Resistance
+29800|+1 to maximum Lightning Infusions
+29875|20% of Damage is taken from Mana before Life if you've used a Mana Flask in the past 8 seconds
+29985|Minions deal 15% increased Damage
+30061|6% increased Curse Magnitudes
+30334|8% increased Ignite Duration on Enemies
+30346|+10 to maximum Energy Shield
+30494|+5 to any Attribute
+30523|Minions have 25% increased maximum Life|Minions have 25% increased Evasion Rating
+30539|5% chance to not destroy Corpses when Consuming them
+30546|Gain 8% of Damage as Extra Lightning Damage while Shapeshifted
+30554|Minions have 10% increased maximum Life
+30555|+5 to any Attribute
+30562|20% increased Evasion Rating|20% increased maximum Energy Shield|25% reduced effect of Curses on you
+30634|6% faster start of Energy Shield Recharge
+30643|10% increased Cooldown Recovery Rate for throwing Traps
+30704|5% increased Damage|Regenerate 0.1% of maximum Life per second
+30720|Minions have +13% to Chaos Resistance|Minions Gain 10% of Physical Damage as Chaos Damage
+30834|10% increased Mana Regeneration Rate
+30896|3% increased Skill Speed with Channelling Skills
+30959|Damage Penetrates 6% Cold Resistance
+30979|+5 to any Attribute
+30985|5% chance when collecting an Elemental Infusion to gain an additional Elemental Infusion of the same type
+31010|10% faster start of Energy Shield Recharge while Shapeshifted
+31037|Remnants you create have 10% increased effect
+31159|15% increased Life Regeneration Rate while stationary
+31169|10% increased Pin Duration
+31175|Minions have 40% increased Critical Damage Bonus
+31238|+5 to any Attribute
+31290|+5% of Armour also applies to Elemental Damage|4% faster start of Energy Shield Recharge
+31326|20% increased Ignite Magnitude|20% increased Ignite Duration on Enemies
+31517|Sealed Skills have 10% increased Seal gain frequency
+31554|15% increased Skill Effect Duration
+31630|6% faster start of Energy Shield Recharge
+31644|6% faster start of Energy Shield Recharge
+31697|10% increased Elemental Infusion duration
+31730|10% increased Pin Duration
+31755|You can apply +5 Maximum Impales on targets
+31773|Archon recovery period expires 25% faster
+31778|Damage Penetrates 6% Cold Resistance
+31820|10% increased Pin Duration
+31888|8% increased Mana Cost Efficiency
+31890|12% increased Armour|12% increased maximum Energy Shield
+31908|6% increased Curse Magnitudes
+31925|30% increased Damage per Curse on you|30% reduced effect of Curses on you|60% increased Energy Shield from Equipped Focus
+31928|6% of Physical Damage taken Recouped as Life
+31943|4% faster start of Energy Shield Recharge|8% increased Elemental Damage
+31950|+5 to any Attribute
+31977|10% increased Mana Regeneration Rate
+32009|20% increased Curse Duration
+32016|15% increased Spell Damage while wielding a Martial Weapon
+32094|Fragment Skills deal 50% increased Damage|Fragment Skills have 30% increased Detonation Time
+32128|Buffs on you expire 10% slower|20% increased speed of Recoup Effects
+32148|25% increased Damage with Flails
+32186|10% increased Accuracy Rating while Shapeshifted
+32194|+5 to any Attribute
+32239|12% increased Damage with Plant Skills
+32258|Minions have 12% increased maximum Life
+32271|30% increased Flammability Magnitude
+32309|15% increased Archon Buff duration
+32340|12% increased Cold Damage
+32367|10% increased Pin Buildup
+32399|2% increased Attack Speed|5% increased Cost Efficiency
+32404|15% increased Spell Damage if you've dealt a Critical Hit Recently
+32427|Damage Penetrates 6% Cold Resistance
+32438|13% increased Chaos Damage
+32443|12% increased Impale Magnitude
+32474|+5 to any Attribute
+32507|25% increased Critical Spell Damage Bonus|40% increased Magnitude of Impales inflicted with Spells
+32545|3% increased Skill Speed
+32549|8% increased Spell Damage|8% increased Attack Damage
+32597|12% increased Armour|12% increased maximum Energy Shield
+32654|20% increased Immobilisation Buildup with Ambushing Skills
+32660|15% increased Critical Damage Bonus
+32664|20% faster start of Energy Shield Recharge when not on Full Life|20% increased Evasion Rating while you have Energy Shield
+32671
+32681|12% increased Evasion Rating|4% faster start of Energy Shield Recharge
+32721|20% increased Damage with Hits against Blinded Enemies|20% increased Damage with Ambushing Skills
+32727|15% increased Magnitude of Impales inflicted with Spells
+32745|12% increased Physical Damage
+32763
+32764|+8% of Armour also applies to Elemental Damage
+32847|Minions deal 20% increased Damage with Command Skills
+32859|12% increased Damage with Plant Skills
+32923|5% increased Life Regeneration rate|10% increased effect of Arcane Surge on you
+32951|25% increased Skill Effect Duration
+32964|+6% of Armour also applies to Elemental Damage|3% faster start of Energy Shield Recharge
+32984|8% increased Poison Duration
+33093|4% increased Cast Speed for each different Spell you've Cast in the last eight seconds
+33104|17% increased Decay inflicted
+33112|40% increased Energy Shield from Equipped Focus
+33180|Spell Skills have 6% increased Area of Effect
+33225|Minions have +3% to Maximum Fire Resistances|Minions have +20% to Fire Resistance
+33229|Take -150 Physical Damage from Hits while you have Defiler|Lose 1 Defiler when you take Physical Damage from a Hit
+33240|12% increased Reservation Efficiency of Minion Skills
+33242|10% increased chance to inflict Ailments
+33254|10% increased Spell Damage
+33292|12% increased Lightning Damage
+33345|10% increased Mana Regeneration Rate
+33387|8% increased Poison Duration
+33393|10% increased Damage with Flails
+33402|5% increased Block chance
+33408|10% increased amount of Life Leeched while Shapeshifted
+33423|Spells Cast by Totems have 4% increased Cast Speed|Attacks used by Totems have 4% increased Attack Speed
+33556|8% increased Melee Damage
+33562|12% increased Damage while Shapeshifted
+33612|Minions deal 12% increased Damage
+33631
+33639|Skills have 5% chance to not remove Elemental Infusions but still count as consuming them
+33711|15% increased Shade duration
+33722|+5 to any Attribute
+33730|50% increased Stun Threshold while Channelling|Channelling Skills deal 25% increased Damage
+33755|15% increased Poison Duration|10% chance to Wither on Hit for 4 seconds per Necrotic Poison on targets
+33781|15% reduced Presence Area of Effect|6% increased Area of Effect
+33852|20% increased Cold Damage|10% increased Cast Speed while Chilled|5% reduced Movement Speed Penalty from using Cold Skills while moving
+33866|8% increased Attack Damage
+33922|Exposure you inflict lowers Resistances by an additional 5%
+33979|If you would gain a Charge, Allies in your Presence gain that Charge instead
+34006|15% increased maximum Energy Shield
+34030|Offerings have 15% increased Maximum Life
+34058|+5 to any Attribute
+34096|12% increased Spell Damage
+34143|16% increased Physical Damage
+34168|35% increased Damage if you've dealt a Critical Hit in the past 8 seconds
+34181|+3 to Maximum Rage
+34187|12% increased Damage with Plant Skills
+34199|Minions have 15% increased Critical Damage Bonus
+34233|5% increased Skill Speed|15% increased Mana Regeneration Rate
+34248|10% increased Mana Regeneration Rate
+34290|12% increased Ignite Magnitude
+34300|20% increased Mana Regeneration Rate|15% increased Mana Cost Efficiency
+34331|10% increased Fire Damage|10% increased Cold Damage
+34367|4% of Damage taken Recouped as Life
+34415|12% increased Physical Damage
+34473|3% increased Movement Speed|29% increased Chaos Damage|+13 to all Attributes|-7% to Chaos Resistance
+34490|10% Surpassing chance for Shapeshift Slam Skills you use yourself to cause an Aftershock
+34493|10% increased Damage|Minions deal 10% increased Damage
+34520|10% increased Physical Damage
+34531|Add 20% of maximum Energy Shield to your Stun Threshold|Add 20% of maximum Energy Shield to your Ailment Threshold
+34553|Minions deal 30% increased Damage if you've Hit Recently
+34617|+15% of Armour also applies to Elemental Damage|5% faster start of Energy Shield Recharge|Immune to Bleeding while Shapeshifted|Immune to Maim while Shapeshifted
+34621|15% increased Critical Damage Bonus
+34769|25% increased Life Regeneration rate
+34840|+5 to any Attribute
+34866|Remnants you create have 10% increased effect
+34871|Gain 2 Rage when Hit by an Enemy
+34990|12% increased Poison Duration
+35046|Final Echo of Cascadable Spells also Cascades to either side of the targeted Area along a random axis
+35151|15% increased Stun Threshold
+35171|Spell Skills have 6% increased Area of Effect
+35234|10% increased Projectile Damage
+35324|Ignites you inflict deal Damage 15% faster
+35369|35% increased Mana Regeneration Rate while stationary
+35380|10% increased Withered Magnitude
+35387|12% increased Cold Damage
+35408|40% increased Energy Shield from Equipped Focus
+35503|6% increased Mana Regeneration Rate|10% increased Magnitude of Shock you inflict
+35560|Minions deal 10% increased Damage with Command Skills for each different type of Persistent Minion in your Presence
+35564|15% increased Spell Damage|10% reduced Projectile Speed for Spell Skills
+35602|Offerings have 30% reduced Maximum Life
+35645|Minions have 20% increased Cooldown Recovery Rate for Command Skills
+35720|10% increased Spell Damage|+10 to Strength
+35745|2% chance that if you would gain Endurance Charges, you instead gain up to maximum Endurance Charges
+35760|10% increased Elemental Damage
+35831|10% increased Mana Regeneration Rate
+35849|Regenerate 0.5% of maximum Life per second|40% increased Life Regeneration Rate while stationary
+35896|+5 to any Attribute
+35918|40% increased Presence Area of Effect|8% reduced Area of Effect
+35965|15% increased Damage with Ambushing Skills
+35966|Regenerate 0.5% of maximum Life per second if you have been Hit Recently|10% of Damage taken Recouped as Life
+35974|8% increased Totem Life|8% increased Mana Cost Efficiency of Skills used by Totems
+36025|Minions deal 12% increased Damage
+36100|Gain 8% of Damage as Extra Fire Damage while Shapeshifted
+36130
+36197|30% increased Totem Placement speed
+36250|15% increased Life Regeneration rate while Shapeshifted
+36270|15% increased Stun Buildup
+36286|10% increased Spell Damage|Minions deal 10% increased Damage
+36290|Gain Deflection Rating equal to 5% of Evasion Rating|4% faster start of Energy Shield Recharge
+36293|Damage Penetrates 6% Lightning Resistance
+36302|8% increased Cast Speed
+36333|Empowered Attacks deal 20% increased Damage|Enemies you kill with Empowered Attacks have a 10% chance to Explode, dealing a tenth of their maximum Life as Fire Damage
+36358|13% increased Chaos Damage
+36379|10% increased Mana Regeneration Rate
+36383|10% increased Pin Duration
+36408|35% increased Physical Damage
+36450|12% increased Spell Damage while on Full Energy Shield
+36474|15% reduced effect of Curses on you
+36478|10% increased Attack Damage
+36479|Gain 5% of Damage as Extra Lightning Damage|30% increased chance to Shock
+36507|Minions have 20% increased maximum Life|Minions Regenerate 3% of maximum Life per second|Minions have +13% to Chaos Resistance
+36602|15% increased Critical Damage Bonus
+36623|10% reduced Energy Shield Recharge Rate|20% faster start of Energy Shield Recharge
+36639|20% increased Curse Duration
+36746|6% faster start of Energy Shield Recharge
+36776|Your Shades are Spectral
+36778|15% increased chance to Shock
+36782|15% increased Freeze Buildup
+36814|20% increased Curse Duration
+36880|15% increased effect of Arcane Surge on you
+36931|15% increased Stun Buildup|25% increased Attack Damage
+36994|15% increased maximum Energy Shield
+37164|10% increased Magnitude of Non-Damaging Ailments you inflict
+37187|20% increased Damage against Immobilised Enemies while Shapeshifted
+37250|10% increased Attack Area Damage
+37279|8% increased Mana Regeneration Rate|8% increased Elemental Damage
+37327|10% increased Mana Regeneration Rate
+37372|3% increased Attack and Cast Speed with Lightning Skills
+37415|12% increased Cold Damage
+37484|100% more Maximum Rage Regenerate 1 Rage per second per 4 Rage spent Recently No Rage effect
+37543|15% increased Life Regeneration rate|15% increased Mana Regeneration Rate|12% increased Cast Speed while on Full Mana
+37593|Remnants can be collected from 20% further away
+37594|Minions deal 12% increased Damage
+37608|10% increased Physical Damage
+37609|12% increased Armour|12% increased maximum Energy Shield
+37619|20% increased Fire Damage|5% Surpassing chance for Slam Skills to cause an Aftershock
+37691|10% increased Attack Damage
+37694|20% increased Fire Damage
+37778|20% reduced Spirit Reservation Efficiency of Skills|40% increased Reservation Efficiency of Minion Skills
+37787|20% increased Mana Recovery from Flasks|2% of Damage is taken from Mana before Life if you've used a Mana Flask in the past 8 seconds
+37806|60% chance for Lightning Skills to Chain an additional time
+37876|10% increased Spell Damage
+37967|Enemies standing on Chilled Ground take 25% increased Fire Damage|Enemies standing on Ignited Ground take 25% increased Cold Damage
+37974|15% increased maximum Energy Shield
+37991|6% increased Curse Magnitudes
+38068|24% increased Flammability Magnitude|12% increased Freeze Buildup|12% increased chance to Shock
+38069|Meta Skills gain 8% increased Energy
+38103|8% increased Stun Threshold|8% increased Skill Effect Duration
+38105|15% increased maximum Energy Shield
+38111|8% of Damage taken Recouped as Life|25% increased speed of Recoup Effects
+38124|15% increased Totem Damage
+38143|+5 to any Attribute
+38300|30% increased Flammability Magnitude
+38338|10% increased Elemental Damage
+38368|3% of Damage taken Recouped as Life|6% increased speed of Recoup Effects
+38420|10% increased Mana Regeneration Rate
+38433|Minions have 10% increased maximum Life
+38532|25% chance when you gain a Power Charge to gain an additional Power Charge
+38535|Damage Penetrates 8% of Enemy Elemental Resistances|5% increased Attack and Cast Speed with Elemental Skills
+38541|15% increased Critical Damage Bonus
+38545|20% increased Mana Recovery from Flasks|2% of Damage is taken from Mana before Life if you've used a Mana Flask in the past 8 seconds
+38578|+2 to Limit for Elemental Skills
+38596|15% reduced effect of Curses on you
+38614|12% chance for Spell Skills to fire 2 additional Projectiles
+38615
+38646|+20 to Armour
+38668|15% increased Evasion Rating
+38676|10% increased Attack Damage
+38696|12% increased Fire Damage
+38697|8% increased Block chance
+38732|+5 to any Attribute
+38827|12% increased Armour|12% increased maximum Energy Shield
+38835|8% increased speed of Recoup Effects
+38856|+5 to any Attribute
+38965|+1 to maximum number of Elemental Infusions
+38969|10% increased Accuracy Rating|Gain Accuracy Rating equal to your Intelligence
+38972|Minions Revive 25% faster
+39037|+5 to any Attribute
+39087
+39105|8% increased Poison Duration
+39130|12% increased Spell Damage with Spells that cost Life
+39131|+5 to any Attribute
+39204|20% of Damage is taken from Mana before Life|20% increased Effect of Arcane Surge on you per ten percent missing Mana
+39228|Damage Penetrates 6% Fire Resistance
+39280|10% increased Skill Effect Duration
+39423|Damage Penetrates 6% Lightning Resistance
+39461|Minions have 6% increased maximum Life|Minions deal 6% increased Damage
+39515|12% increased Fire Damage
+39540|15% increased Critical Damage Bonus
+39567|+25 to Intelligence
+39640|All Damage from Hits Contributes to Shock Chance
+39716|30% increased Flammability Magnitude
+39752|10% increased Duration of Ignite, Shock and Chill on Enemies
+39886|+5 to any Attribute
+39935|All bonuses from Equipped Amulet apply to your Minions instead of you
+39964|10% increased Mana Regeneration Rate
+39987|7% increased Chaos Damage|5% increased Skill Effect Duration
+39990|20% increased Skill Effect Duration|Debuffs you inflict have 10% increased Slow Magnitude
+40006|5% increased Life Regeneration rate|10% increased Presence Area of Effect
+40068|15% increased Freeze Buildup
+40073|Gain 5% of Lightning damage as Extra Cold damage|40% increased chance to Shock
+40166|8% increased Attack Speed|15% increased Cost Efficiency
+40171|20% increased Mana Regeneration rate while in Stealth
+40200|Minions deal 12% increased Damage
+40276|12% increased Physical Damage
+40313|8% increased Archon Buff duration|5% increased effect of Archon Buffs on you
+40345|25% reduced Curse Duration|18% increased Curse Magnitudes
+40377|+5% of Armour also applies to Elemental Damage|4% faster start of Energy Shield Recharge
+40399|25% chance for Trigger skills to refund half of Energy Spent
+40453|Meta Skills gain 8% increased Energy
+40462|Poisons you inflict deal Damage 5% faster
+40511|Minions have 12% increased maximum Life
+40691|6% faster start of Energy Shield Recharge
+40783|+5 to any Attribute
+40894|Minions have 10% increased maximum Life
+40929|15% increased Archon Buff duration
+40985|15% chance for Remnants you create to grant their effects twice
+41029|+5 to any Attribute
+41033|Offerings cannot be damaged if they have been created Recently
+41044|3% of Damage taken Recouped as Mana
+41105|2% of Damage taken Recouped as Life|5% increased speed of Recoup Effects
+41129|12% increased Damage with Hits against Enemies affected by Elemental Ailments
+41130|10% increased Spell Damage|Minions deal 10% increased Damage
+41159|8% increased Mana Regeneration Rate|8% increased Elemental Damage
+41372|10% increased maximum Energy Shield|6% increased Mana Regeneration Rate
+41394|Archon Buffs also grant +20% to all Elemental Resistances|Archon Buffs also grant 10% increased Movement Speed
+41437|10% increased Mana Regeneration Rate
+41497|Minions have 8% increased maximum Life|Minions have +7% to Chaos Resistance
+41511|Minions deal 15% increased Damage with Command Skills
+41573|Damage Penetrates 6% Fire Resistance
+41601|20% increased Poison Duration|1% increased Magnitude of Poison you inflict per Impale on target
+41609|15% increased Energy Shield Recharge Rate while Shapeshifted
+41645|10% increased Physical Damage
+41654|Offerings have 15% increased Maximum Life
+41669|12% increased Cold Damage
+41701|10% increased Endurance Charge Duration|10% increased Armour if you've consumed an Endurance Charge in the past 8 seconds
+41747|10% increased Damage with Flails
+41838|8% increased Stun Threshold|8% increased Skill Effect Duration
+41905|Minions Revive 15% faster|Recover 2% of maximum Life when one of your Minions is Revived
+41935|25% increased Stun Threshold while Shapeshifted|40% increased Armour while Shapeshifted|+1% to Maximum Fire Resistance while Shapeshifted
+41965|8% increased Spell Damage
+41972|Gain 6% of Elemental Damage as Extra Cold Damage|Damage Penetrates 18% Cold Resistance
+41991|Minions Revive 10% faster
+42045|Gain Elemental Archon when your Energy Shield Recharge begins
+42059|Empowered Attacks deal 16% increased Damage
+42064|17% increased Decay inflicted
+42070|20% increased Elemental Damage with Attacks|15% increased Accuracy Rating|+10 to Dexterity
+42076|4% reduced Flask Charges used from Mana Flasks
+42077|12% faster start of Energy Shield Recharge|+12 to Intelligence
+42127|Damage Penetrates 6% Fire Resistance
+42245|Meta Skills have 20% increased Reservation Efficiency
+42290|6% increased Curse Magnitudes
+42339|5% chance to create an additional Remnant
+42379|+5 to any Attribute
+42522|When collecting an Elemental Infusion, gain another different Elemental Infusion
+42614|Offering Skills have 30% reduced Duration
+42680|Fire Spells Convert 100% of Fire Damage to Chaos Damage Chaos Damage from Fire Spells Contributes to Flammability and Ignite Magnitudes Ignite inflicted with Fire Spells deals Chaos Damage instead of Fire Damage
+42736|+5 to any Attribute
+42750|10% increased Attack Damage
+42818|10% increased Fire Damage|20% increased Mana Recovery from Flasks
+42825|6% faster start of Energy Shield Recharge
+42857|10% increased Attack Damage
+42914|15% increased Damage with Flails|6% increased Attack Speed with Flails
+42999|13% increased Chaos Damage
+43036|10% increased Mana Regeneration Rate
+43139|20% increased Damage for each type of Elemental Ailment on Enemy
+43281|Triggered Spells deal 16% increased Spell Damage
+43282|12% increased Elemental Damage while Shapeshifted
+43303|12% increased Lightning Damage
+43324|8% of Skill Mana Costs Converted to Life Costs
+43366|Minions have 12% additional Physical Damage Reduction
+43385|Minions deal 15% increased Damage
+43443|15% increased Damage with Flails
+43460|10% increased Armour while Shapeshifted|+5% of Armour also applies to Elemental Damage while Shapeshifted
+43557|Minions have 15% increased Critical Damage Bonus
+43576|10% increased Mana Regeneration Rate
+43588|8% increased Spell Damage|8% increased Attack Damage
+43633|20% faster start of Energy Shield Recharge while affected by an Archon Buff|30% increased Archon Buff duration
+43713|Offering Skills have 20% increased Area of Effect
+43721|21% increased Chaos Damage|11% increased Life Cost of Skills|3% of Skill Mana Costs Converted to Life Costs
+43736|6% faster start of Energy Shield Recharge
+43842|10% increased effect of Archon Buffs on you
+43854|20% reduced Presence Area of Effect|12% increased Area of Effect
+43893|10% increased Elemental Damage
+43939|Enemies Ignited by you permanently take 1% increased Fire Damage for each second they have ever been Ignited by you, up to a maximum of 10%
+43941|3% increased Skill Speed while Shapeshifted
+43964|15% increased Stun Buildup
+43979|Minions deal 6% increased Damage|Minions have 8% increased Cooldown Recovery Rate for Command Skills
+44005|15% reduced Spell Damage|6% increased Cast Speed for each different Spell you've Cast in the last eight seconds
+44082|6% faster start of Energy Shield Recharge
+44098|Add 8% of maximum Energy Shield to your Stun Threshold|Add 8% of maximum Energy Shield to your Ailment Threshold
+44188|10% increased Power Charge Duration|10% increased Elemental Infusion duration
+44191|12% increased Cold Damage
+44201|6% chance for Spell Skills to fire 2 additional Projectiles
+44213|12% increased Armour|4% faster start of Energy Shield Recharge
+44223|15% increased Critical Damage Bonus
+44255|Minions have 10% increased maximum Life
+44293|5% increased Cast Speed|10% increased Cast Speed when on Full Life
+44299|25% increased maximum Energy Shield|5% of Maximum Life Converted to Energy Shield
+44309|Companions deal 15% increased Damage
+44343|+5 to any Attribute
+44344|+5 to any Attribute
+44360|10% increased Magnitude of Poison you inflict
+44372|6% increased Spell Damage|2% increased Cast Speed
+44373|Unwithered enemies are Withered for 8 seconds when they enter your Presence|20% increased Withered Magnitude
+44405|12% increased Lightning Damage
+44420|15% increased Critical Damage Bonus
+44452|5% increased Skill Effect Duration|12% increased Physical Damage
+44455|12% increased Cold Damage
+44484|Remnants can be collected from 25% further away
+44485|Companions deal 15% increased Damage
+44495|+5 to any Attribute
+44498|15% increased Exposure Effect
+44560|20% increased Cold Damage
+44563|Debuffs you inflict have 4% increased Slow Magnitude|20% increased Hinder Duration
+44628|3% increased Attack Speed
+44669|10% increased Skill Effect Duration
+44690|8% reduced Skill Effect Duration
+44733|+5 to any Attribute
+44783|10% increased Spell Area Damage
+44871|+10 to maximum Energy Shield
+44872|+5 to any Attribute
+44896|Shades have 15% increased maximum Life
+44914|30% increased Damage against High Alert Enemies|30% increased Flask Charges gained on kill from High Alert Enemies
+44917|Add 20% of maximum Energy Shield to your Stun Threshold|20% increased Stun Threshold while on Full Life
+44951|Minions deal 10% increased Damage
+45086|Gain 3% of Physical Damage as extra Chaos Damage
+45111|20% increased Curse Duration
+45202|Your Totem Limit is doubled No Charge requirement for placing Totems Totems reserve 75 Spirit each
+45230|10% increased Area of Effect of Curses
+45319|8% increased Spell Damage
+45333|15% increased effect of Archon Buffs on you
+45343|Minions have 8% increased Area of Effect
+45350|Invocated Spells deal 15% increased Damage
+45354|Aura Skills have 5% increased Magnitudes
+45377|12% increased Cold Damage
+45400|Totems gain +3% to all Maximum Elemental Resistances|20% increased Area of Effect for Skills used by Totems
+45422|+15 to Maximum Rage|200% faster start of inherent Rage loss
+45481|10% increased Mana Regeneration Rate
+45497|10% increased Elemental Damage
+45522|15% increased Spell Damage if you have consumed an Elemental Infusion Recently
+45530|Minions cause 15% increased Stun Buildup
+45569|15% increased Critical Spell Damage Bonus
+45570|Offering Skills have 20% increased Area of Effect
+45632|20% increased Mana Regeneration Rate|15% increased Mana Cost Efficiency
+45874|Fissure Skills have +1 to Limit
+45880|8% increased speed of Recoup Effects
+45885|+5 to any Attribute
+45899|6% increased Fire Damage|5% increased Area of Effect
+45918|All Damage is taken from Mana before Life 50% less Mana Recovery Rate
+45922|17% increased Decay inflicted
+45923|+5 to any Attribute
+45993|10% increased Pin Duration
+46017|15% increased Life Regeneration Rate while stationary
+46034|+5 to any Attribute
+46069|12% increased Magnitude of Poison you inflict
+46124|Regenerate 2% of maximum Mana per second if you have collected a Remnant Recently
+46157|20% chance for Lightning Skills to Chain an additional time
+46275|Add 8% of maximum Energy Shield to your Stun Threshold|Add 8% of maximum Energy Shield to your Ailment Threshold
+46300|30% increased Flammability Magnitude
+46318|+6% of Armour also applies to Elemental Damage|3% faster start of Energy Shield Recharge
+46325|10% increased Melee Damage
+46358|+5 to any Attribute
+46365|Your Minions are Gigantic|25% reduced Reservation Efficiency of Minion Skills
+46380|20% increased Power Charge Duration
+46384|20% reduced Armour|30% increased Block chance
+46399|Gain 1 Rage on Melee Hit
+46554|+5 to any Attribute
+46572|15% increased Damage with Hits against Pinned Enemies
+46604|13% increased Chaos Damage
+46628|+5 to any Attribute
+46643|17% increased Decay inflicted
+46742|Create Lightning Infusion Remnants instead of Fire Create Cold Infusion Remnants instead of Lightning Create Fire Infusion Remnants instead of Cold
+46819|+5 to any Attribute
+46972|10% increased Cast Speed if you've used a Mana Flask in the past 8 seconds|Mana Flasks gain 0.25 charges per Second
+46989|Spell Skills have 6% increased Area of Effect
+47009|10% increased Attack Area Damage
+47055
+47155|Minions deal 10% increased Damage
+47168|+5 to any Attribute
+47177|+5 to any Attribute
+47235|Enemies Blinded by you have 15% reduced Critical Hit Chance
+47252|16% increased Mana Regeneration Rate while stationary
+47270|40% increased Freeze Buildup|20% increased Freeze Duration on Enemies
+47284|Minions have +20% to Cold Resistance
+47307|3% increased Cast Speed
+47359|Triggered Spells deal 16% increased Spell Damage
+47420|Temporary Minion Skills have +2 to Limit of Minions summoned|20% increased Minion Duration
+47441|Offerings have 30% increased Maximum Life|Recover 3% of maximum Life when you create an Offering
+47555|+5 to any Attribute
+47591|3% of Damage taken Recouped as Mana
+47614|Triggered Spells deal 14% increased Spell Damage
+47635|Damage Penetrates 10% Lightning Resistance if on Low Mana|Damage Penetrates 15% Lightning Resistance
+47754|10% increased Cold Damage
+47759|You can apply an additional Curse Double Activation Delay of Curses
+47821|Offering Skills have 15% increased Buff effect
+47931|+5 to any Attribute
+47976|+5 to any Attribute
+48030|15% increased maximum Energy Shield
+48160|Allies in your Presence deal 20% increased Damage|10% reduced Damage
+48198|4% increased Movement Speed|15% increased Mana Regeneration Rate|+5 to Dexterity and Intelligence
+48264|Aura Skills have 5% increased Magnitudes
+48305|+5 to any Attribute
+48314|3% increased Skill Speed while Shapeshifted
+48387|12% increased Physical Damage
+48524|25% increased Life Regeneration rate|25% of Spell Mana Cost Converted to Life Cost
+48530|6% increased Spell Damage with Spells that cost Life|8% of Spell Mana Cost Converted to Life Cost
+48552|+5 to any Attribute
+48565|20% increased Damage|Minions deal 20% increased Damage
+48581|24% increased Damage with Hits against Enemies affected by Elemental Ailments|30% increased chance to inflict Ailments against Rare or Unique Enemies
+48611|Minions have +8% to all Elemental Resistances
+48614|20% increased Presence Area of Effect|3% reduced Area of Effect
+48618|10% increased Mana Regeneration Rate
+48658|30% increased Freeze Buildup|20% increased Chill Duration on Enemies|20% increased Magnitude of Chill you inflict
+48699|Gain 15% of Damage as Extra Cold Damage while on Chilled Ground|40% reduced Effect of Chill on you
+48736|+5 to any Attribute
+48774|20% of Physical Damage taken Recouped as Life
+48805|12% increased Physical Damage
+48821|15% increased Critical Spell Damage Bonus
+48828|2% chance that if you would gain Frenzy Charges, you instead gain up to your maximum number of Frenzy Charges
+48925|8% increased Skill Effect Duration per Enemy you've Frozen in the past 8 seconds, up to 40%
+48979|8% increased Totem Life|8% increased Mana Cost Efficiency of Skills used by Totems
+49046|+5 to any Attribute
+49088|Minions deal 30% increased Physical Damage
+49153|30% increased Damage|Minions deal 30% increased Damage
+49172|3% increased Skill Speed with Channelling Skills
+49189|Remnants can be collected from 50% further away|Remnants you create reappear once, 3 seconds after being collected
+49214|15% increased amount of Life Leeched while Shapeshifted|15% increased Life Regeneration rate while Shapeshifted|+1% to Maximum Cold Resistance while Shapeshifted
+49220|8% increased Skill Speed|+5 to Dexterity and Intelligence
+49235|6% faster start of Energy Shield Recharge
+49256|12% increased Armour|12% increased maximum Energy Shield
+49258|21% increased Chaos Damage|11% increased Life Cost of Skills|3% of Skill Mana Costs Converted to Life Costs
+49357|+5 to any Attribute
+49363|Storm and Plant Spells: • deal 50% more damage • cost 50% less • have 75% less duration
+49370|30% increased Damage with Flails
+49455|15% increased maximum Energy Shield
+49512|+5 to any Attribute
+49537|3% increased Attack and Cast Speed with Elemental Skills
+49543|3% reduced Skill Speed|Allies in your Presence have 6% increased Attack Speed|Allies in your Presence have 6% increased Cast Speed
+49547|5% of Physical Damage prevented Recouped as Energy Shield per monster Power Energy Shield does not Recharge You cannot Recover Energy Shield from Regeneration You cannot Recover Energy Shield to above Armour
+49581|25% increased Mana Recovery from Flasks
+49593|10% increased Damage|Minions deal 10% increased Damage
+49652|6% increased Hazard Area of Effect
+49691|+16 to Evasion Rating
+49694|6% of Physical Damage taken Recouped as Life
+49740|60% reduced Ice Crystal Life
+49759|20% increased chance to Shock
+49769|7% chance to Avoid Death from Hits
+49804|15% increased Exposure Effect
+49819|1% Increased Blind Effect per Darkness spent in the last 8 seconds up to 30%|1% Increased Chaos Damage per Darkness spent in the last 8 seconds up to 30%
+49830|Fragment Skills have 8% increased Area of Effect
+49929|30% increased Skill Effect Duration
+49976|4% of Damage is taken from Mana before Life
+49984|40% increased Spell Damage while wielding a Martial Weapon|+10 to Dexterity
+50084|10% increased Spell Damage|10% increased Attack Damage
+50104|+5 to any Attribute
+50107|15% reduced effect of Curses on you
+50118|Companions have +12% to all Elemental Resistances|Companions have 12% increased maximum Life
+50121|12% increased Cold Damage
+50150|8% increased Mana Regeneration Rate|8% increased Elemental Damage
+50184|12% increased Magnitude of Poison you inflict
+50216|2% increased Skill Speed|5% increased Mana Regeneration Rate
+50268|8% increased Cold Damage|8% increased Lightning Damage
+50336|Skills have 5% chance to not remove Elemental Infusions but still count as consuming them
+50359|You can apply +2 Maximum Impales on targets
+50423|+5 to any Attribute
+50483|Minions have 8% increased Area of Effect
+50485|20% increased Area of Effect of Curses|10% increased Curse Magnitudes|Enemies you Curse are Hindered, with 15% reduced Movement Speed
+50498|20% increased Lightning Damage|15% increased Mana Cost Efficiency
+50510|5% increased Block chance
+50535|15% increased effect of Archon Buffs on you
+50558|Aura Skills have 5% increased Magnitudes
+50574|3% of Physical Damage taken Recouped as Life|5% increased Physical Damage
+50588|8% increased Accuracy Rating
+50626|+10 to Armour|+5 to maximum Energy Shield
+50635|3% increased Attack Speed
+50715|+1 to maximum Cold Infusions
+50720|Minions deal 10% increased Damage
+50755|+8 to Intelligence
+50816|+8 to Intelligence
+50817|4% of Damage is taken from Mana before Life
+50820|15% increased Glory generation
+50837|Minions deal 6% increased Damage|Minions have 8% increased Cooldown Recovery Rate for Command Skills
+50847|10% increased Damage with Flails
+50864
+50881|15% reduced effect of Curses on you
+50908|10% chance that if you would gain Endurance Charges, you instead gain up to maximum Endurance Charges
+51040|Gain Deflection Rating equal to 5% of Evasion Rating|4% faster start of Energy Shield Recharge
+51105|Meta Skills have 10% increased Reservation Efficiency|10% increased Mana Cost Efficiency of Skills used by Totems
+51169|15% faster start of Energy Shield Recharge
+51184|20% increased Spell Damage|+10 to Intelligence
+51194|10% increased Elemental Infusion duration
+51234|15% increased effect of Archon Buffs on you
+51303|10% increased Elemental Infusion duration
+51328|12% increased Cold Damage
+51335|40% increased Flammability Magnitude|20% increased Freeze Buildup|20% increased chance to Shock
+51416|3% increased Cast Speed
+51477|15% increased Damage with Ambushing Skills
+51565|6% chance for Spell Skills to fire 2 additional Projectiles
+51618|15% increased Life Regeneration rate|6% of Skill Mana Costs Converted to Life Costs
+51741|+5 to any Attribute
+51797|4% of Damage taken Recouped as Life
+51807|Companions have 12% increased maximum Life|10% increased Armour, Evasion and Energy Shield while your Companion is in your Presence
+51820|Totems' Action Speed cannot be modified to below base value|50% reduced Slowing Potency of Debuffs on You while you have a Totem
+51891|8% of Damage is taken from Mana before Life|+15 to Intelligence
+51892|10% increased Power Charge Duration|10% increased Elemental Infusion duration
+51934|10% increased Mana Cost Efficiency|Triggered Spells deal 40% increased Spell Damage
+51968|20% increased Flammability Magnitude|10% increased Freeze Buildup|10% increased chance to Shock
+52106|3% increased Cast Speed
+52115|40% increased Mana Regeneration Rate while on Full Life
+52191|53% increased Chaos Damage|Lose 3% of maximum Life and Energy Shield when you use a Chaos Skill
+52199|40% increased Exposure Effect
+52229|Orb Skills have +1 to Limit
+52241|Recover 1% of maximum Mana on Kill
+52254|6% increased Curse Magnitudes
+52260|Meta Skills gain 8% increased Energy
+52319|+5 to any Attribute
+52351|Meta Skills gain 8% increased Energy
+52429|3% increased Cast Speed
+52440|Companions deal 12% increased Damage|10% increased Damage while your Companion is in your Presence
+52454|13% increased Chaos Damage
+52615|Spell Skills have 6% increased Area of Effect
+52676|16% increased Minion Duration
+52695|10% increased Physical Damage
+52704|25% increased Mana Recovery from Flasks
+52764|Every Rage also grants 2% increased Spell Damage
+52765|10% increased Mana Regeneration Rate
+52774|30% increased Flammability Magnitude
+52799|15% increased Freeze Buildup
+52971|Gain Deflection Rating equal to 8% of Evasion Rating|8% faster start of Energy Shield Recharge|10% increased Mana Cost Efficiency|10% increased Reservation Efficiency of non-Minion Skills
+52973|15% increased Critical Spell Damage Bonus
+52977|30% increased Damage with Hits against Pinned Enemies|Impales inflicted on targets Pinned by you have 50% increased Magnitude
+52980|+8 to Evasion Rating|+5 to maximum Energy Shield
+53030|25% increased Ignite Magnitude|+10 to Strength
+53207|Damage Penetrates 6% Lightning Resistance
+53266|3% increased Attack and Cast Speed with Lightning Skills
+53324|15% Surpassing Chance to gain a Puppet Master stack whenever you use a Command Skill
+53329|15% increased Flammability Magnitude|8% increased Ignite Magnitude
+53354|10% increased amount of Life Leeched while Shapeshifted
+53396|+5 to any Attribute
+53444|12% increased Minion Duration
+53471|15% increased Damage with Hits against Blinded Enemies
+53524|15% increased Magnitude of Impales inflicted with Spells
+53560|20% chance for Lightning Skills to Chain an additional time
+53632|12% increased Fire Damage
+53675|15% increased Presence Area of Effect
+53697|+5 to any Attribute
+53756|17% increased Decay inflicted
+53795|15% Surpassing Chance to gain a Puppet Master stack whenever you use a Command Skill
+53804|10% increased Fire Damage
+53893|Companions deal 12% increased Damage|10% increased Damage while your Companion is in your Presence
+53910|5% reduced maximum Life|-10% to all Elemental Resistances|Minions Recoup 30% of Damage taken as Life|Minions Gain 20% of Elemental Damage as Extra Chaos Damage
+53935|100% increased Stun Threshold for each time you've been Stunned Recently
+53938|10% increased Attack Damage
+53941|10% faster start of Energy Shield Recharge|20% increased Evasion Rating if you haven't been Hit Recently|3% increased Movement Speed while you have Energy Shield
+53960|+5 to any Attribute
+53975|10% increased Spell Damage
+54036|Minions deal 10% increased Damage
+54067|5% chance to Gain Arcane Surge when you deal a Critical Hit
+54288|4% of Damage taken Recouped as Life
+54297|21% increased Chaos Damage|11% increased Life Cost of Skills|3% of Skill Mana Costs Converted to Life Costs
+54311|30% increased Flammability Magnitude
+54351|Recover 1% of maximum Life on Kill
+54378|Recover 1% of maximum Mana when you consume a Power Charge
+54425|Increases and Reductions to Mana Regeneration Rate also apply to amount of Mana Recovered by Flasks
+54453|Minions have 6% increased maximum Life|Minions deal 6% increased Damage
+54521|+5 to any Attribute
+54632|Minions have 8% increased maximum Life|Minions have +7% to Chaos Resistance
+54640|Debuffs you inflict have 5% increased Slow Magnitude|25% increased Physical Damage
+54708|10% increased Mana Regeneration Rate
+54725|3% increased Curse Magnitudes|10% faster Curse Activation
+54733|15% increased Effect of Puppet Master
+54805|30% increased Damage with Hits against Hindered Enemies|Debuffs you inflict have 10% increased Slow Magnitude
+54814|30% increased Presence Area of Effect|4% increased Spirit
+54868|12% increased Fire Damage
+54883|13% increased Chaos Damage
+54911|80% increased Flammability Magnitude|Enemies Ignited by you have -5% to Fire Resistance
+54962|15% increased Life Regeneration Rate while stationary
+54964|10% increased Damage|Minions deal 10% increased Damage
+55041|8% increased Spell Damage|5% reduced Projectile Speed for Spell Skills
+55048|Deal 20% more Damage for 8 seconds when you are Hit by an Enemy when on Low Life Hits against you have 50% more Critical Damage Bonus
+55088|15% increased Critical Damage Bonus
+55101|10% increased Elemental Damage
+55104|10% increased Spell Damage
+55149|Gain 11% of Damage as Extra Chaos Damage
+55180|3% increased Movement Speed|Minions have 20% increased Movement Speed|Minions have 8% increased Attack and Cast Speed
+55241|4% chance for Spell Skills to fire 2 additional Projectiles
+55250|Damage Penetrates 6% Cold Resistance
+55276|+5 to any Attribute
+55342|+5 to any Attribute
+55375|Minions have 15% increased maximum Life|5% increased Life and Mana Regeneration Rate for each Minion in your Presence, up to a maximum of 40%
+55405|15% increased Damage if you have Consumed a Corpse Recently
+55412|8% reduced Slowing Potency of Debuffs on You
+55420|6% increased Curse Magnitudes
+55422|12% increased Physical Damage
+55450|Companions in your Presence have Onslaught while you are Shapeshifted
+55507|10% increased Elemental Damage
+55554|15% increased chance to Shock
+55568|16% reduced Skill Effect Duration|10% increased Cooldown Recovery Rate
+55572|10% increased Fire Damage|10% increased Cold Damage
+55575|Gain 3% of Physical Damage as extra Chaos Damage
+55596|15% increased Critical Damage Bonus
+55635|Companions deal 12% increased Damage|10% increased Damage while your Companion is in your Presence
+55668|+5 to any Attribute
+55672|10% increased Accuracy Rating while Shapeshifted
+55708|Gain 6% of Elemental Damage as Extra Lightning Damage|Damage Penetrates 18% Lightning Resistance
+55807|10% increased Mana Regeneration Rate
+55829|6% increased Area of Effect for Attacks
+55847|200% increased Ice Crystal Life
+55872|Offering Skills have 15% increased Buff effect
+55888|12% increased Armour|12% increased maximum Energy Shield
+55897|20% increased Mana Regeneration Rate while Shapeshifted
+55901|12% increased damage with Shades
+55909|15% increased Spell Damage if you have consumed an Elemental Infusion Recently
+55938|10% increased effect of Archon Buffs on you
+55982|15% increased Impale Magnitude per Necrotic Poison on target, up to a maximum of 45%
+56045|+5 to any Attribute
+56063|29% increased Chaos Damage|15% increased Skill Effect Duration
+56090|12% increased Spell Damage|8% increased Magnitude of Poison you inflict
+56112|Remove Ignite when you Warcry
+56174|30% increased Armour while stationary
+56176|17% increased Decay inflicted
+56214|8% increased Ignite Duration on Enemies
+56216|+5 to any Attribute
+56219|Inherent loss of Rage is 15% slower
+56237|12% increased Spell Damage for each different Non-Instant Attack you've used in the past 8 seconds
+56284|Minions have 5% increased Attack and Cast Speed
+56336|3% increased Curse Magnitudes|10% faster Curse Activation
+56349|Maximum Life is 1 Immune to Chaos Damage and Bleeding
+56360|20% increased Power Charge Duration
+56368|15% increased Life Regeneration rate while Shapeshifted
+56409|24% increased Flammability Magnitude|12% increased Freeze Buildup|12% increased chance to Shock
+56453|40% increased Attack Damage while on Full Life|60% increased Attack Damage while on Low Life
+56466|Spells Gain 12% of Damage as extra Chaos Damage
+56547|12% increased Damage with Plant Skills
+56564|+8 to Intelligence
+56638|25% increased Stun Threshold if you haven't been Stunned Recently
+56640|15% increased Critical Spell Damage Bonus
+56649|Damage Penetrates 6% Cold Resistance
+56651|10% increased Projectile Damage
+56703|3% increased Cast Speed
+56762|3% increased Cast Speed
+56844|15% increased Archon Buff duration
+56876|20% increased Power Charge Duration
+56890|Shapeshift Skills have 30% increased Skill Effect Duration
+56914|Damage Penetrates 6% Lightning Resistance
+56935|+5 to any Attribute
+56956|Minions have 8% increased maximum Life|Minions have +7% to Chaos Resistance
+56987|25% increased Mana Recovery from Flasks
+57021|Minions have 8% increased Area of Effect
+57079|Temporary Minion Skills have +2 to Limit of Minions summoned
+57089|Companions have 12% increased maximum Life|10% increased Armour, Evasion and Energy Shield while your Companion is in your Presence
+57110|+20 to maximum Life|10% of Damage taken Recouped as Life
+57178|15% increased Critical Spell Damage Bonus
+57202|17% increased Stun Threshold
+57230|10% increased Physical Damage
+57273|12% increased Damage while Shapeshifted
+57373|30% increased Flammability Magnitude
+57386|17% increased Elemental Ailment Threshold
+57397|15% increased Mana Recovery from Flasks|12% increased Spell Damage if you've used a Mana Flask in the past 8 seconds
+57424|10% increased Mana Regeneration Rate
+57513|Convert 100% of maximum Energy Shield to maximum Mana Mana Costs are Doubled
+57538|2% increased Magnitude of Curses you inflict on targets per Impale on them up to 20%
+57555|15% increased Critical Spell Damage Bonus
+57596|8% of Skill Mana Costs Converted to Life Costs
+57626|10% increased Fire Damage|10% increased Cold Damage
+57710|+5 to any Attribute
+57724|13% increased Chaos Damage
+57791|6% increased Spell Damage|2% increased Cast Speed
+57810|15% increased chance to Shock
+57832|12% increased Ignite Magnitude
+57917|10% increased Pin Duration
+57928|12% increased Lightning Damage
+57967|+30 to maximum Mana|14% increased Mana Regeneration Rate
+58002|10% increased Physical Damage
+58016|+5% to all Elemental Resistances|30% increased Elemental Damage
+58022|13% increased Chaos Damage
+58090|4% of Damage taken Recouped as Life
+58096|20% increased Spell Damage|15% increased Skill Effect Duration
+58115|Recover 1% of maximum Mana on Kill
+58125|5% increased Block chance
+58157|20% increased Stun Recovery
+58170|10% increased Spell Damage
+58182|Gain 3 Life per enemy killed
+58183|Gain 15% of Damage as Extra Physical Damage against Pinned Enemies|25% increased Physical Damage
+58198|20% increased Critical Damage Bonus if you've consumed a Power Charge in the past 8 seconds|Recover 3% of maximum Mana when you consume a Power Charge
+58215|Regenerate 1% of maximum Life per second|Arcane Surge grants more Life Regeneration Rate instead of Mana Regeneration Rate
+58329|+5 to any Attribute
+58362|20% increased Flammability Magnitude|10% increased Freeze Buildup|10% increased chance to Shock
+58363|10% increased effect of Archon Buffs on you
+58368|Minions have 12% increased maximum Life
+58387|13% increased Chaos Damage
+58496|20% increased Damage against Immobilised Enemies while Shapeshifted
+58651|Minions deal 10% increased Damage
+58779|Gain Deflection Rating equal to 5% of Evasion Rating|4% faster start of Energy Shield Recharge
+58789|Add 8% of maximum Energy Shield to your Stun Threshold|Add 8% of maximum Energy Shield to your Ailment Threshold
+58915|Poisons you inflict deal Damage 5% faster
+58926|15% increased Freeze Buildup
+58930|3% increased Cast Speed
+59053|Debuffs you inflict have 4% increased Slow Magnitude|20% increased Hinder Duration
+59061|Hits against you have 15% reduced Critical Damage Bonus
+59070|30% increased Archon Buff duration
+59093|+5 to any Attribute
+59136|12% increased Spell Damage|8% increased Magnitude of Poison you inflict
+59214|30% increased Curse Duration|Targets Cursed by you have 50% reduced Life Regeneration Rate|Enemies you Curse cannot Recharge Energy Shield
+59256|15% increased Critical Damage Bonus
+59362|+5 to any Attribute
+59376|+5 to any Attribute
+59387|Gain a Power Charge when you consume an Elemental Infusion
+59413|4% of Damage taken Recouped as Life
+59425|4% of Damage taken Recouped as Life
+59433|25% chance when you gain an Endurance Charge to gain an additional Endurance Charge
+59438|10% of Damage taken Recouped as Life|Debuffs on you expire 10% faster
+59442|8% increased speed of Recoup Effects
+59451|Withered you inflict also increases Chaos Hit Damage Taken You deal no Damage over Time
+59498|20% increased Presence Area of Effect
+59541|Minions have 40% increased maximum Life|Minions have 10% reduced Life Recovery rate
+59603|4% of Damage taken Recouped as Life
+59636|25% increased Mana Regeneration Rate
+59651|Offering Skills have 20% increased Duration
+59695|10% increased Mana Regeneration Rate
+59775|13% increased Chaos Damage
+59779|+10 to Armour|+8 to Evasion Rating
+59781|Immune to Bleeding while affected by an Archon Buff
+59795|+5 to any Attribute
+59798|Add 12% of maximum Energy Shield to your Ailment Threshold
+59799|Add 12% of maximum Energy Shield to your Stun Threshold
+59908|10% increased Area of Effect for Skills used by Totems
+59909|5% chance to not destroy Corpses when Consuming them
+59915|10% increased Projectile Damage
+60028
+60138|Hits Break 30% increased Armour on targets with Ailments|+10 to Strength|25% increased Physical Damage
+60230|8% increased Elemental Damage
+60234
+60241|12% increased Physical Damage
+60269|10% reduced Spell Area Damage|Spell Skills have 25% increased Area of Effect
+60324|Remnants can be collected from 20% further away
+60332|6% faster start of Energy Shield Recharge
+60515|12% increased Cold Damage
+60619|20% faster start of Energy Shield Recharge while Shapeshifted|20% increased Energy Shield Recharge Rate while Shapeshifted|+1% to Maximum Lightning Resistance while Shapeshifted
+60685|+5 to any Attribute
+60692|30% increased Elemental Damage if you've Ignited an Enemy Recently
+60741|10% increased Elemental Damage
+60878|Gain 6% of Lightning damage as Extra Cold damage|15% reduced effect of Shock on you|15% increased Magnitude of Shock you inflict
+60974|5% chance to create an additional Remnant
+61026|Minions have +20% to all Elemental Resistances|Minions have +5% to all Maximum Elemental Resistances
+61027|+20 to maximum Mana|20% increased Mana Regeneration Rate
+61042|+5 to any Attribute
+61056|Meta Skills gain 8% increased Energy
+61063|Damage Penetrates 4% of Enemy Elemental Resistances
+61067|15% increased Critical Spell Damage Bonus
+61113|Minions deal 15% increased Damage
+61170|10% increased Fire Damage
+61179|15% increased Critical Spell Damage Bonus
+61196|+5 to any Attribute
+61338|Damage Penetrates 15% Lightning Resistance|+10 to Dexterity
+61354|+1 to maximum Fire Infusions
+61355|4% of Damage is taken from Mana before Life
+61393|12% increased Damage while Shapeshifted
+61403|+5 to any Attribute
+61419
+61444|25% increased Damage with Hits against Hindered Enemies|15% chance to Hinder Enemies on Hit with Spells
+61471|15% increased Damage|Minions deal 15% increased Damage
+61601|25% increased Critical Damage Bonus against High Alert Enemies|25% increased Critical Damage Bonus against Enemies that are on Low Life
+61615|8% increased speed of Recoup Effects
+61716|25% increased Mana Recovery from Flasks
+61768|Minions have +20% to Cold Resistance|Minions have +3% to Maximum Cold Resistances
+61811|5% increased Skill Effect Duration|12% increased Physical Damage
+61835|8% increased Spell Damage|8% increased Attack Damage
+61842|Minions deal 12% increased Damage
+61863|4% faster start of Energy Shield Recharge|8% increased Elemental Damage
+61896|12% increased Elemental Damage while Shapeshifted
+61905|12% increased Physical Damage
+61923|10% increased Mana Regeneration Rate
+61926|5% of Elemental Damage taken Recouped as Energy Shield
+61942|You can equip a non-Unique Sceptre while wielding a Talisman 50% less Spirit Non-Minion Skills have 50% less Reservation Efficiency
+61977|15% increased Damage|Minions deal 15% increased Damage
+61985|Targets can be affected by two of your Chills at the same time|Your Chills can Slow targets by up to a maximum of 35%|25% less Magnitude of Chill you inflict
+62122|4% of Damage is taken from Mana before Life
+62152
+62159|4% of Damage taken Recouped as Life
+62210|15% increased Mana Cost Efficiency of Command Skills|+1 maximum stacks of Puppet Master
+62230|50% increased maximum Energy Shield|20% slower start of Energy Shield Recharge
+62360|Empowered Attacks deal 16% increased Damage
+62376|4% reduced Skill Effect Duration|8% increased Physical Damage
+62431|Sealed Skills have 25% increased Seal gain frequency
+62436|15% increased maximum Energy Shield
+62603|Damage Penetrates 6% Fire Resistance
+62677|+5 to any Attribute
+62679|Remnants can be collected from 20% further away
+62723|15% Surpassing Chance to gain a Puppet Master stack whenever you use a Command Skill
+62841|12% increased Evasion Rating|12% increased maximum Energy Shield
+62844|Damage Penetrates 6% Cold Resistance
+62887|Minions have +22% to all Elemental Resistances|Minions have +3% to all Maximum Elemental Resistances
+62914|12% increased Cold Damage
+62936|4% of Damage is taken from Mana before Life
+62963|Gain 15% of Damage as Extra Fire Damage while on Ignited Ground|40% reduced Magnitude of Ignite on you
+62984|24% increased Evasion Rating|24% increased maximum Energy Shield
+63009|Remnants can be collected from 20% further away
+63021|12% increased Fire Damage
+63064|12% faster start of Energy Shield Recharge|30% increased Stun Threshold while on Full Life
+63074|+1 to Level of all Chaos Skills
+63085|12% increased Damage while Shapeshifted
+63170|Totems gain +1% to all Maximum Elemental Resistances|Spells Cast by Totems have 2% increased Cast Speed|Attacks used by Totems have 2% increased Attack Speed
+63209|5% increased Damage|Regenerate 0.1% of maximum Life per second
+63243|Allies in your Presence deal 20% increased Damage|10% reduced Damage
+63400|Gain 8% of Physical Damage as Extra Lightning Damage against Chilled Enemies|Gain 8% of Physical Damage as Extra Cold Damage against Shocked Enemies
+63402|15% increased effect of Arcane Surge on you
+63469|2% increased Skill Speed|5% increased Mana Regeneration Rate
+63545|Minions deal 10% increased Damage
+63668|Triggered Spells deal 14% increased Spell Damage
+63678|10% increased Armour while Shapeshifted|+5% of Armour also applies to Elemental Damage while Shapeshifted
+63739|Regenerate 2% of maximum Life per second if you have collected a Remnant Recently
+63863|12% increased Lightning Damage
+63891|13% increased Chaos Damage
+63926|Minions have +20% to Lightning Resistance|Minions have +3% to Maximum Lightning Resistances
+64046|30% increased Elemental Infusion duration|Remnants can be collected from 30% further away
+64056|15% increased Stun Buildup
+64083|20% increased Lightning Damage
+64139|Minions deal 10% increased Damage with Command Skills for each different type of Persistent Minion in your Presence
+64299|Aura Skills have 12% increased Magnitudes
+64318|Damage Penetrates 4% of Enemy Elemental Resistances
+64340|12% increased damage with Shades
+64370|+5 to any Attribute
+64427|10% increased Power Charge Duration|10% increased Elemental Infusion duration
+64474|6% faster start of Energy Shield Recharge
+64572|15% increased Freeze Buildup
+64643|20% increased Power Charge Duration
+64653|Minions deal 16% increased Damage
+64659|20% reduced Slowing Potency of Debuffs on You|Buffs on you expire 10% slower
+64667|6% increased Impale Magnitude|6% increased Magnitude of Poison you inflict
+64705|12% increased damage with Shades
+64724|15% increased Flammability Magnitude|8% increased Ignite Magnitude
+64756|10% increased Pin Duration
+64770|+8% of Armour also applies to Elemental Damage|10% faster start of Energy Shield Recharge|You cannot be Electrocuted|50% reduced effect of Shock on you
+64789|12% increased Mana Regeneration Rate
+64804|25% increased Duration of each Puppet Master stack
+64927|10% increased amount of Mana Leeched
+64948|Aura Skills have 5% increased Magnitudes
+64996|12% increased Physical Damage
+65016|35% increased Damage with Hits against Burning Enemies
+65192|Spells Cast by Totems have 4% increased Cast Speed|Attacks used by Totems have 4% increased Attack Speed
+65248|10% increased Duration of Ignite, Shock and Chill on Enemies
+65310|6% chance for Spell Skills to fire 2 additional Projectiles
+65328|10% increased Damage|Minions deal 10% increased Damage
+65393|8% increased Mana Cost Efficiency
+65413|20% increased Critical Spell Damage Bonus
+65437|6% faster start of Energy Shield Recharge
+65472|15% increased Glory generation
+65493|15% reduced Presence Area of Effect|6% increased Area of Effect

@@ -1,0 +1,445 @@
+EMBER GUIDE 6.1.0   /   WINDOWS x64
+Caliath's Ember Fusillade + Firestorm Stormweaver
+Windows 10 or 11 x64, .NET Framework 4.8, English game text
+
+ONE FILE    /    START HERE
+
+1. Close any previous version using Exit on the left bar. Run the new
+   EmberGuide-6.1.0.exe. It is unsigned. No installer is required.
+   All ten build plans, detection geometry, item filter templates,
+   trade search logic and guide screens are embedded in this EXE.
+   Optional tools, game files and online artwork remain separate.
+2. On the first run, Settings opens. Enter your level and click Apply,
+   or choose Follow level and act from Client.txt. The log is optional.
+   Confirm the current act, level and bonus points. Choose Play. The P
+   guide starts enabled. Other automatic snapshots for G, I and Ctrl + F
+   can be enabled separately in Settings or from the bar's menu.
+   Each supported key can request one image while PoE 2 is in front.
+   Avoid private windows over your game. Use windowed fullscreen.
+3. Press P in game to open Passives. Gold numbers show up to three
+   connected steps when visible. G requests the Skills guide. I checks
+   Inventory if other menu snapshots are on. One read per press. A missed
+   menu or rebinding needs Ctrl + Alt + I while the menu is visible.
+   Hover an item and use that same shortcut to highlight recognised
+   useful modifiers. For Gemcutting, inspect once when the list is open.
+4. In a vendor purchase window press Ctrl + F. If a purchase header and
+   supporting text are recognised, three searches appear for five seconds.
+   With the search field focused and empty, release the keys and click
+   a pattern. This replaces the clipboard with a quoted English regex
+   and sends one Ctrl + V. No Enter, select-all, purchase or sale is sent.
+   Focus must remain in PoE 2. Field focus cannot be verified. If the
+   cursor is elsewhere, press Esc and start again. A normal Inspect
+   offers copy only. Shop and Tools also offer manual copy and paste.
+5. For a price check, hover gear or currency, press Ctrl + C, then
+   Ctrl + Alt + V. Click Price check or Currency listings. To compare
+   upgrades, pin the item you currently wear in each relevant slot.
+   Press Ctrl + Alt + U or Shift-click Shop. Set the exact league name
+   and optional whole Exalted Orb budget and click Apply. The initial
+   league is Standard. A zero budget removes the price limit.
+
+Esc cancels a request when either menu option is enabled. Enter
+toggles a chat pause and Esc resets it. This is a heuristic. A typed
+letter can still request a snapshot if chat state is missed. Disable
+menu snapshots before typing sensitive data. Press Ctrl + Alt + X to
+clear a snapshot, vendor comparison and the copied item review list.
+The game can change after any screenshot. Inspect again after panning,
+hover changes or slot changes. The guide never allocates passive points.
+
+LEVEL TARGETS AND UPDATES
+
+The P key reads a single image. The visible character level is used for
+that view only if an explicit Sorceress, Stormweaver or Character Level
+heading can be read. Otherwise the saved or log-based level applies.
+Check the source in the corner card. Area level is never substituted.
+
+The main route uses one point per level above 1 and adds checked two-point
+rewards. Bonus is the total extra points available for the main tree.
+Set it manually in Settings if the automatic count misses points or you
+spent some on weapon sets. A new total replaces the automatic count.
+Choose Use checked quest rewards to return to automatic counting.
+The overlay shows up to three visible steps on the connected path.
+A legible zero available points suppresses suggestions. A missing counter
+means the target is an estimate, so check the game's actual free points.
+The highlight moves into the next campaign plan if the budget exceeds
+the current one. It never forces a mapping respec. Isolated sockets,
+keystones, ascendancy and weapon sets need separate review. Inferred
+attribute joins are flagged. The ten original export files are unchanged.
+
+Right-click the left bar and choose Check for updates. This requests
+https://raw.githubusercontent.com/Fulgrim92/poe2-tool/main/update.json
+only on demand. A newer EXE downloads on a second click. Save it under
+a new name. The guide checks file size, SHA-256, assembly name and version.
+The checksum comes from the same repository and is not a signature.
+Exit the guide and launch the new copy. No file is replaced or started
+automatically. Settings and profiles stay under the same local folder.
+
+TRADE AND SELL REVIEW
+
+The Trade page creates browser searches on the official trade site.
+The first highlighted upgrade uses supported explicit mods from the
+current stage, your level and pinned gear. A search can miss alternate
+bases, implicit or rune stats and hybrid rolls. The level requirement
+is separate from item level. A unique uses its name. Comparable rare
+searches use the slot and up to three recognised modifiers. Check that
+the site applied the filters, selected the correct league and shows
+Instant Buyout. Sign in only at the official site if requested there.
+If a link is rejected, use Official trade home and the visible criteria.
+
+Use Add copied offers in Trade with complete English item text, including
+a line such as ~price 3 exalted or Price: 3 Exalted Orbs. Several items
+can be copied together with one Item Class header per item. No automatic
+market polling or seller data collection. Unpriced offers need review.
+Up to 40 distinct items remain in memory. Asking prices are grouped
+by slot, unique name when applicable, and currency. A median needs
+three prices. Do not mix dissimilar rolls to value a specific item.
+A star identifies a potential build fit upgrade among eligible offers.
+It requires a same-slot pin, a higher score, a readable price, a met
+level check and no flagged loss of tracked key stats. Review requirements,
+attributes, Spirit, actual resistance totals and unique effects manually.
+
+Trade also lists the last 12 equipment checks from Ctrl + Alt + V.
+Only low-priority, identified normal or magic gear with an equipped pin
+can be marked as a sell candidate. Verify base value and crafting uses.
+The game remains in charge of all trades and sales. Clear offers and
+re-pin after changing characters, builds or gear. Pins expire on exit.
+
+QUICK START    /    LEFT BAR AND EMBER FUSILLADE
+
+Run the latest EmberGuide EXE and use windowed fullscreen in PoE 2.
+Right mouse is the default. To resume an older paused setup, right-click
+the left bar and choose Start Ember on right mouse.
+
+Cast as usual. The bottom-centre display shows READ for a count taken
+from the top-left buff row and EST. while predicting the next change.
+With the meter enabled, the guide can read a small top-left screen area
+once on each new cast press. To turn this off, press Ctrl + Alt + A,
+uncheck Read Ember stacks once per manual cast press and save. The
+separate magnifier setting is off by default. See Scope and privacy.
+
+If you only see EST. after several casts, press Ctrl + Alt + G when
+Ember stacks are visible. This shows a single magnified snapshot for
+1.6 seconds. Open Ember Aura within 60 seconds and drag over the whole
+Ember icon in the sample, including the number. The guide remembers the
+pattern for that profile. If the icon is missing, change Buff row start
+or Buff row height and save, then try another snapshot. Local recognition
+requires the Windows English OCR component.
+
+If nothing appears, open Ember Aura from the bar. Check the last input
+message. Uncheck Hide when empty and choose Save and enable meter.
+Focus the game. READY means the game window is recognised. CASTING
+means the chosen button was detected. Opening the full guide or running
+an inspection temporarily pauses the meter.
+
+The new Campaign filter uses Semi-Strict. Mapping uses Strict. Press
+Ctrl + Alt + F, choose Install this preset and select the new filename
+under Options > Game > Item Filter. Existing filters remain available.
+
+POE 2 ICONS
+
+Online icons are on by default. Launch the EXE and hover any
+circle on the quick bar. Right-click it and select PoE 2 icon reference
+to see the subject, source, and current status. Select Skills and search
+for Ember Fusillade to check the match. Open source page shows the
+database entry or PoB tree file in your browser.
+
+The ten build plans link 20 active skills, 36 supports, 32 equipment
+targets and 195 passive IDs. Gear uses the named unique or base type.
+Zoom in to see the passive artwork. The coloured rings still show route
+state and the next step. A socket or travel node may share its image
+with other nodes. An imported passive outside these plans keeps its
+route marker. The 12 circular shortcuts and 11 generic slots use
+representative artwork. Menu and Collapse are guide controls.
+
+The app requests displayed images from cdn.poe2db.tw over HTTPS.
+The server sees the image paths and ordinary connection information.
+No screenshot, build file, log, clipboard or account data goes with
+those requests. Artwork stays in memory and loads again next launch.
+Right-click the bar and choose Online PoE 2 icons to toggle the setting.
+For a first launch without icon requests, create an empty file named
+offline in %LOCALAPPDATA%\EmberGuide\Icons before starting the guide.
+
+Linked means an entry has a source. Online means it loaded. Unavailable
+means the request or decoding failed. Check connectivity and Windows
+WebP support, then select Reload. Guide symbols stay visible until the
+artwork loads. Offline mode uses fallback symbols.
+
+For personal replacements, select an entry and choose a PNG or JPEG up
+to 512 pixels per side, or select an icon within your screenshot. The
+full screenshot stays in memory until you close the editor. Only your
+selected icon is saved. Import ZIP matches unique names, IDs and art
+filenames, skips duplicates and keeps existing assignments. Personal
+images take priority across profiles. Remove assignment restores the
+linked image when online. Export checklist lists names and IDs.
+
+Artwork belongs to Grinding Gear Games. The EXE contains references
+and guide symbols. See source\references.tsv for the individual links.
+https://poe2db.tw/us/Ember_Fusillade
+https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2/tree/dev/src
+
+
+QUICK BAR
+
+The bar starts vertically centred on the left of the game window. It
+follows the foreground PoE 2 window. Right-click and choose Move bar
+to top to switch back. The guide panel starts minimised.
+
+Online artwork         Action from top to bottom
+
+Firestorm              Build overview
+Act and level          Choose the active build stage
+Potent Incantation     Passive tree and next point
+Uncut Skill Gem        Skill, support and Spirit recommendations
+Horned Crown           Equipment targets
+Waystone               Campaign checkpoints
+Book of Specialisation Path of Building reference
+Scroll of Wisdom       One inspection of the focused game
+Gold                   Vendor comparison or Shift-click for Trade
+Divine Orb             Loot filter and native plan installation
+Ember Fusillade        Ember Aura settings
+Artificer's Orb        Vendor searches and external applications
+Orb of Chance          Settings, profiles and Client.txt tracking
+Menu                   All commands, size, edge spacing and exit
+Chevron                Collapse to one icon. Click that icon to expand.
+
+Hover to see a button's name. Click the same page icon again to return to
+the bar. The arrow on the small panel also returns to the bar. The X
+on the small panel exits the entire app. Right-click the bar or the single
+icon to see all options. You can set the size from 80 to 130 percent and
+adjust the gap from the edge. Bar preferences are saved per local profile.
+
+Ctrl + Alt + D switches between the bar and single icon.
+Ctrl + Alt + H hides the bar and guide while keeping Ember Aura available.
+If a shortcut is unavailable, restore Ember Guide from the Windows taskbar.
+The bar stays clickable when the side panel is locked. To check a vendor
+tooltip use Ctrl + Alt + I while hovering it. Clicking Inspect moves
+the pointer away from your item. Close the full guide before inspecting.
+
+
+FIRST RUN
+
+1. Download the EXE. Close older Ember Guide and Ember Aura versions.
+   Start the new EXE. The executable is unsigned. No installer or
+   administrator rights are needed. Use PoE 2 in windowed fullscreen.
+2. Right-click the bar, choose Skills checklist and enable Client.txt
+   tracking if desired. The Default profile can read recent English campaign and level messages.
+   Check the resulting act and level, especially with several characters.
+   Use ? to locate the log, set your level or create a separate profile.
+   Set your current stage with the arrows in the compact guide.
+3. Open Loot filter with Ctrl + Alt + F. Select Focus if you prefer less
+   clutter. Choose Install preset + 10 native plans. Existing files are
+   preserved. A conflicting filename means you should check the old file.
+4. In PoE 2, open the passive tree and choose the matching Ember plan
+   from the Build Planner. Select the matching Ember NS preset under
+   Options > Game > Item Filter. Refresh the list if necessary.
+   Reselect the appropriate plan in game as you advance. The guide cannot
+   confirm which native files the game has selected.
+5. Right mouse starts enabled if no previous calibration exists. Saved
+   bindings take priority. Ctrl + Alt + A opens Ember Aura to set the
+   manual values if needed. Use build timing and reset learned speed
+   returns to automatic estimates. Focus PoE 2 to play. Ctrl + Alt + H hides the
+   guide and bar. Right-click the bar to pause or restart the meter.
+
+
+PLAY
+
+Hold Ctrl + Alt and press one of the following keys.
+
+B    Full guide with ten campaign and mapping stages. Escape returns.
+I    Inspect the visible tree, Skills, Gemcutting, vendor or inventory once.
+X    Clear the snapshot and vendor comparison. Use when changing shops.
+S    Skills and links checklist
+T    Passive plan and imports
+V    Compare the item you manually copied with Ctrl + C
+U    Trade, price checks, sell review and upgrade search
+A    Ember Aura settings and preview
+G    Magnify a single snapshot of the top-left buff row
+F    NeverSink filters and native plan installation
+D    Collapse or expand the bar
+M    Compact guide
+L    Lock or unlock the panel for click-through
+H    Hide or show the guide and quick bar
+Left / Right    Change the live stage, or preview a stage in the full guide.
+
+If Windows refuses a shortcut, use the guide buttons. Click Inspect while
+the game is in front for the tree or skills. For a hover tooltip, the
+keyboard is preferable. If I could not register, ? offers a session-only
+alternate Ctrl + Alt + I check while the game is in front. Enable it only
+if the chord is free. If that also fails, use the clipboard comparison.
+The alternate key check requires releasing I before pressing the chord.
+Click-through is disabled when the unlock shortcut cannot register.
+
+PASSIVES
+
+The native planner follows the in-game tree. For a separate recommendation
+hold the view still and inspect once. Rings show the recognised snapshot for
+ten seconds. They do not move after panning. Inspect again if needed.
+Gold is a suggested connected step, teal is new, blue is retained. The app
+can misread highlighted nodes. Verify your actual points and requirements.
+The full guide's Passives page has a separate manual route with undo. Start
+from the prior act only if your main passives match it. Confirm one step at
+a time after allocating it in game. The order is inferred from connected
+nodes. The checklist stops at missing connections. Review jewels, ascendancy,
+custom trees, weapon sets and endgame refunds manually.
+
+GEMS AND METER
+
+Inspect a visible list, or choose Skill, Support or Spirit on the Skill gems
+page. Check available tiers, sockets, attributes, duplicates and Spirit.
+"Seen" describes a name in a snapshot. Only your checkmarks confirm links.
+At the level 14 switch, move Controlled Destruction from Spark if available.
+Support checkmarks belong to an individual parent. Undo reverses the most
+recent support check. Whole-setup checks are separate.
+
+READ shows the result of reading a visible number from a matched icon.
+Two contrast settings must agree. A missing, ambiguous or stale result
+leaves the estimate running. The first press from empty normally shows
+EST. because the next ember has yet to form. Holding down the button
+does not repeatedly read the screen. The count between samples is a
+prediction. Gold marks the estimated cap. Each cast refreshes hover time
+and the volley spends one ember every 100 ms.
+
+The guide starts from your selected build links and estimated gem level.
+A quick re-press after a hold that started empty can reveal the previous
+hold's count. The guide estimates the time per cast from these samples.
+To train it deliberately, start at zero and press Ctrl + Alt + G once
+during a hold when at least two casts have completed, before reaching
+full stacks. Repeat across separate holds. After three usable readings,
+it uses a rolling median of up to seven estimates. Learned speed stays
+in memory across zones while the links and timing settings match.
+Changes to links or restarting the app can reset it.
+
+Manual calibration takes priority, including earlier saved custom timing.
+Use build timing and reset learned speed restores automatic timing. Set
+Embers per cast if your setup adds projectiles. First cast point tells the
+meter how far through the cast the first ember appears. Check the timing
+after gear changes. Chat, low mana, short taps, a hidden counter, triggered
+skills, temporary buffs or interruptions may cause drift. Release and wait
+for the volley to finish to start fresh. Smaller position percentages move
+the display up. Only mouse buttons, single letters or digits are supported.
+
+SHOP AND LOOT
+
+Pin an equipped item via Ctrl + C, then Ctrl + Alt + V and Pin. For a vendor
+comparison hover each item and inspect once. A price and available gold
+must be readable for a best-checked offer. Change the gold reserve in Tools.
+A pinned comparison takes priority over an absolute score. Comparisons use
+heuristic stat weights and single-slot pins. Check both rings, offhand loss,
+Spirit, attributes, resistance floors and prices before spending. The tool
+does not scan a whole shop, compute PoB DPS or execute purchases. Move to a
+new vendor or buy something? Clear the comparison. The best checked offer
+expires after 35 seconds without another shop check. Recent tooltip details
+remain in Equipment for up to two minutes.
+
+There are four NeverSink 1.0.0 presets. Campaign uses Semi-Strict through
+area level 64. Energy Shield, Mana Focus and Archmage use Strict for maps.
+Each has standard or Focus visibility and an optional extra weapon alert.
+NeverSink's own alerts and earlier priority rules remain. Focus additionally
+hides plain, unsocketed, zero-quality normal and magic off-build weapons in
+areas 15-64 or 65+ as appropriate. In maps it also targets single Wisdom
+scrolls and Transmutation orbs. This is a conservative reduction in clutter.
+It cannot know hidden affixes or live prices. Return to Standard by installing
+and selecting that preset. Neither file overwrites your own filter.
+Use Install this preset or Install preset + 10 native plans inside the EXE.
+
+SCOPE AND PRIVACY
+
+This release is built around the supplied ten Caliath plans. PoB XML,
+pasted codes and .build imports can replace a stage's passive markers.
+Imported gear, skills and notes from PoB are references. They do not replace
+the campaign strategy, gear weights or filter targets for arbitrary builds.
+The linked PoB loads on request. The app does not access a private account.
+
+Tools offers launchers for installed PoB 2, Exiled Exchange 2, MultiTool
+and X-Mouse Button Control, plus browser links for crafting, trade, Solved
+Exile, FilterBlade and references. No third-party executable is bundled.
+Choose trusted installed files only. No injected code. The optional vendor
+strip sends one paste on a deliberate click after a Ctrl + F request.
+Clicking Search opens the default browser. The URL contains the league
+and selected filters or item name. Do not share links with private details.
+No session cookie, private API or account credentials are used by the app.
+
+Log tracking is optional. It follows English Sorceress and Stormweaver
+messages and recognised areas. Class and area events do not prove character
+identity. Choose a separate local profile manually when changing characters.
+Switching profiles disables tracking and the meter until you enable them.
+New named profiles follow future messages. Set act and level initially.
+Preferences are in %LOCALAPPDATA%\EmberGuide. The first replacement keeps
+a .before-5.1 backup. The app does not save menu screenshots, copied
+offers, trade review items, pinned gear or key history to disk. Windows
+may keep its own clipboard history. The selected cast button is checked while enabled in foreground
+PoE 2. When stack reading is on and an icon reference is available,
+the guide samples a small area of the buff row at most once per manual
+cast press. This is enabled by default. Magnifying a cast press uses the
+same image. Explicit Ctrl + Alt + G or Shift-click samples are available
+for selection for 60 seconds and while that selection page remains open.
+These images are processed locally and never saved or uploaded. Selecting
+an icon saves 54 brightness values. Inspect reads the game rectangle once
+on request, including the optional menu key requests above. Keep private
+windows away from the game. Clipboard reads are limited to a requested
+comparison, offer import or pasted build import.
+
+Off-screen checks used simulated English screens, synthetic icons, test
+profiles and local build data. Live layouts, OCR accuracy, icon availability,
+hotkeys, vendor field focus and paste, trade website acceptance, the
+in-game filter parser and the native planner remain unverified.
+This tool is independent of Grinding Gear Games, Mobalytics and NeverSink.
+Review current game rules before use. No official approval is implied.
+https://www.pathofexile.com/developer/docs
+https://poe2db.tw/us/Ember_Fusillade
+https://mobalytics.gg/poe-2/database/gems/ember-fusillade
+
+SOURCE
+
+Rebuild with Windows PowerShell and the Windows SDK using source\build.ps1.
+Run .\EmberGuide.exe --quiet-test | Out-String from a writable folder.
+Outputs go to a new Run-* folder. The --test alias is also off-screen.
+These tests do not display windows, register shortcuts, watch for input,
+capture your screen, install presets or load your profile or game log.
+The separate --bar-test and --window-test modes exercise real windows.
+Avoid them while playing.
+
+Use .\EmberGuide.exe --benchmark | Out-String to measure off-screen layout.
+Earlier baseline from 5.5 development, in milliseconds
+                                5.4       5.5
+Start through bar layout        265       217
+First passive tree              289        91
+Nine following pages           2948       444
+
+Timing starts in Main and excludes .NET startup, online icons and game
+rendering. The page test uses a 1220 x 762 guide in Act 3. This measures
+layout time only. Hardware, installed artwork and system load can vary.
+
+See Shadow-Design.md for the research and interaction decisions.
+Preview contains simulated screens. Trade and offers are fictional examples.
+
+Build guide
+https://mobalytics.gg/poe-2/profile/stone-shield-jtunq9/builds/87510d85-bad1-4c12-8e3f-fcf644249130
+Endgame reference
+https://pobb.in/X3HMlmA71pA5
+NeverSink PoE 2 Semi-Strict and Strict v1.0.0, MIT, copyright 2026 NeverSink
+https://github.com/NeverSinkDev/NeverSink-Filter-for-PoE2/releases/tag/1.0.0
+Originals and licence in source\NeverSink. Regular is archived only.
+Strict Git blob 341db53aa60a37ecb0396da897540182d47dd66e. Additional rules are marked
+BEGIN EMBER GUIDE CUSTOM RULES just before section 0900 of each preset.
+This project is independent of NeverSink and FilterBlade.
+Campaign references
+https://poe2dex.com/acts
+https://www.poe2forge.com/guides/path-of-exile-2-campaign-walkthrough/
+https://www.poe2wiki.net/wiki/Area
+https://poe2db.tw/us/Act_1
+Feature references
+https://poe2mt.com/
+https://github.com/maluramichael/poe2overlay
+https://github.com/P4wnyhof/p4wny-poe2-companion
+https://github.com/juddisjudd/exilecompass
+Native planner instructions
+https://allthings.how/path-of-exile-2-build-planner-importing-build-files-in-patch-0-5/
+Gem ID reference
+https://poe2db.tw/us/Support
+Passive geometry, names and stats derived from Grinding Gear Games' PoE 2 tree export
+https://github.com/grindinggear/poe2-skilltree-export
+Stats snapshot 6f16e7be770d4de3afacd0962a3177099e817019
+Path of Exile 2 and its game data belong to Grinding Gear Games.
+
+
+
