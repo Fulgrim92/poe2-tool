@@ -2,9 +2,13 @@
 
 Follow [Caliath’s Ember Fusillade and Firestorm build](https://mobalytics.gg/poe-2/profile/stone-shield-jtunq9/builds/87510d85-bad1-4c12-8e3f-fcf644249130) with the game's own Build Planner.
 
-**[Download the companion ZIP](https://raw.githubusercontent.com/Fulgrim92/poe2-tool/main/web/EmberGuide-Companion.zip)** · [Ten native plans only](https://raw.githubusercontent.com/Fulgrim92/poe2-tool/main/web/Ember-Plans.zip)
+**[Windows offline companion EXE](https://raw.githubusercontent.com/Fulgrim92/poe2-tool/main/companion/EmberCompanion.exe)** · [Windows setup and source](companion/README.md) · [Browser companion ZIP](https://raw.githubusercontent.com/Fulgrim92/poe2-tool/main/web/EmberGuide-Companion.zip) · [Ten native plans only](https://raw.githubusercontent.com/Fulgrim92/poe2-tool/main/web/Ember-Plans.zip)
 
-> Windows Security blocked a copy of the 6.3.0 Windows ZIP. There was also a report for the 6.2.1 executable. Keep those downloads blocked and avoid the desktop updater pending review. The companion contains ten plain JSON plans and an optional offline HTML page. It contains no desktop executable or installer.
+> Windows Security blocked a copy of the 6.3.0 Windows ZIP. There was also a report for the 6.2.1 executable. Keep those downloads blocked and avoid the old desktop updater pending review. Ember Companion 1.0 is a separate, unsigned, offline Windows viewer. It has no updater or game capture. Leave Windows protections enabled.
+
+On Windows, open **EmberCompanion.exe**, click **Add plans to PoE 2** and confirm. Select the corresponding plan in game, then use **Pinned** and **Compact** for a small always-on-top guide. All progress and prices use manual entries.
+
+### Browser option
 
 1. Extract the companion archive. Copy the files inside **BuildPlanner** to `Documents\My Games\Path of Exile 2\BuildPlanner`. Keep your other plans.
 2. In PoE 2 press **P**, open the blue Build Planner icon and select the Ember plan for your act. Choose the next plan as you progress. Check points, gem requirements, weapon sets and respecs in game.
