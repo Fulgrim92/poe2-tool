@@ -2,6 +2,8 @@ using System;
 using System.IO;
 using System.Windows;
 using System.Windows.Media.Imaging;
+using System.Windows.Controls;
+using System.Windows.Media;
 using EmberAura;
 using D=System.Drawing;
 
@@ -23,6 +25,28 @@ public class TimingTests {
             }
             canvas.Save(memory,D.Imaging.ImageFormat.Png);memory.Position=0;return IconLibrary.Decode(memory,true);
         }
+    }
+    public static void Preview(string dir){
+        var panel=new StackPanel{Width=378,Background=new SolidColorBrush(Color.FromRgb(14,18,22))};
+        var heading=new TextBlock{Text="EMBER FUSILLADE    /    SIMULATED VOLLEY",Foreground=Brushes.Wheat,FontSize=13,FontWeight=FontWeights.Bold,Margin=new Thickness(26,18,0,9)};
+        panel.Children.Add(heading);
+        var line=new StackPanel{Orientation=Orientation.Horizontal,HorizontalAlignment=HorizontalAlignment.Center};panel.Children.Add(line);
+        var meter=new Meter{Cap=10,Cast=.21,Hover=1.30};
+        Action<double,bool> frame=(t,down)=>{
+            var d=new Dial{Margin=new Thickness(4,0,4,12)};
+            meter.Tick(t,down);d.Display(meter,t);line.Children.Add(d);
+        };
+        meter.Tick(0,true);meter.Tick(.45,true);meter.Tick(.90,true);
+        meter.Observe(meter.Mark(.90),4,.92,false);
+        frame(.94,true);
+        meter.Tick(1.40,true);meter.Tick(1.90,true);
+        frame(2.12,true);meter.Tick(2.15,false);frame(2.45,false);
+        meter.Tick(3.0,false);frame(3.58,false);
+        panel.Measure(new Size(378,500));panel.Arrange(new Rect(panel.DesiredSize));panel.UpdateLayout();
+        var bitmap=new RenderTargetBitmap(756,(int)Math.Ceiling(2*panel.ActualHeight),192,192,PixelFormats.Pbgra32);
+        bitmap.Render(panel);
+        var png=new PngBitmapEncoder();png.Frames.Add(BitmapFrame.Create(bitmap));
+        using(var file=File.Create(Path.Combine(dir,"Ember-cues.png")))png.Save(file);
     }
     public static void Run(Action<bool,string> expect){
         var m=new Meter();
@@ -77,13 +101,39 @@ public class TimingTests {
         Combat.Press(ref armed,ref down,false);
         expect(Combat.Press(ref armed,ref down,true),"manual down edge");
         for(int i=0;i<200;i++)if(Combat.Press(ref armed,ref down,true))throw new Exception("extra read during hold");
+        var orb=new Dial();expect(orb.Width==orb.Height&&orb.Width<=82&&!orb.IsHitTestVisible,"compact click-through orb");
+        var cfg=new Calibration{Cap=10,Hover=1.3,Cast=.21,ManualTiming=true};
+        expect(!cfg.CanLearn,"manual speed stays fixed unless enabled");
+        cfg.LearnSpeed=true;
+        cfg.Apply(m);
+        for(int i=0;i<3;i++){
+            m.Reset();m.Tick(0,true);m.Tick(.5,true);m.Tick(.9,true);
+            expect(m.Observe(m.Mark(.9),4,.92,cfg.CanLearn),"buff corrects manual model");
+            expect(m.Observe(m.Mark(.9),4,.93,cfg.CanLearn)&&m.TimingSamples==i+1,"one sample per hold");
+        }
+        expect(Math.Abs(m.Cast-.20)<.001&&m.Cap==10&&m.Hover==1.3,"learn only speed");
+        Combat.ApplyTiming(m,cfg,cfg.Copy(),true);
+        expect(m.TimingSamples==3&&Math.Abs(m.Cast-.20)<.001,"carry speed with manual cap across zones");
+        cfg.Apply(m);m.Tick(0,true);
+        expect(Math.Abs(m.UntilFull(0)-2.10)<.001&&Dial.Cue(0,10,m.Charging,m.Casting,false)=="HOLD","hold cue and cap ETA");
+        for(int i=1;i<=21;i++)m.Tick(i/10.0,true);
+        expect(m.Count==10&&m.UntilFull(2.1)==0&&Dial.Cue(m.Count,10,m.Charging,m.Casting,false)=="LET GO","let go at cap");
+        m.Tick(2.15,false);m.Tick(2.6,false);
+        expect(Math.Abs(m.Remaining(2.6)-.8)<.001&&Dial.Cue(m.Count,10,m.Charging,m.Casting,false)=="WAIT","first shot ETA");
+        m.Tick(3.1,false);m.Tick(3.41,false);
+        expect(m.Count==9&&Dial.Cue(m.Count,10,m.Charging,m.Casting,m.Releasing)=="FIRING","launch cue");
+        m=new Meter{Cap=8,Gain=3,Cast=.30,First=.5};m.Tick(0,true);
+        expect(m.CastsLeft==3&&Math.Abs(m.UntilFull(0)-.75)<.001,"multiple projectiles and earlier first cast");
+        m.Tick(.31,true);expect(m.CastsLeft==2&&Math.Abs(m.UntilFull(.31)-.44)<.001,"charge ETA respects partial stacks");
         var reader=new LocalReader();
         var pattern=EmberReader.Fingerprint(Row(40,"1",false),new Int32Rect(40,6,54,54));
         expect(pattern!=""&&EmberReader.FromIcon(null)=="","icon pattern");
         expect(EmberReader.Read(Row(40,"5",true),pattern,1080,reader)==0,"ambiguous icon");
         expect(EmberReader.Read(Row(40,"",false),pattern,1080,reader)==0,"absent digit");
         foreach(int n in new[]{1,2,3,4,5,6,7,8,9,10}){
-            int result=EmberReader.Read(Row(108,n.ToString(),false),pattern,1080,reader);
+            Int32Rect rect;
+            int result=EmberReader.Read(Row(108,n.ToString(),false),pattern,1080,reader,out rect);
+            expect(!rect.IsEmpty&&Math.Abs(rect.X-108)<5&&Math.Abs(rect.Y-6)<5,"recognised moving Ember icon "+n);
             Console.WriteLine("Simulated Ember OCR "+n+" -> "+result);
             expect(result==n,"stack OCR "+n);
         }

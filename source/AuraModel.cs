@@ -14,10 +14,17 @@ namespace EmberAura {
     public bool Releasing {get;private set;}
     public bool Casting {get{return next!=Never;}}
     public bool Full {get{return Count==Cap;}}
+    public bool Charging {get{return held&&Casting&&!Releasing;}}
+    public int CastsLeft {get{return Math.Max(0,(Cap-Count+Gain-1)/Gain);}}
+    // Show time to cap only when the projected stack survives between casts.
+    public double UntilFull(double t){
+        if(!Charging||Full||Cast>Hover||(Count>0&&fire+Epsilon<next))return 0;
+        return Math.Max(0,next-t+(CastsLeft-1)*Cast);
+    }
     public bool Observed {get;private set;}
     public double Remaining(double t){return Count==0?0:Math.Max(0,fire-t+(Releasing?(Count-1)*Shot:0));}
     public void Reset(){
-        session++;Count=0;next=fire=Never;last=holdStart=previousStart=previousEnd=-1;ready=0;
+        session++;learnedStart=-1;Count=0;next=fire=Never;last=holdStart=previousStart=previousEnd=-1;ready=0;
         held=repeat=queued=Releasing=Observed=false;completed=fired=0;
     }
     void Begin(double at,bool repeating){
@@ -63,17 +70,18 @@ namespace EmberAura {
         return new Sample{Time=time,Start=previous?previousStart:holdStart,End=previous?previousEnd:time,Session=session,Completed=completed,Fired=fired};
     }
     readonly List<double> timings=new List<double>();
-    public void ForgetTiming(){timings.Clear();}
+    double learnedStart=-1;
+    public void ForgetTiming(){timings.Clear();learnedStart=-1;}
     public int TimingSamples {get{return timings.Count;}}
     public bool Observe(Sample sample,int count,double now,bool learn,bool expandCap=false){
         if(sample.Session!=session||count<=0||(count>Cap&&(!expandCap||count>10))||now<sample.Time||now-sample.Time>.40||sample.Fired!=fired)return false;
         Cap=Math.Max(Cap,count);
         // A sample partway through an uninterrupted hold bounds the true period.
-        if(learn&&sample.Start>=0&&(sample.Start==holdStart||sample.End<sample.Time)&&count<Cap&&count%Gain==0&&count/Gain>=2&&Hover>Cast){
+        if(learn&&sample.Start>=0&&sample.Start!=learnedStart&&(sample.Start==holdStart||sample.End<sample.Time)&&count<Cap&&count%Gain==0&&count/Gain>=2&&Hover>Cast){
             double period=(sample.End-sample.Start)/(count/Gain+First-.5);
             if(period>=Cast*.55&&period<=Cast*1.55&&period>=.05&&period<=2){
                 if(timings.Count==7)timings.RemoveAt(0);
-                timings.Add(period);
+                learnedStart=sample.Start;timings.Add(period);
                 if(timings.Count>=3)Cast=timings.OrderBy(v=>v).ElementAt(timings.Count/2);
             }
         }

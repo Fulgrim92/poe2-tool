@@ -62,6 +62,7 @@ public partial class Overlay {
         if(bar!=null)bar.UpdateBar();
     }
     void AllVisibility(){
+        DismissPrice();
         if(barHidden){
             barHidden=false;
             if(bar!=null)bar.UpdateBar();

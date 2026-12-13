@@ -43,6 +43,7 @@ public class Tests {
         Expect(Verdict.Check(staff,0,16).Score==59,"fire gate");
         string boots="Item Class: Boots\nRarity: Magic\nSwift Sandals\n--------\n10% increased Movement Speed\n+17% to Cold Resistance";
         Overlay.TestPriceShortcut(Expect,boots);
+        MarketEstimateTests.Run(dir,boots,Expect);
         Expect(Verdict.Check(boots,0,6).Score==57,"boots");
         Expect(!Verdict.Check("Unrelated clipboard contents",0,10).Valid,"non item");
         Expect(!Verdict.Check(staff.Replace("Staves","Bows"),0,10).Valid,"bow");
@@ -53,6 +54,7 @@ public class Tests {
         LevelTests.Run(dir,Expect);
         TreeOverlayTests.Run(Expect);
         TimingTests.Run(Expect);
+        TimingTests.Preview(dir);
         IntegratedTests.Run(dir,Expect);
         for(int i=0;i<10;i++)for(int t=0;t<3;t++)win.Screenshot(Path.Combine(dir,"stage"+i+"-"+t+".png"),t,i,new[]{2,16,41,46,54,60,67,77,90,97}[i],staff);
         for(int i=3;i<6;i++)win.Screenshot(Path.Combine(dir,"aux"+i+".png"),i,1,22,"");

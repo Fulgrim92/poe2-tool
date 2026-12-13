@@ -17,6 +17,7 @@ public sealed class BuffLens {
     readonly Progress settings;
     public Action<BitmapSource,int> Received;
     BitmapSource savedRow;double keepUntil;
+    public int RecentHeight {get;private set;}
     public BitmapSource Recent {get{return seconds()<keepUntil?savedRow:null;}}
     readonly DispatcherTimer forget=new DispatcherTimer{Interval=TimeSpan.FromSeconds(60)};
     public BuffLens(Func<double> time,Progress p){
@@ -51,13 +52,16 @@ public sealed class BuffLens {
             var frame=Scanner.Client(game);if(frame==null||game!=Hud.GetForegroundWindow())return false;
             var image=Read(Region(frame,settings.BuffOffset,settings.BuffDepth));
             if(game!=Hud.GetForegroundWindow())return false;
-            if(explicitSample){savedRow=image;keepUntil=seconds()+60;forget.Stop();forget.Start();}
+            if(explicitSample){RecentHeight=frame.Height;savedRow=image;keepUntil=seconds()+60;forget.Stop();forget.Start();}
             if(Received!=null&&settings.SyncEmbers&&settings.AuraEnabled)Received(image,frame.Height);
             if(!explicitSample&&!settings.BuffOnPress)return true;
             if(strip==null)strip=new Hud(true);
             if(!strip.PlaceStrip(game,image,c.Height/100,c.Scale/100)){Clear();return false;}
             focus=game;until=seconds()+1.6;expiry.Start();return true;
         }catch{Clear();return false;}
+    }
+    public void MarkBuff(BitmapSource row,Int32Rect bounds,int count){
+        if(strip!=null)strip.MarkBuff(row,bounds,count);
     }
     public void Clear(){expiry.Stop();focus=IntPtr.Zero;if(strip!=null)strip.ClearStrip();}
     public void Close(){forget.Stop();savedRow=null;Clear();if(strip!=null)strip.Close();}

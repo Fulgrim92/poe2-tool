@@ -101,11 +101,18 @@ internal static class EmberReader {
         }
     }
     public static int Read(BitmapSource row,string pattern,int clientHeight,LocalReader reader){
+        Int32Rect unused;
+        return Read(row,pattern,clientHeight,reader,out unused);
+    }
+    public static int Read(BitmapSource row,string pattern,int clientHeight,LocalReader reader,out Int32Rect bounds){
+        bounds=Int32Rect.Empty;
         var data=Gray(row);int w=row.PixelWidth,h=row.PixelHeight;
         var icon=Locate(data,w,h,pattern,clientHeight);
         if(icon.Size==0)return 0;
         int a=Number(data,w,h,icon,176,reader);
-        return a>0&&a==Number(data,w,h,icon,212,reader)?a:0;
+        if(a<=0||a!=Number(data,w,h,icon,212,reader))return 0;
+        bounds=new Int32Rect(icon.X,icon.Y,icon.Size,icon.Size);
+        return a;
     }
 }
 }

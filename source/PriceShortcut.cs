@@ -19,6 +19,7 @@ public partial class Overlay {
         if(testing||Silent||hwnd==IntPtr.Zero)return;
         var game=Scanner.GetForegroundWindow();
         if(!Scanner.IsGame(game))return;
+        DismissPrice();
         uint sequence=GetClipboardSequenceNumber();
         var owner=GetClipboardOwner();
         int a,b;
@@ -39,7 +40,7 @@ public partial class Overlay {
             return;
         }
         lastPriceCopy=sequence;
-        OpenTrade(plan);
+        ShowPrice(game,plan,raw);
     }
     internal static TradePlan PricePlan(string raw,int stage,int level){
         if(string.IsNullOrWhiteSpace(raw)||raw.Length>24000)return null;

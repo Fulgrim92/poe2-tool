@@ -110,7 +110,7 @@ public partial class Overlay:Window {
         };
         SourceInitialized+=delegate{Dispatcher.BeginInvoke(DispatcherPriority.Loaded,new Action(()=>{if((!test||testBar)&&bar==null)StartBar();}));};
         StateChanged+=delegate{if(WindowState==WindowState.Normal){barHidden=false;if(bar!=null)bar.UpdateBar();if(Content==null)Dispatcher.BeginInvoke(DispatcherPriority.Loaded,new Action(()=>{if(Content==null&&PanelShown)Render(false);}));}};
-        Closing+=delegate{watchMenu.Stop();if(bar!=null){bar.Stop();bar=null;}inspectKey.Stop();StopDemo();if(combat!=null)combat.Close();if(follow!=null)follow.Stop();Save();poll.Stop();for(int i=0;i<hot.Length;i++)if(registered[i])UnregisterHotKey(hwnd,50+i);};
+        Closing+=delegate{ClosePrices();watchMenu.Stop();if(bar!=null){bar.Stop();bar=null;}inspectKey.Stop();StopDemo();if(combat!=null)combat.Close();if(follow!=null)follow.Stop();Save();poll.Stop();for(int i=0;i<hot.Length;i++)if(registered[i])UnregisterHotKey(hwnd,50+i);};
         poll.Interval=TimeSpan.FromSeconds(2); poll.Tick+=delegate{Tick(false);};
         if(!test){poll.Start();InitFallback();}
         Height= Math.Min(736,SystemParameters.WorkArea.Height-42);
@@ -153,7 +153,7 @@ public partial class Overlay:Window {
         if(k==14){if(combat!=null)combat.Snapshot();return;}
         if(k==13){barHidden=false;Fold();return;}
         if(k==10){pendingMenu=null;if(follow!=null){if(PlannerOpen){BarOnly();return;}follow.Inspect();}return;}
-        if(k==12){pendingMenu=null;Data.Best=null;reviewItems.Clear();if(follow!=null)follow.Reset();status="Snapshot, vendor comparison and sell review cleared.";Render(true);return;}
+        if(k==12){DismissPrice();pendingMenu=null;Data.Best=null;reviewItems.Clear();if(follow!=null)follow.Reset();status="Snapshot, vendor comparison and sell review cleared.";Render(true);return;}
         if(k==3){AllVisibility();return;}
         bool hadPanel=PanelShown;
         if(!PlannerOpen&&(k==8||k==9||k==11))returnToBar=!hadPanel;
@@ -401,7 +401,7 @@ public partial class Overlay:Window {
         }else if(currency!=null){
             Add(block,Txt(currency.BaseType,18,Gold,true,6));
             ActionRow(block,"Currency listings   ·   "+League+"   ↗",()=>OpenTrade(currency),Gold,Ink);
-        }else Add(block,Txt("Copy an item with Ctrl+C. Ctrl+Alt+D opens trade listings. Ctrl+Alt+V compares gear.",13,White,false,5));
+        }else Add(block,Txt("Copy an item with Ctrl+C. Ctrl+Alt+D shows a price card. Ctrl+Alt+V compares gear.",13,White,false,5));
         var buttons=Row();buttons.Margin=new Thickness(0,10,0,0);
         Add(buttons,Btn("Check clipboard",Check,132,Gold,Ink));
         if(v.Valid)Add(buttons,Btn("Pin "+v.Slot,()=>{pins[v.Slot]=sample;if(follow!=null)follow.Reset();status="Pinned until exit.";Render(true);},98),6);
@@ -449,7 +449,7 @@ public partial class Overlay:Window {
         ActionRow(content,"Icon reference   /   PoE 2",EditIcons,Mint,Ink);
         Add(content,Txt("Right-click the bar for every action and size options. Ctrl + Alt + K folds the bar. Use the arrow to return to the bar.",12,Dim,false,5));
         Add(content,Txt("Ctrl + Alt + G   /   Magnify top-left buffs once",12,Mint,false,5));
-        Add(content,Txt(hwnd!=IntPtr.Zero&&!registered[PriceKey]?"Ctrl + Alt + D unavailable. Close the other app using it and restart Ember Guide.":"Copy with Ctrl + C in PoE 2, then Ctrl + Alt + D to open trade listings.",12,Gold,false,5));
+        Add(content,Txt(hwnd!=IntPtr.Zero&&!registered[PriceKey]?"Ctrl + Alt + D unavailable. Close the other app using it and restart Ember Guide.":"Ctrl + C then Ctrl + Alt + D opens the price card. Only league and category go to poe.ninja.",12,Gold,false,5));
         Section("ONE-SHOT INSPECTION");
         if(hwnd!=IntPtr.Zero&&!registered[10]){
             Add(content,Box(Btn(manualFallback?"Disable alternate Inspect key":"Enable alternate Inspect key",()=>{manualFallback=!manualFallback;fallbackReady=false;Render(true);},0,Soft,Mint),Ink,0));

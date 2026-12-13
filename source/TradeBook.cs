@@ -15,7 +15,7 @@ public partial class Overlay {
         reviewItems.Remove(raw);reviewItems.Insert(0,raw);
         if(reviewItems.Count>12)reviewItems.RemoveAt(12);
     }
-    void ClearOffers(){offers.Clear();reviewItems.Clear();tradeNote="";}
+    void ClearOffers(){DismissPrice();offers.Clear();reviewItems.Clear();tradeNote="";}
     void ReviewItems(StackPanel dest){
         if(reviewItems.Count==0)return;
         Label(dest,"SELL REVIEW    /    LAST "+reviewItems.Count+" COPIED");
@@ -103,7 +103,7 @@ public partial class Overlay {
         Add(right,msg);
         if(!followPreview){ActionRow(right,"Return to live gear",()=>PreviewStage(stage),Gold,Ink);return;}
         Label(right,"PRICE CHECK    /    CTRL + ALT + D");
-        Add(right,Txt("Copy gear or currency with Ctrl + C in PoE 2. Press Ctrl + Alt + D to open comparable listings in this league.",12,Dim,false,5));
+        Add(right,Txt("Ctrl + C then Ctrl + Alt + D shows an in-game estimate. Currency and uniques use poe.ninja, cached for an hour. Rare gear uses similar priced offers added below.",12,Dim,false,5));
         var v=Verdict.Check(sample,stage,p.Level);
         var currency=Market.Currency(sample);
         if(currency!=null)ActionRow(right,currency.BaseType+"   ↗",()=>OpenTrade(currency),Gold,Ink);

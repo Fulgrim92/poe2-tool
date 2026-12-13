@@ -14,7 +14,8 @@ using System.Threading.Tasks;
 namespace Ember {
 public class Calibration {
     public double Cast=.4,Hover=1.30,Height=77,Scale=100,First=1;
-    public bool ManualTiming,BuildTiming;
+    public bool ManualTiming,BuildTiming,LearnSpeed;
+    public bool CanLearn {get{return !ManualTiming||LearnSpeed;}}
     public int Cap=7,Gain=1;
     public bool Idle=true;
     public string Bind="Right mouse";
@@ -97,6 +98,14 @@ public sealed class Combat {
     bool reading;int session;
     string learned="";
     public BitmapSource Recent {get{return lens.Recent;}}
+    public int RecentHeight {get{return lens.RecentHeight;}}
+    public string SpeedSummary {
+        get{
+            if(used==null)return "Meter paused";
+            string source=!used.CanLearn?"Fixed":meter.TimingSamples>=3?"Learned":"Learning "+meter.TimingSamples+" / 3";
+            return source+"   ·   "+meter.Cast.ToString("0.000")+" s per cast   ·   Cap "+meter.Cap;
+        }
+    }
     string Reference(){
         if(!string.IsNullOrEmpty(p.EmberPattern))return p.EmberPattern;
         if(learned==""){
@@ -112,11 +121,13 @@ public sealed class Combat {
         int generation=session;var mark=meter.Mark(clock.Elapsed.TotalSeconds);
         reading=true;
         try{
-            int result=await Task.Run(()=>EmberReader.Read(image,pattern,height,digitReader));
+            var bounds=Int32Rect.Empty;
+            int result=await Task.Run(()=>EmberReader.Read(image,pattern,height,digitReader,out bounds));
             if(session!=generation||focus==IntPtr.Zero||focus!=Hud.GetForegroundWindow()||!p.SyncEmbers)return;
-            if(meter.Observe(mark,result,clock.Elapsed.TotalSeconds,!used.ManualTiming,!used.ManualTiming)){
+            lens.MarkBuff(image,bounds,result);
+            if(meter.Observe(mark,result,clock.Elapsed.TotalSeconds,used.CanLearn,!used.ManualTiming)){
                 LastEvent="Read "+result+" embers  ·  "+meter.Cast.ToString("0.000")+" s per cast  ·  "+meter.TimingSamples+" timing samples";
-            }else LastEvent="Reading unclear or stale. Estimate kept. Select the buff below if needed.";
+            }else LastEvent=result>meter.Cap&&used.ManualTiming?"Read "+result+" above your manual cap. Check Maximum embers.":"No reliable count. Estimate kept. Check the icon below.";
         }catch{if(generation==session)LastEvent="Buff reading unavailable. Check English OCR.";}
         finally{reading=false;}
     }
@@ -132,7 +143,8 @@ public sealed class Combat {
         Refresh();
     }
     internal static void ApplyTiming(Meter meter,Calibration previous,Calibration current,bool sameLinks){
-        if(!sameLinks||previous==null||current.ManualTiming||previous.ManualTiming||
+        if(!sameLinks||previous==null||!current.CanLearn||!previous.CanLearn||
+           previous.ManualTiming!=current.ManualTiming||previous.Cap!=current.Cap||
            current.Gain!=previous.Gain||current.Bind!=previous.Bind||current.Cast!=previous.Cast||
            current.Hover!=previous.Hover||current.First!=previous.First){
             current.Apply(meter);
@@ -165,7 +177,7 @@ public sealed class Combat {
     }
     public bool Preview(Calibration c){
         Pause();if(hud==null)hud=new Hud();
-        hud.Dial.Set(Math.Min(5,c.Cap),c.Cap,c.Hover*.6,c.Hover);
+        hud.Dial.Set(Math.Min(5,c.Cap),c.Cap,Math.Max(0,c.Cap-5)*c.Cast,c.Hover,true,false,false,true);
         var handle=new System.Windows.Interop.WindowInteropHelper(owner).Handle;
         if(!hud.Place(handle,c.Height/100,c.Scale/100)){Pause();return false;}
         sampleTimeout.Start();return true;
@@ -187,11 +199,11 @@ public sealed class Combat {
     }
     internal void ProcessCast(IntPtr w,double now,bool down){
         bool press=Press(ref armed,ref wasDown,down);
-        if(press&&!LastEvent.StartsWith("Read "))LastEvent=used.Bind+" detected in PoE 2.";
+        if(press&&!LastEvent.StartsWith("Read "))LastEvent=p.SyncEmbers&&Reference()==""?"No buff reference. Press Ctrl + Alt + G while charging.":used.Bind+" detected in PoE 2.";
         meter.Tick(now,down);
         if(used.Idle&&meter.Count==0&&!meter.Casting){if(hud!=null&&hud.IsVisible)hud.Hide();return;}
         if(hud==null)hud=new Hud();
-        hud.Dial.Set(meter.Count,meter.Cap,meter.Remaining(now),meter.Hover,meter.Casting,meter.Releasing,meter.Observed);
+        hud.Dial.Display(meter,now);
         if(!hud.IsVisible||now>=placement){
             placement=now+.2;
             if(!hud.Place(w,used.Height/100,used.Scale/100)){LastEvent="Could not place the meter. Use windowed fullscreen.";Pause();return;}
@@ -246,7 +258,7 @@ public partial class Overlay {
     void AuraBook(StackPanel col,StackPanel right){
         string key=Combat.Key(preview,guideLevel);
         bool edit=followPreview;
-        Banner(col,"Ember Aura","Bottom centre   /   READ from buff row   •   EST. between reads","Ember Fusillade");
+        Banner(col,"Ember Aura","Hold to charge   /   Let go at cap   /   Wait for launch","Ember Fusillade");
         bool known=p.Calibrations.ContainsKey(key);
         var cfg=Combat.Setting(p,key).Copy();
         bool magnify=p.BuffOnPress,sync=p.SyncEmbers;
@@ -254,18 +266,24 @@ public partial class Overlay {
         var sim=new Meter();var dial=new Dial();
         var clock=Stopwatch.StartNew();
         var sampleBox=new Viewbox{Child=dial,Stretch=Stretch.Uniform,Height=86,Margin=new Thickness(0,12,0,6)};
-        Add(col,sampleBox);
+        var example=new DockPanel();
+        sampleBox.Width=158;Docked(example,sampleBox,Dock.Left);
+        var info=new StackPanel{VerticalAlignment=VerticalAlignment.Center};
+        Add(info,Txt("Mint number    ·    Buff read",13,Mint,true));
+        Add(info,Txt("~    Estimated stacks between reads",12,Dim,false,3));
+        Add(info,Txt("Each segment is one ember. Gold means full.",12,Gold,false,3));
+        Add(example,info);Add(col,example);
         var hold=new Button{Content="Hold to try a volley",Height=34,Foreground=B(Ink),Background=B(Mint),FontWeight=FontWeights.SemiBold,BorderThickness=new Thickness(0)};
         Add(col,hold);
         bool tried=false;
-        Action configure=()=>{cfg.Apply(sim);tried=false;dial.Set(Math.Min(5,cfg.Cap),cfg.Cap,cfg.Hover*.64,cfg.Hover);sampleBox.Height=86*cfg.Scale/100;};
+        Action configure=()=>{cfg.Apply(sim);tried=false;dial.Set(Math.Min(5,cfg.Cap),cfg.Cap,Math.Max(0,cfg.Cap-5)*cfg.Cast,cfg.Hover,true,false,false,true);sampleBox.Height=86*cfg.Scale/100;};
         configure();
         if(!testing){
             demoTimer=new DispatcherTimer{Interval=TimeSpan.FromMilliseconds(20)};
             demoTimer.Tick+=delegate{
                 if(!hold.IsPressed&&!tried)return;
                 tried=true;double t=clock.Elapsed.TotalSeconds;sim.Tick(t,hold.IsPressed);
-                dial.Set(sim.Count,sim.Cap,sim.Remaining(t),sim.Hover,sim.Casting,sim.Releasing,sim.Observed);
+                dial.Display(sim,t);
             };demoTimer.Start();
         }
         Label(col,known?"SAVED FOR THESE LINKS":"MATCH YOUR EQUIPPED SKILL",11);
@@ -291,6 +309,9 @@ public partial class Overlay {
         idle.Click+=delegate{cfg.Idle=idle.IsChecked==true;};Add(col,idle);
         var syncBox=new CheckBox{Content="Read Ember stacks once per manual cast press",IsChecked=sync,Foreground=B(White),Margin=new Thickness(0,4,0,6)};
         syncBox.Click+=delegate{sync=syncBox.IsChecked==true;};Add(col,syncBox);
+        var speedBox=new CheckBox{Content="Learn cast speed even with manual timing",IsChecked=cfg.LearnSpeed,IsEnabled=sync,Foreground=B(White),Margin=new Thickness(0,3,0,6)};
+        speedBox.Click+=delegate{cfg.LearnSpeed=speedBox.IsChecked==true;};Add(col,speedBox);
+        syncBox.Click+=delegate{speedBox.IsEnabled=sync;};
         var zoom=new CheckBox{Content="Magnify top-left buffs once per cast press",IsChecked=magnify,Foreground=B(White),Margin=new Thickness(0,3,0,6)};
         zoom.Click+=delegate{magnify=zoom.IsChecked==true;};Add(col,zoom);
         slider("Buff row start",0,75,1,offset,"0'%'",v=>offset=(int)v);
@@ -308,10 +329,12 @@ public partial class Overlay {
             ActionRow(right,"Test floating counter for 3 seconds",()=>{if(combat!=null)result.Text=combat.Preview(cfg)?"Test shown over this guide. Return to PoE 2 for live casts.":"Could not place test window.";});
             if(p.AuraEnabled)ActionRow(right,"Pause meter",ToggleAura);
             Add(right,result);
+            if(combat!=null)Add(right,Txt(p.SyncEmbers?combat.SpeedSummary:"Buff reading off   ·   Estimates only",12,White,true,4));
+            if(guideLevel<14&&preview>0)Add(right,Txt("Saved level "+guideLevel+" is below the level 14 switch. Set your current level in Settings for build timing.",12,Gold,true,6));
             AddReferencePicker(right,result);
-            Add(right,Txt(cfg.ManualTiming?"Manual timing saved. First cast point sets when the first ember appears within a cast.":"Timing uses planned supports and estimated gem level. Change the cast point, duration or cap to set manual timing.",12.5,Dim,false,7));
+            Add(right,Txt(cfg.ManualTiming?"Manual values saved. Enable speed learning to tune only the cast interval. Your cap and hover stay fixed.":"Timing uses planned supports and estimated gem level. Change the cast point, duration or cap to set manual timing.",12.5,Dim,false,7));
             ActionRow(right,"Use build timing and reset learned speed",()=>{var c=cfg.Copy();Combat.ApplyBuild(c,key,p.Level);if(key!="")p.Calibrations[key]=c.Copy();p.Calibrations["seed"]=c;Save();if(combat!=null)combat.Refresh(true);RenderPlanner();});
-            Add(right,Txt("Press Ctrl + Alt + G or Shift-click Aura to sample the top-left row during a hold. Three clear mid-stack samples help tune cast speed. Holding alone never takes more images.",12.5,Gold,false,7));
+            Add(right,Txt("From empty, hold your cast button. Press Ctrl + Alt + G at 2 or more casts, before full. Repeat on 3 separate holds. Holding alone takes no extra images.",12.5,Gold,false,7));
         }else{
             Add(right,Tile(Txt("Return to your current stage to edit the live meter.",13,Gold,true)));
             ActionRow(right,"Return to current act",()=>PreviewStage(stage));
@@ -323,7 +346,7 @@ public partial class Overlay {
         Label(right,"BASE CAP    /    GEM LEVEL");
         Add(right,Tile(Txt("5–10     7 embers         11–15     8 embers\n16–19   9 embers         20         10 embers",12.5,White,true)));
         Label(right,"HOW TO READ IT");
-        Add(right,Txt("READ marks a recognised stack number. EST. predicts the count between samples. Embers fire one by one after the hover timer. Stuns and low mana can interrupt a cast.",13,Dim,false,6));
+        Add(right,Txt("Mint digits mark a buff read. ~ marks an estimate. Each arc is one ember. HOLD counts down to full. LET GO suggests releasing your cast button. WAIT counts down to the first shot. FIRING counts down the volley.",13,Dim,false,6));
         Add(right,Txt("Settings are shared by stages with identical Ember links. Recheck after changing speed or gem level. Unsaved changes are discarded on leaving.",12,Dim,false,8));
     }
     void RightMouseAura(){

@@ -1,11 +1,11 @@
-EMBER GUIDE 6.2.2   /   WINDOWS x64
+EMBER GUIDE 6.3.0   /   WINDOWS x64
 Caliath's Ember Fusillade + Firestorm Stormweaver
 Windows 10 or 11 x64, .NET Framework 4.8, English game text
 
 QUICK START
 
 1. Extract the entire ZIP. Exit older copies from the bar menu and run
-   EmberGuide-6.2.2.exe as your normal user. Your profiles stay in place.
+   EmberGuide-6.3.0.exe as your normal user. Your profiles stay in place.
    This Windows app is unsigned. If Windows blocks it, stop and check
    Windows Security > Protection history. Leave protections enabled.
    No scripts or installer are required.
@@ -39,13 +39,11 @@ QUICK START
    supporting text are recognised, three searches appear for five seconds.
    Click a search to copy the pattern, then press Ctrl + V in the
    empty search field. The guide does not simulate key presses.
-5. In PoE 2 hover the item and press Ctrl + C, then Ctrl + Alt + D.
-   Copy again before repeating the shortcut. A supported gear or
-   currency match opens comparable listings in your default browser.
-   Prices are asking prices. A search without recognised stats may
-   match a whole category. If unavailable, use Ctrl + C, then
-   Ctrl + Alt + V and click Price check or Currency listings. To compare
-   upgrades, pin the item you currently wear in each relevant slot.
+5. Set the league as described below. Hover an identified English item
+   in PoE 2 and press Ctrl + C, then Ctrl + Alt + D. A price card stays
+   over the game for 15 seconds. Esc dismisses it. Trade listings opens
+   the official search. Copy again before each check.
+   To compare upgrades, pin the item you currently wear in each slot.
    Press Ctrl + Alt + U or Shift-click Shop. Set the exact league name
    and optional whole Exalted Orb budget and click Apply. The initial
    league is Standard. A zero budget removes the price limit.
@@ -88,6 +86,20 @@ automatically. Settings and profiles stay under the same local folder.
 
 TRADE AND SELL REVIEW
 
+The price card shows stack totals and per-unit prices for supported
+currency. Named uniques show an estimate or a range across variants.
+Corruption is matched separately. Verify important rolls on trade.
+The app fetches public poe.ninja league and category data on demand.
+PoE 2 data refreshes roughly hourly. Fetched time is the local request
+time. The underlying data may be older. https://poe.ninja/docs/api
+
+For rares, import offers as described below. The price card compares
+the same slot and corruption state using up to two supported stats with
+similar values. Three or more matches in one currency give a median.
+One or two matches show low-confidence asks. The copied item's own
+price is labelled separately if there are no matches. The app does not
+fetch live rare listings. Use Trade listings to check current prices.
+
 The Trade page creates browser searches on the official trade site.
 The first highlighted upgrade uses supported explicit mods from the
 current stage, your level and pinned gear. A search can miss alternate
@@ -122,24 +134,26 @@ Run the latest EmberGuide EXE and use windowed fullscreen in PoE 2.
 Right mouse is the default. To resume an older paused setup, right-click
 the left bar and choose Start Ember on right mouse.
 
-Cast as usual. The bottom-centre display shows READ for a count taken
-from the top-left buff row and EST. while predicting the next change.
+Cast as usual. The circular meter at bottom centre uses one segment per
+ember. Mint digits mean the buff count was read. A ~ means estimated.
+HOLD counts down to full. LET GO marks the cap. WAIT counts down to
+the first shot. FIRING counts down the remaining volley.
 With the meter enabled, the guide can read a small top-left screen area
 once on each new cast press. To turn this off, press Ctrl + Alt + A,
 uncheck Read Ember stacks once per manual cast press and save. The
 separate magnifier setting is off by default. See Scope and privacy.
 
-If you only see EST. after several casts, press Ctrl + Alt + G when
-Ember stacks are visible. This shows a single magnified snapshot for
+If you only see ~, press Ctrl + Alt + G when two or more stacks are
+visible. This shows a single magnified snapshot for
 1.6 seconds. Open Ember Aura within 60 seconds and drag over the whole
-Ember icon in the sample, including the number. The guide remembers the
-pattern for that profile. If the icon is missing, change Buff row start
+Ember icon in the sample, including the number. Check for a successful read
+before relying on the saved pattern. If the icon is missing, change Buff row start
 or Buff row height and save, then try another snapshot. Local recognition
 requires the Windows English OCR component.
 
 If nothing appears, open Ember Aura from the bar. Check the last input
 message. Uncheck Hide when empty and choose Save and enable meter.
-Focus the game. READY means the game window is recognised. CASTING
+Focus the game. READY means the game window is recognised. HOLD
 means the chosen button was detected. Opening the full guide or running
 an inspection temporarily pauses the meter.
 
@@ -267,7 +281,7 @@ U    Trade, price checks, sell review and upgrade search
 A    Ember Aura settings and preview
 G    Magnify a single snapshot of the top-left buff row
 F    NeverSink filters and native plan installation
-D    Check prices for a new Ctrl + C item copy in PoE 2 (opens browser)
+D    Show a price card for a fresh Ctrl + C item copy in PoE 2
 K    Collapse or expand the bar
 M    Compact guide
 L    Lock or unlock the panel for click-through
@@ -306,10 +320,10 @@ At the level 14 switch, move Controlled Destruction from Spark if available.
 Support checkmarks belong to an individual parent. Undo reverses the most
 recent support check. Whole-setup checks are separate.
 
-READ shows the result of reading a visible number from a matched icon.
+Mint digits show the result of reading a visible number from a matched icon.
 Two contrast settings must agree. A missing, ambiguous or stale result
 leaves the estimate running. The first press from empty normally shows
-EST. because the next ember has yet to form. Holding down the button
+~ because the next ember has yet to form. Holding down the button
 does not repeatedly read the screen. The count between samples is a
 prediction. Gold marks the estimated cap. Each cast refreshes hover time
 and the volley spends one ember every 100 ms.
@@ -324,7 +338,9 @@ it uses a rolling median of up to seven estimates. Learned speed stays
 in memory across zones while the links and timing settings match.
 Changes to links or restarting the app can reset it.
 
-Manual calibration takes priority, including earlier saved custom timing.
+With manual timing, enable Learn cast speed even with manual timing
+and choose Save and enable meter before training. Only the cast interval
+is learned. Your saved cap and hover time remain unchanged.
 Use build timing and reset learned speed restores automatic timing. Set
 Embers per cast if your setup adds projectiles. First cast point tells the
 meter how far through the cast the first ember appears. Check the timing
@@ -374,8 +390,9 @@ Exile, FilterBlade and references. No third-party executable is bundled.
 Choose trusted installed files only. Vendor buttons copy a pattern
 to the clipboard when clicked. You paste it into the search field.
 Ctrl + Alt + D reads the item you copied once while PoE 2 is in front.
-That shortcut and Search open the default browser with the league
-and selected filters or item name. Do not share links with private details.
+For supported currency and uniques the app sends the league and category
+to poe.ninja. Matching happens locally. The Trade listings and Search
+buttons open the browser with the league and filters or item name. Do not share links with private details.
 No session cookie, private API or account credentials are used by the app.
 
 Log tracking is optional. It follows English Sorceress and Stormweaver
@@ -400,7 +417,7 @@ price check, comparison, offer import or pasted build import.
 
 Off-screen checks used simulated English screens, synthetic icons, test
 profiles and local build data. Live layouts, OCR accuracy, icon availability,
-hotkeys, vendor matching, trade website acceptance, the
+hotkeys, vendor matching, market feed, trade website acceptance, the
 in-game filter parser and the native planner remain unverified.
 This tool is independent of Grinding Gear Games, Mobalytics and NeverSink.
 Review current game rules before use. No official approval is implied.
