@@ -1,19 +1,29 @@
-# Ember Guide 6.3.0
+# Ember Guide · PoE 2 companion
 
-A Windows overlay for the ten stages of [Caliath’s Ember Fusillade and Firestorm build](https://mobalytics.gg/poe-2/profile/stone-shield-jtunq9/builds/87510d85-bad1-4c12-8e3f-fcf644249130).
+Follow [Caliath’s Ember Fusillade and Firestorm build](https://mobalytics.gg/poe-2/profile/stone-shield-jtunq9/builds/87510d85-bad1-4c12-8e3f-fcf644249130) with the game's own Build Planner.
 
-**[Download the Windows ZIP](https://raw.githubusercontent.com/Fulgrim92/poe2-tool/main/dist/EmberGuide-6.3.0.zip)** · [EXE only](dist/EmberGuide-6.3.0.exe) · [Instructions](START-HERE.txt) · [Update manifest](update.json)
+**[Download the companion ZIP](https://raw.githubusercontent.com/Fulgrim92/poe2-tool/main/web/EmberGuide-Companion.zip)** · [Ten native plans only](https://raw.githubusercontent.com/Fulgrim92/poe2-tool/main/web/Ember-Plans.zip)
 
-Extract the ZIP before launching. The ZIP includes the standalone Windows app, a guide and eight optional Tight filters. No admin access is needed. A Windows security alert was reported for the old 6.2.1 executable. Leave that file blocked. This version removes keyboard simulation and the clipboard listener. If Windows blocks the new file, stop and check Protection History. No antivirus exclusions are required.
+> Windows Security blocked a copy of the 6.3.0 Windows ZIP. There was also a report for the 6.2.1 executable. Keep those downloads blocked and avoid the desktop updater pending review. The companion contains ten plain JSON plans and an optional offline HTML page. It contains no desktop executable or installer.
 
-Windows 10 or 11 x64, .NET Framework 4.8, English game and Windows English OCR. The EXE is unsigned. Exit any older copy from the left bar before opening this one. Your saved settings stay in the same profile directory.
+1. Extract the companion archive. Copy the files inside **BuildPlanner** to `Documents\My Games\Path of Exile 2\BuildPlanner`. Keep your other plans.
+2. In PoE 2 press **P**, open the blue Build Planner icon and select the Ember plan for your act. Choose the next plan as you progress. Check points, gem requirements, weapon sets and respecs in game.
+3. Optionally open **EmberGuide.html** in desktop Chrome. Set stage, level, bonus passive points and the number of completed steps on this route. **Float guide** requests a small always-on-top panel where supported. Leave the tab open. If unavailable, keep the page beside the game.
+4. Confirm route steps and gems manually. **Price** takes asking prices you enter in one currency and shows their median. No live market feed, game capture, global shortcuts, clipboard monitoring or automatic Ember counter. Progress is stored locally when the browser permits it.
+
+The page includes the ten stage plans and a connected route from the PoE 2 passive tree data. Rebuild the page data with `node web/generate.cjs` and check its logic with `node web/test.cjs`. Native plans correspond to `source/plans/1.build` through `10.build`.
+
+---
+
+## Archived Windows 6.3.0 feature notes
+
+These notes describe the separate Windows executable. They do not apply to the companion above.
 
 ## Start playing
 
-1. Run the EXE. On first launch choose **Follow level and act from Client.txt**, or enter the level and click **Apply**. Check your act and bonus points, then choose **Play**.
+1. On first launch choose **Follow level and act from Client.txt**, or enter the level and click **Apply**. Check your act and bonus points, then choose **Play**.
 2. Press **P** in PoE 2 and hold the view still. The double gold ring marks your next passive. Click through it to allocate the point yourself. Smaller rings mark up to two more connected steps when visible. A teal line leads from a recognised allocated neighbour.
 3. After spending a point, zooming or panning, **click the tree icon on the left bar** or press **Ctrl + Alt + T** with PoE 2 in front. Markers use a single snapshot and expire after ten seconds. They stay at the original screen coordinates until refreshed or dismissed. **Ctrl + Alt + X** clears them. **Shift-click** the tree icon to open the full planner and its separate checklist.
-4. Right-click the bar and choose **Check for updates**. A new version can be saved beside your current EXE. Exit and open the downloaded version yourself.
 
 ![Simulated level 8 passive guidance](docs/passive-guide.png)
 
