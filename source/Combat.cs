@@ -31,6 +31,7 @@ public partial class Progress {
     public int Reserve;
     public bool LogConsent;
     public bool FocusLoot;
+    public bool TightLoot=true;
 }
 public sealed class Combat {
     public static readonly Dictionary<string,int> Keys=new Dictionary<string,int>{{"Right mouse",2},{"Middle mouse",4},{"Mouse 4",5},{"Mouse 5",6},{"Left mouse",1}};

@@ -246,14 +246,14 @@ public partial class Overlay {
                 Add(line,Orb(4,"Path of Building","Tree variants, build notes and saved stats.","#D5B8FF",current==4||current==16));
                 Add(line,Divider());
                 Add(line,Orb(91,"Inspect once  ·  Ctrl + Alt + I",host.Inspecting?"Snapshot active. Use Clear in the bar menu.":host.follow!=null&&host.follow.State!="Ctrl + Alt + I   /   Inspect once"?host.follow.State:"One game snapshot. Close the full guide and focus PoE 2 first.","#82FAF2",host.Inspecting));
-                Add(line,Orb(12,"Shop    ·    Shift-click for Trade","Ctrl + Alt + V checks one copied item. Ctrl + Alt + U opens upgrades.","#FFCC61",current==12||current==9));
-                Add(line,Orb(7,"Loot filter  ·  Ctrl + Alt + F",Loot.Names[Loot.Mode(host.stage)]+"  /  "+(p.FocusLoot?"Focus":"Standard")+"  ·  Install filter and native plans.","#AAC4FF",current==7));
+                Add(line,Orb(12,"Shop    ·    Shift-click for Trade","Ctrl + Alt + D prices the hovered item. Ctrl + Alt + V compares copied gear. Ctrl + Alt + U opens upgrades.","#FFCC61",current==12||current==9));
+                Add(line,Orb(7,"Loot filter  ·  Ctrl + Alt + F",Loot.Names[Loot.Mode(host.stage)]+"  /  "+Loot.Style(p)+"  ·  Install filter and native plans.","#AAC4FF",current==7));
                 Add(line,Orb(8,"Ember Aura  ·  "+Combat.Status(p),"Ctrl + Alt + A for the meter. Shift-click or Ctrl + Alt + G to magnify the top-left buffs once.","#FF7735",current==8||p.AuraEnabled));
                 Add(line,Divider());
                 Add(line,Orb(6,"Tools","Vendor search, gold reserve, notes and external apps.","#D9E5F4",current==6));
                 Add(line,Orb(13,"Settings","Level, log tracking, profiles and shortcut availability.","#C3D0EC",current==13));
                 Add(line,Control(99,"All options","Shortcuts, bar size, location and exit. Right-click anywhere on the bar."));
-                Add(line,Control(90,"Collapse","Keep only the build icon  ·  Ctrl + Alt + D"));
+                Add(line,Control(90,"Collapse","Keep only the build icon  ·  Ctrl + Alt + K"));
             }
             var pad=vertical?new Thickness(0,folded?1:4,0,folded?1:7):new Thickness(folded?1:4,0,folded?1:7,0);
             var body=new Border{Child=line,Padding=pad,BorderBrush=Metal(false),BorderThickness=new Thickness(1),CornerRadius=new CornerRadius(22),Background=new LinearGradientBrush(Paint("#F935271C").Color,Paint("#F50E0D0B").Color,vertical?0:90)};
@@ -275,7 +275,7 @@ public partial class Overlay {
             Entry(m,"Ember Guide "+ReleaseInfo.Label+"   ·   Check for updates",()=>host.Dispatcher.BeginInvoke(new Action(host.CheckFromBar)));
             Entry(m,p.TreeOnP?"Disable P tree guide":"Enable P tree guide",host.ToggleTree);
             Entry(m,p.BarAtTop?"Move bar to left":"Move bar to top",()=>host.SetBarLayout(!p.BarAtTop,p.BarScale,p.BarInset));
-            Entry(m,p.FoldBar?"Expand bar":"Collapse to build icon",host.Fold,"Ctrl+Alt+D");
+            Entry(m,p.FoldBar?"Expand bar":"Collapse to build icon",host.Fold,"Ctrl+Alt+K");
             Entry(m,"PoE 2 icon reference",()=>host.Dispatcher.BeginInvoke(new Action(host.EditIcons)));
             Entry(m,"Online PoE 2 icons   /   "+(IconLibrary.Online?"On":"Off"),host.ToggleReferences);
             Entry(m,"Start Ember on right mouse",host.RightMouseAura);
@@ -333,7 +333,7 @@ public partial class Overlay {
             }
             var p=host.p;
             int current=Current();
-            string key=string.Join("|",new object[]{IconLibrary.Revision,p.BarAtTop,p.FoldBar,current,host.stage,p.Level,p.Auto,p.Zone,p.FocusLoot,host.logError,host.Inspecting,Combat.Status(p),p.Cleared.Count,host.follow==null?"":host.follow.State});
+            string key=string.Join("|",new object[]{IconLibrary.Revision,p.BarAtTop,p.FoldBar,current,host.stage,p.Level,p.Auto,p.Zone,p.FocusLoot,p.TightLoot,host.logError,host.Inspecting,Combat.Status(p),p.Cleared.Count,host.follow==null?"":host.follow.State});
             if(last!=key&&!IsMouseCaptureWithin){
                 last=key;
                 Content=new Viewbox{Child=Body(current,p.FoldBar),Stretch=Stretch.Uniform};

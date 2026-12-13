@@ -46,7 +46,7 @@ public partial class Overlay:Window {
     [DllImport("user32.dll")] static extern bool UnregisterHotKey(IntPtr h,int id);
     [DllImport("user32.dll",EntryPoint="GetWindowLongW")] static extern int GetLong(IntPtr h,int index);
     [DllImport("user32.dll",EntryPoint="SetWindowLongW")] static extern int SetLong(IntPtr h,int index,int val);
-    static Key[] hot={Key.S,Key.T,Key.V,Key.H,Key.L,Key.Left,Key.Right,Key.M,Key.B,Key.A,Key.I,Key.F,Key.X,Key.D,Key.G,Key.U};
+    static Key[] hot={Key.S,Key.T,Key.V,Key.H,Key.L,Key.Left,Key.Right,Key.M,Key.B,Key.A,Key.I,Key.F,Key.X,Key.K,Key.G,Key.U,Key.D};
     bool[] registered=new bool[hot.Length];
     public Overlay(bool test){
         testing=test;
@@ -110,7 +110,7 @@ public partial class Overlay:Window {
         };
         SourceInitialized+=delegate{Dispatcher.BeginInvoke(DispatcherPriority.Loaded,new Action(()=>{if((!test||testBar)&&bar==null)StartBar();}));};
         StateChanged+=delegate{if(WindowState==WindowState.Normal){barHidden=false;if(bar!=null)bar.UpdateBar();if(Content==null)Dispatcher.BeginInvoke(DispatcherPriority.Loaded,new Action(()=>{if(Content==null&&PanelShown)Render(false);}));}};
-        Closing+=delegate{watchMenu.Stop();if(bar!=null){bar.Stop();bar=null;}inspectKey.Stop();StopDemo();if(combat!=null)combat.Close();if(follow!=null)follow.Stop();Save();poll.Stop();for(int i=0;i<hot.Length;i++)if(registered[i])UnregisterHotKey(hwnd,50+i);};
+        Closing+=delegate{EndPriceRequest();watchMenu.Stop();if(bar!=null){bar.Stop();bar=null;}inspectKey.Stop();StopDemo();if(combat!=null)combat.Close();if(follow!=null)follow.Stop();Save();poll.Stop();for(int i=0;i<hot.Length;i++)if(registered[i])UnregisterHotKey(hwnd,50+i);};
         poll.Interval=TimeSpan.FromSeconds(2); poll.Tick+=delegate{Tick(false);};
         if(!test){poll.Start();InitFallback();}
         Height= Math.Min(736,SystemParameters.WorkArea.Height-42);
@@ -136,6 +136,7 @@ public partial class Overlay:Window {
     }
     IntPtr Hotkey(IntPtr h,int msg,IntPtr wp,IntPtr lp,ref bool handled){
         if(msg==0x21&&!PlannerOpen&&inspectButton!=null&&inspectButton.IsMouseOver){handled=true;return new IntPtr(3);}
+        if(msg==0x31D&&pricePending){PriceCopied();return IntPtr.Zero;}
         if(msg!=0x312)return IntPtr.Zero;
         int k=wp.ToInt32()-50;
         if(k<0||k>=hot.Length)return IntPtr.Zero;
@@ -148,6 +149,7 @@ public partial class Overlay:Window {
     void RunKey(int k){
         if(editor!=null)return;
         if(k==1&&Scanner.IsGame(Scanner.GetForegroundWindow())){InspectTree();return;}
+        if(k==PriceKey){PriceHovered();return;}
         if(k==15){OpenFromBar(9);return;}
         if(k==14){if(combat!=null)combat.Snapshot();return;}
         if(k==13){barHidden=false;Fold();return;}
@@ -400,7 +402,7 @@ public partial class Overlay:Window {
         }else if(currency!=null){
             Add(block,Txt(currency.BaseType,18,Gold,true,6));
             ActionRow(block,"Currency listings   ·   "+League+"   ↗",()=>OpenTrade(currency),Gold,Ink);
-        }else Add(block,Txt("Hover an item, press Ctrl+C, then Ctrl+Alt+V. Pin your equipped item first for a comparison.",13,White,false,5));
+        }else Add(block,Txt("Hover in PoE 2 and press Ctrl+Alt+D for prices. For a build comparison use Ctrl+C then Ctrl+Alt+V.",13,White,false,5));
         var buttons=Row();buttons.Margin=new Thickness(0,10,0,0);
         Add(buttons,Btn("Check clipboard",Check,132,Gold,Ink));
         if(v.Valid)Add(buttons,Btn("Pin "+v.Slot,()=>{pins[v.Slot]=sample;if(follow!=null)follow.Reset();status="Pinned until exit.";Render(true);},98),6);
@@ -446,8 +448,9 @@ public partial class Overlay:Window {
         Section("QUICK BAR");
         ActionRow(content,p.BarAtTop?"Move bar to left":"Move bar to top",()=>SetBarLayout(!p.BarAtTop,p.BarScale,p.BarInset));
         ActionRow(content,"Icon reference   /   PoE 2",EditIcons,Mint,Ink);
-        Add(content,Txt("Right-click the bar for every action and size options. Ctrl + Alt + D folds the bar. Use the arrow to return to the bar.",12,Dim,false,5));
+        Add(content,Txt("Right-click the bar for every action and size options. Ctrl + Alt + K folds the bar. Use the arrow to return to the bar.",12,Dim,false,5));
         Add(content,Txt("Ctrl + Alt + G   /   Magnify top-left buffs once",12,Mint,false,5));
+        Add(content,Txt(hwnd!=IntPtr.Zero&&!registered[PriceKey]?"Ctrl + Alt + D unavailable. Close the other app using it and restart Ember Guide.":"Ctrl + Alt + D copies the hovered item once and opens trade listings in your browser.",12,Gold,false,5));
         Section("ONE-SHOT INSPECTION");
         if(hwnd!=IntPtr.Zero&&!registered[10]){
             Add(content,Box(Btn(manualFallback?"Disable alternate Inspect key":"Enable alternate Inspect key",()=>{manualFallback=!manualFallback;fallbackReady=false;Render(true);},0,Soft,Mint),Ink,0));
@@ -462,7 +465,7 @@ public partial class Overlay:Window {
         Add(opts,Btn("Locate Client.txt",()=>{var d=new OpenFileDialog{Filter="PoE 2 client log|Client.txt"};if(d.ShowDialog()==true){p.Log=d.FileName;EnableLog();}},155),6);Add(content,opts);
         Add(content,Txt(string.IsNullOrEmpty(p.Log)?"No log found. Use manual controls.":p.Log,12,Dim,false,6));
         Add(content,Txt("Reads new English Sorceress and Stormweaver level messages and advances through recognised campaign areas. Switch manually for maps or another character.",12.5,White,false,7));
-        CardText("Ctrl + Alt shortcuts","S   Skills       T   Tree       V   Check clipboard\nH   Hide / show       L   Click-through\nM   Compact mode       ← / →   Change stage");
+        CardText("Ctrl + Alt shortcuts","S   Skills       T   Tree       V   Check clipboard\nD   Price hovered item       K   Fold bar\nH   Hide / show       L   Click-through\nM   Compact mode       ← / →   Change stage");
         CardText("Setup","Use Windowed Fullscreen in PoE 2. Drag the title to move. Open Tree once to add the ten build plans.");
         Section("BUILD REFERENCES");
         var refs=Row();refs.Margin=new Thickness(0,6,0,0);

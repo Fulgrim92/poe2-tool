@@ -109,27 +109,38 @@ public partial class Overlay {
     string filterStatus="";
     void Filters(StackPanel col,StackPanel right){
         int mode=Loot.Mode(preview);
-        Banner(col,Loot.Names[mode]+" filter","NeverSink 1.0.0   /   "+Loot.Base(mode)+"   •   One step stricter than 5.4. Select a stage to change preset.",IconLibrary.Button(7));
+        Banner(col,Loot.Names[mode]+" filter","NeverSink 1.0.0   /   "+Loot.Base(mode,p.TightLoot)+"   •   "+Loot.Style(p)+"   /   Select a stage to change preset.",IconLibrary.Button(7));
         Label(col,"GROUND LABEL PREVIEW    /    ILLUSTRATIVE");
         var board=new StackPanel();
-        foreach(var pair in new[]{new[]{"Divine Orb","#FFDE75"},new[]{"Uncut Skill Gem","#57F5E7"},new[]{guidePlan.inventory_slots[0].Title,"#FF9A46"},new[]{guidePlan.inventory_slots.First(s=>s.inventory_id=="Boots1").Title,"#FF9A46"},new[]{"Rare Ring","#78C1FF"}}){
+        foreach(var pair in new[]{new[]{"Divine Orb","#FFDE75"},new[]{"Uncut Skill Gem","#57F5E7"},new[]{guidePlan.inventory_slots[0].Title,"#FF9A46"},new[]{guidePlan.inventory_slots.First(s=>s.inventory_id=="Boots1").Title,"#FF9A46"},new[]{p.TightLoot&&mode>0?"Ruby Ring":"Rare Ring",p.TightLoot&&mode>0?"#FF9A46":"#78C1FF"}}){
             var b=Tile(Txt(pair[0],15,White,true),pair[1],6,7);b.Background=B("#0F1620");b.HorizontalAlignment=HorizontalAlignment.Center;Add(board,b);
         }
         Add(col,Box(board,"#09131B",13,8));
         Label(col,"ACTIVE RULES");
-        Add(col,Txt(mode==0?"Staff and wand bases, early boots and crafting currency. Early rules taper after area level 35.":mode==1?"Staff bases, energy shield armour and jewellery.":"Wands, "+(mode==2?"focus bases":"sceptres")+", energy shield and jewellery.",13,White,true,5));
+        Add(col,Txt(p.TightLoot?(mode==0?"Voltaic Staff and campaign bases. Early boots through area 20, magic caster weapons through 35.":"Exact guide bases stay highlighted. Very Strict handles other rare armour, jewellery and caster gear."):mode==0?"Staff and wand bases, early boots and crafting currency. Early rules taper after area level 35.":mode==1?"Staff bases, energy shield armour and jewellery.":"Wands, "+(mode==2?"focus bases":"sceptres")+", energy shield and jewellery.",13,White,true,5));
         Add(col,Txt("Orange marks build bases and blue marks other candidates. NeverSink handles gems, uniques, currency and waystones. Check item rolls before equipping.",13,Dim,false,6));
         Add(col,Txt(mode==0?"Build highlights apply through area level 64. Use the Energy Shield preset from area level 65.":"Extra build highlights apply from area level 65.",12,Gold,true,8));
         ActionRow(col,"NeverSink release and licence   ↗",()=>Visit("https://github.com/NeverSinkDev/NeverSink-Filter-for-PoE2/releases/tag/1.0.0"));
         Label(right,"LOCAL ITEM FILTER",0);
-        Add(right,Tile(Txt(Loot.Name(mode,sound,p.FocusLoot),16,Gold,true)));
-        if(followPreview)ActionRow(right,p.FocusLoot?"Focus on    /    Restore standard":"Standard    /    Enable focus",()=>{p.FocusLoot=!p.FocusLoot;filterStatus="";Save();RefreshBook();});
-        Add(right,Txt(p.FocusLoot?"Hide plain normal and magic off-build weapon classes without quality or sockets "+(mode==0?"in areas 15–64.":"in maps, plus single Wisdom scrolls and Transmutation orbs.")+" Earlier NeverSink rules still win.":"Standard uses the new NeverSink preset with build highlights. Focus hides a few more off-build drops.",12,Dim,false,7));
+        Add(right,Tile(Txt(Loot.Name(mode,sound,p.FocusLoot,p.TightLoot),16,Gold,true)));
+        if(followPreview){
+            var choices=Row();
+            foreach(string choice in new[]{"Standard","Focus","Tight"}){
+                string option=choice;
+                bool selected=Loot.Style(p)==choice;
+                Add(choices,Btn(option,()=>{
+                    p.FocusLoot=option=="Focus";p.TightLoot=option=="Tight";
+                    filterStatus="";Save();RefreshBook();
+                },85,selected?Gold:Card,selected?Ink:White),choice=="Standard"?0:6);
+            }
+            Add(right,choices,8);
+        }
+        Add(right,Txt(p.TightLoot?(mode==0?"Strict hides plain off-build weapons from area 15, plain armour from 21 and low-value singles and off-build rare weapons from 36.":"Very Strict with exact build highlights. Hides ordinary off-build weapons, plain gear and single Wisdom, Transmutation and Augmentation drops.")+" Earlier NeverSink priorities still win.":p.FocusLoot?"Hides plain normal and magic off-build weapons and some single supplies in maps.":"Original build highlights with more levelling and crafting options.",12,Dim,false,7));
         if(!followPreview){ActionRow(right,"Return to live preset",()=>PreviewStage(stage));return;}
         ActionRow(right,sound?"Extra weapon alert    /    On":"Extra weapon alert    /    Off",()=>{sound=!sound;filterStatus="";RefreshBook();});
         Add(right,Txt("NeverSink's own alerts stay active.",12,Dim,false,6));
-        ActionRow(right,"Install this preset",()=>{try{filterStatus=Loot.Install(mode,sound,p.FocusLoot);}catch(Exception e){filterStatus=e.Message;}RefreshBook();},Gold,Ink);
-        ActionRow(right,"Install preset + 10 native plans",()=>{try{int count=Plan.Install();filterStatus=count+" of 10 plans ready. Filter: "+Loot.Install(mode,sound,p.FocusLoot);}catch(Exception e){filterStatus=e.Message;}RefreshBook();});
+        ActionRow(right,"Install this preset",()=>{try{filterStatus=Loot.Install(mode,sound,p.FocusLoot,p.TightLoot);}catch(Exception e){filterStatus=e.Message;}RefreshBook();},Gold,Ink);
+        ActionRow(right,"Install preset + 10 native plans",()=>{try{int count=Plan.Install();filterStatus=count+" of 10 plans ready. Filter: "+Loot.Install(mode,sound,p.FocusLoot,p.TightLoot);}catch(Exception e){filterStatus=e.Message;}RefreshBook();});
         ActionRow(right,"Open item filter folder",()=>{try{if(Directory.Exists(Loot.Folder))Process.Start("explorer.exe","\""+Loot.Folder+"\"");else filterStatus="Install a preset first.";}catch{filterStatus=Loot.Folder;}RefreshBook();});
         if(filterStatus!="")Add(right,Txt(filterStatus,13,Mint,true,9));
         Label(right,"ENABLE IN POE 2");

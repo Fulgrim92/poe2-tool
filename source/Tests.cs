@@ -42,6 +42,7 @@ public class Tests {
         Expect(Verdict.Check(staff,0,2).Text=="Wait for level 14","req");
         Expect(Verdict.Check(staff,0,16).Score==59,"fire gate");
         string boots="Item Class: Boots\nRarity: Magic\nSwift Sandals\n--------\n10% increased Movement Speed\n+17% to Cold Resistance";
+        Overlay.TestPriceShortcut(Expect,boots);
         Expect(Verdict.Check(boots,0,6).Score==57,"boots");
         Expect(!Verdict.Check("Unrelated clipboard contents",0,10).Valid,"non item");
         Expect(!Verdict.Check(staff.Replace("Staves","Bows"),0,10).Valid,"bow");

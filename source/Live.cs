@@ -21,7 +21,7 @@ public class Frame {
     public double Ratio;
     public Alignment Fit;
     public List<Spot> Detected;
-    public string TreeMessage;
+    public string TreeMessage,Notice;
     public Dictionary<string,Spot> Nodes=new Dictionary<string,Spot>();
     public string Error;
     public Menu Panel;
@@ -169,6 +169,7 @@ public partial class GuideLayer:Window {
     }
     public void Draw(Frame f,int stage,double dpi){
         Surface.Children.Clear();
+        if(f.Notice!=null){TreeHint(f.Notice,new Rect(5,5,f.Width/dpi-10,f.Height/dpi-10),new List<Rect>());return;}
         if(f.Panel!=null){DrawMenu(f,stage,dpi);return;}
         DrawTreeOverlay(f,dpi);
     }
@@ -207,6 +208,17 @@ public class Follow {
     public void Reset(bool keepReference=false){revision++;Dismiss();visit.Best=null;if(!keepReference)panel.Data.Best=null;State="Ctrl + Alt + I   /   Inspect once";}
     public void Stop(){closed=true;Reset();if(layer!=null)layer.Close();if(strip!=null)strip.Close();}
     void Set(string state){if(State!=state){State=state;if(Changed!=null)Changed();}}
+    internal void NotifyPrice(IntPtr game,string message){
+        if(closed||busy||game!=Scanner.GetForegroundWindow())return;
+        var f=Scanner.Client(game);if(f==null)return;
+        Dismiss();
+        try{
+            f.Notice=message;
+            if(layer==null)layer=new GuideLayer();
+            layer.Place(f,p.Stage);snapshot=f;
+            deadline=DateTime.UtcNow.AddSeconds(4);expiry.Start();
+        }catch{Dismiss();}
+    }
     public async void Inspect(string requested=null,bool explicitTree=false){
         if(closed||busy)return;
         Dismiss();

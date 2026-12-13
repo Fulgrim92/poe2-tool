@@ -127,6 +127,14 @@ public partial class Overlay {
             [FieldOffset(8)]public KeyInput Keyboard;
         }
         static Input Stroke(ushort key,bool up){return new Input{Type=1,Keyboard=new KeyInput{Key=key,Flags=up?2u:0}};}
+        internal static bool CopyHoveredOnce(IntPtr game){
+            // Preserve the user's held modifiers. PoE can include advanced rolls with Alt.
+            if(game==IntPtr.Zero||Down(67)||Down(16)||Down(91)||Down(92))return false;
+            var inputs=Down(17)?new[]{Stroke(67,false),Stroke(67,true)}:
+                new[]{Stroke(17,false),Stroke(67,false),Stroke(67,true),Stroke(17,true)};
+            if(Scanner.GetForegroundWindow()!=game)return false;
+            return SendInput((uint)inputs.Length,inputs,Marshal.SizeOf(typeof(Input)))==inputs.Length;
+        }
         static bool PasteOnce(IntPtr game){
             if(game==IntPtr.Zero||Scanner.GetForegroundWindow()!=game||!Scanner.IsGame(game)||Down(17)||Down(18)||Down(16)||Down(91)||Down(92)||Down(86))return false;
             var inputs=new[]{Stroke(17,false),Stroke(86,false),Stroke(86,true),Stroke(17,true)};

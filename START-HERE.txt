@@ -1,11 +1,11 @@
-EMBER GUIDE 6.2.0   /   WINDOWS x64
+EMBER GUIDE 6.2.1   /   WINDOWS x64
 Caliath's Ember Fusillade + Firestorm Stormweaver
 Windows 10 or 11 x64, .NET Framework 4.8, English game text
 
 ONE FILE    /    START HERE
 
 1. Close any previous version using Exit on the left bar. Run the new
-   EmberGuide-6.2.0.exe. It is unsigned. No installer is required.
+   EmberGuide-6.2.1.exe. It is unsigned. No installer is required.
    All ten build plans, detection geometry, item filter templates,
    trade search logic and guide screens are embedded in this EXE.
    Optional tools, game files and online artwork remain separate.
@@ -34,8 +34,12 @@ ONE FILE    /    START HERE
    Focus must remain in PoE 2. Field focus cannot be verified. If the
    cursor is elsewhere, press Esc and start again. A normal Inspect
    offers copy only. Shop and Tools also offer manual copy and paste.
-5. For a price check, hover gear or currency, press Ctrl + C, then
-   Ctrl + Alt + V. Click Price check or Currency listings. To compare
+5. Hover an English item in PoE 2 and press Ctrl + Alt + D. One item
+   copy replaces your clipboard. A supported gear, named unique or
+   currency match opens comparable listings in your default browser.
+   Prices are asking prices. A search without recognised stats may
+   match a whole category. If unavailable, use Ctrl + C, then
+   Ctrl + Alt + V and click Price check or Currency listings. To compare
    upgrades, pin the item you currently wear in each relevant slot.
    Press Ctrl + Alt + U or Shift-click Shop. Set the exact league name
    and optional whole Exalted Orb budget and click Apply. The initial
@@ -134,7 +138,7 @@ Focus the game. READY means the game window is recognised. CASTING
 means the chosen button was detected. Opening the full guide or running
 an inspection temporarily pauses the meter.
 
-The new Campaign filter uses Semi-Strict. Mapping uses Strict. Press
+Tight uses Strict for the campaign and Very Strict for maps. Press
 Ctrl + Alt + F, choose Install this preset and select the new filename
 under Options > Game > Item Filter. Existing filters remain available.
 
@@ -211,7 +215,7 @@ on the small panel exits the entire app. Right-click the bar or the single
 icon to see all options. You can set the size from 80 to 130 percent and
 adjust the gap from the edge. Bar preferences are saved per local profile.
 
-Ctrl + Alt + D switches between the bar and single icon.
+Ctrl + Alt + K switches between the bar and single icon.
 Ctrl + Alt + H hides the bar and guide while keeping Ember Aura available.
 If a shortcut is unavailable, restore Ember Guide from the Windows taskbar.
 The bar stays clickable when the side panel is locked. To check a vendor
@@ -229,8 +233,8 @@ FIRST RUN
    Check the resulting act and level, especially with several characters.
    Use ? to locate the log, set your level or create a separate profile.
    Set your current stage with the arrows in the compact guide.
-3. Open Loot filter with Ctrl + Alt + F. Select Focus if you prefer less
-   clutter. Choose Install preset + 10 native plans. Existing files are
+3. Open Loot filter with Ctrl + Alt + F. Select Tight for fewer drops.
+   Choose Install preset + 10 native plans. Existing files are
    preserved. A conflicting filename means you should check the old file.
 4. In PoE 2, open the passive tree and choose the matching Ember plan
    from the Build Planner. Select the matching Ember NS preset under
@@ -258,7 +262,8 @@ U    Trade, price checks, sell review and upgrade search
 A    Ember Aura settings and preview
 G    Magnify a single snapshot of the top-left buff row
 F    NeverSink filters and native plan installation
-D    Collapse or expand the bar
+D    Price the item under the cursor in PoE 2 (copies once, opens browser)
+K    Collapse or expand the bar
 M    Compact guide
 L    Lock or unlock the panel for click-through
 H    Hide or show the guide and quick bar
@@ -336,15 +341,18 @@ new vendor or buy something? Clear the comparison. The best checked offer
 expires after 35 seconds without another shop check. Recent tooltip details
 remain in Equipment for up to two minutes.
 
-There are four NeverSink 1.0.0 presets. Campaign uses Semi-Strict through
-area level 64. Energy Shield, Mana Focus and Archmage use Strict for maps.
-Each has standard or Focus visibility and an optional extra weapon alert.
-NeverSink's own alerts and earlier priority rules remain. Focus additionally
-hides plain, unsocketed, zero-quality normal and magic off-build weapons in
-areas 15-64 or 65+ as appropriate. In maps it also targets single Wisdom
-scrolls and Transmutation orbs. This is a conservative reduction in clutter.
-It cannot know hidden affixes or live prices. Return to Standard by installing
-and selecting that preset. Neither file overwrites your own filter.
+The installer now defaults to Tight. Your active in-game filter stays
+unchanged until you install and select the new filename in PoE 2.
+Campaign uses NeverSink Strict through area 64. Energy Shield, Mana
+Focus and Archmage use Very Strict from area 65. Exact build bases take
+priority over custom hides. Earlier NeverSink priority rules still win.
+In campaign areas, plain off-build weapons are trimmed from area 15,
+ordinary armour from 21 and extra caster bases, plain off-build rare
+weapons and single Wisdom scrolls from 36. Maps also suppress single
+Transmutation and Augmentation orbs. Some off-build rare items can
+be valuable. The filter cannot see hidden rolls or current prices.
+Standard and Focus keep the earlier Semi-Strict campaign and Strict
+mapping bases. Choose a different preset and select it in game to revert.
 Use Install this preset or Install preset + 10 native plans inside the EXE.
 
 SCOPE AND PRIVACY
@@ -360,7 +368,8 @@ and X-Mouse Button Control, plus browser links for crafting, trade, Solved
 Exile, FilterBlade and references. No third-party executable is bundled.
 Choose trusted installed files only. No injected code. The optional vendor
 strip sends one paste on a deliberate click after a Ctrl + F request.
-Clicking Search opens the default browser. The URL contains the league
+Ctrl + Alt + D requests one copy in foreground PoE 2 and reads the new
+clipboard text once. That shortcut and Search open the default browser. The URL contains the league
 and selected filters or item name. Do not share links with private details.
 No session cookie, private API or account credentials are used by the app.
 
@@ -382,7 +391,7 @@ These images are processed locally and never saved or uploaded. Selecting
 an icon saves 54 brightness values. Inspect reads the game rectangle once
 on request, including the optional menu key requests above. Keep private
 windows away from the game. Clipboard reads are limited to a requested
-comparison, offer import or pasted build import.
+price check, comparison, offer import or pasted build import.
 
 Off-screen checks used simulated English screens, synthetic icons, test
 profiles and local build data. Live layouts, OCR accuracy, icon availability,
@@ -422,9 +431,10 @@ Build guide
 https://mobalytics.gg/poe-2/profile/stone-shield-jtunq9/builds/87510d85-bad1-4c12-8e3f-fcf644249130
 Endgame reference
 https://pobb.in/X3HMlmA71pA5
-NeverSink PoE 2 Semi-Strict and Strict v1.0.0, MIT, copyright 2026 NeverSink
+NeverSink PoE 2 Semi-Strict, Strict and Very Strict v1.0.0, MIT, copyright 2026 NeverSink
 https://github.com/NeverSinkDev/NeverSink-Filter-for-PoE2/releases/tag/1.0.0
 Originals and licence in source\NeverSink. Regular is archived only.
+Very Strict Git blob d415d93c1c70d22a37df3c21d6da43680cb670b5.
 Strict Git blob 341db53aa60a37ecb0396da897540182d47dd66e. Additional rules are marked
 BEGIN EMBER GUIDE CUSTOM RULES just before section 0900 of each preset.
 This project is independent of NeverSink and FilterBlade.

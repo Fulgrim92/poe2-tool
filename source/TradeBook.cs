@@ -102,7 +102,8 @@ public partial class Overlay {
         });
         Add(right,msg);
         if(!followPreview){ActionRow(right,"Return to live gear",()=>PreviewStage(stage),Gold,Ink);return;}
-        Label(right,"PRICE CHECK    /    COPIED ITEM");
+        Label(right,"PRICE CHECK    /    CTRL + ALT + D");
+        Add(right,Txt("Hover gear or currency in PoE 2. The shortcut replaces your clipboard and opens comparable listings in this league.",12,Dim,false,5));
         var v=Verdict.Check(sample,stage,p.Level);
         var currency=Market.Currency(sample);
         if(currency!=null)ActionRow(right,currency.BaseType+"   ↗",()=>OpenTrade(currency),Gold,Ink);

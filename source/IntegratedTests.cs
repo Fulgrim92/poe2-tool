@@ -91,6 +91,22 @@ public class IntegratedTests {
             expect(!block.Contains("Divine Orb")&&!block.Contains("Gem")&&!block.Contains("Unique")&&block.Contains("StackSize 1")== (i!=0),"currency and gem protection");
             expect(Loot.Install(i,sound,true).StartsWith("Installed")&&Loot.Install(i,sound,true).StartsWith("Already"),"focus preset");
         }
+        expect(Loot.Style(new Progress())=="Tight","stricter default installer selection");
+        foreach(int i in new[]{0,1,2,3})foreach(bool sound in new[]{true,false}){
+            string data=Loot.Make(i,sound,false,true);
+            int start=data.IndexOf(Loot.Start,StringComparison.Ordinal),end=data.IndexOf(Loot.End,StringComparison.Ordinal);
+            string block=data.Substring(start,end-start);
+            string[] hides=block.Split(new[]{"\nHide\n"},StringSplitOptions.None).Skip(1).ToArray();
+            expect(data.Remove(start,end+Loot.End.Length-start)==Loot.Original(i,true),"exact NeverSink source");
+            expect(data.Contains(i==0?"# TYPE:     3-STRICT":"# TYPE:     4-VERY-STRICT"),"one step stricter");
+            expect(block.Contains("MIT License")&&block.Contains("PlayAlertSound")==sound,"Tight licence and alert");
+            expect(block.IndexOf(i<2?"Voltaic Staff":i==2?"Tasalian Focus":"Stoic Sceptre",StringComparison.Ordinal)<block.IndexOf("\nHide\n",StringComparison.Ordinal)&&block.Contains(i<2?"Voltaic Staff":"Siphoning Wand"),"build weapons before hides");
+            expect(hides.Length==5&&hides.All(h=>h.Contains(i==0?"AreaLevel <= 64":"AreaLevel >= 65")),"five scoped hides");
+            expect(hides.Take(4).All(h=>h.Contains("Sockets 0")&&h.Contains("Quality 0")&&h.Contains("Rarity ")&&!h.Contains("Unique")&&!h.Contains("Currency")),"only plain gear");
+            expect(hides.Last().Contains("StackSize 1")&&hides.Last().Contains(i==0?"BaseType == \"Scroll of Wisdom\"\n":"BaseType == \"Scroll of Wisdom\" \"Orb of Transmutation\" \"Orb of Augmentation\"\n"),"exact supply list");
+            expect(i==0?block.Contains("AreaLevel <= 20")&&block.Contains("AreaLevel <= 35"):!block.Contains("Class == \"Rings\"")&&!block.Contains("Caster candidates"),"narrowed levelling highlights");
+            expect(Loot.Install(i,sound,false,true).StartsWith("Installed")&&Loot.Install(i,sound,false,true).StartsWith("Already"),"Tight install and repeat");
+        }
         Loot.Folder=folder;
         var pins=new Dictionary<string,string>();
         var visit=new ShopVisit{Reserve=100};

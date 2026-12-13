@@ -14,9 +14,9 @@ using Microsoft.Win32;
 [assembly: AssemblyTitle("Ember Guide")]
 [assembly: AssemblyDescription("Ember Guide • Stormweaver level route")]
 [assembly: AssemblyProduct("Ember Guide")]
-[assembly: AssemblyVersion("6.2.0.0")]
-[assembly: AssemblyFileVersion("6.2.0.0")]
-[assembly: AssemblyInformationalVersion("6.2.0")]
+[assembly: AssemblyVersion("6.2.1.0")]
+[assembly: AssemblyFileVersion("6.2.1.0")]
+[assembly: AssemblyInformationalVersion("6.2.1")]
 
 namespace Ember {
 internal class ReleaseInfo {

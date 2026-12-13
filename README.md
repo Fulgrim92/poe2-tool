@@ -1,8 +1,8 @@
-# Ember Guide 6.2.0
+# Ember Guide 6.2.1
 
 A Windows overlay for the ten stages of [Caliath’s Ember Fusillade and Firestorm build](https://mobalytics.gg/poe-2/profile/stone-shield-jtunq9/builds/87510d85-bad1-4c12-8e3f-fcf644249130).
 
-**[Download the Windows EXE](https://raw.githubusercontent.com/Fulgrim92/poe2-tool/main/dist/EmberGuide-6.2.0.exe)** · [Instructions](START-HERE.txt) · [Update manifest](update.json)
+**[Download the Windows EXE](https://raw.githubusercontent.com/Fulgrim92/poe2-tool/main/dist/EmberGuide-6.2.1.exe)** · [Instructions](START-HERE.txt) · [Update manifest](update.json)
 
 Windows 10 or 11 x64, .NET Framework 4.8, English game and Windows English OCR. The EXE is unsigned. Exit any older copy from the left bar before opening this one. Your saved settings stay in the same profile directory.
 
@@ -15,6 +15,13 @@ Windows 10 or 11 x64, .NET Framework 4.8, English game and Windows English OCR. 
 
 ![Simulated level 8 passive guidance](docs/passive-guide.png)
 
+## Price check and loot filters
+
+- With PoE 2 in front, hover an English item and press **Ctrl + Alt + D**. This sends one item copy, replaces the clipboard and opens the official trade site in the default browser for supported gear, named uniques and currency. Set the league with **Ctrl + Alt + U** first. Standard is the default. Comparable listings are asking prices. Items without a recognised roll may match a whole category.
+- If the game does not copy, try **Ctrl + C**, then **Ctrl + Alt + V** and click Price check. **Ctrl + Alt + K** now folds or expands the bar.
+- Press **Ctrl + Alt + F** and choose **Tight → Install this preset**. Refresh **Options → Game → Item Filter** in PoE 2 and select the new filename. Existing files are kept. [Standalone Tight filters](dist/EmberGuide-Tight-6.2.1.zip) are also available.
+- Tight uses NeverSink Strict for campaign areas and Very Strict for maps. Exact build bases have priority over custom hides. Fewer ordinary weapons, armour and single low-tier supplies are shown. Some potentially valuable off-build rares can be hidden. Select Focus or Standard for more drops.
+
 ## How progression works
 
 The guide budgets one point for each level above 1, plus checked two-point campaign rewards or your manual bonus total. A readable character level on the tree takes priority for that snapshot. Area levels are excluded. The route preserves earlier campaign paths and advances through campaign stages as needed. It skips disconnected sockets, weapon sets, keystones and ascendancy. A few connections through a single attribute are inferred from the [GGG tree export](https://github.com/grindinggear/poe2-skilltree-export). Check those in the game. Your real unspent points and requirements always take priority.
@@ -22,7 +29,7 @@ The guide budgets one point for each level above 1, plus checked two-point campa
 ## Included in one EXE
 
 - Passive route, skill and gem recommendations, gear comparisons, vendor patterns and the right-mouse Ember meter.
-- Ten build plans and 16 build-specific NeverSink filter variants, installable from the app. See [NeverSink’s licence](source/NeverSink/LICENSE.txt).
+- Ten build plans and 24 build-specific NeverSink filter variants, installable from the app. See [NeverSink’s licence](source/NeverSink/LICENSE.txt).
 - **Ctrl + Alt + B** for the guide, **Ctrl + Alt + U** for trade, **Ctrl + Alt + V** to compare a copied item and **Ctrl + Alt + F** for filters.
 - Optional online icon references, external app launchers and browser searches. Third-party applications are separate. See [design notes](Shadow-Design.md).
 
