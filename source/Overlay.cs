@@ -147,6 +147,7 @@ public partial class Overlay:Window {
     Border InspectButton(double width){return inspectButton=Btn("Inspect",()=>RunKey(10),width,Soft,Mint,"Read one PoE 2 snapshot · Ctrl + Alt + I");}
     void RunKey(int k){
         if(editor!=null)return;
+        if(k==1&&Scanner.IsGame(Scanner.GetForegroundWindow())){InspectTree();return;}
         if(k==15){OpenFromBar(9);return;}
         if(k==14){if(combat!=null)combat.Snapshot();return;}
         if(k==13){barHidden=false;Fold();return;}
@@ -347,7 +348,7 @@ public partial class Overlay:Window {
         var route=LevelRoute.For(p,stage,p.Level,true);
         Add(content,Txt("LEVEL "+p.Level+"    ◆    "+route.Due.Count+" MAIN TREE TARGETS",13,Gold,true,6));
         ActionRow(content,"View highlighted level route",()=>ShowPage(3),Gold,Ink);
-        Add(content,Txt(p.TreeOnP?"Open your tree with P. Inspect again after panning.":"Use Ctrl + Alt + I to inspect or enable P in Settings.",12,Dim,false,6));
+        Add(content,Txt(p.TreeOnP?"Press P for gold rings. Ctrl + Alt + T refreshes them.":"Use Ctrl + Alt + I to inspect or enable P in Settings.",12,Dim,false,6));
         LiveOptions();
         if(!p.Imports.ContainsKey(stage.ToString())){
         bool installed=!testing&&Plan.Installed(stage);

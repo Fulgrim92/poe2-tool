@@ -1,16 +1,16 @@
-# Ember Guide 6.1.0
+# Ember Guide 6.2.0
 
 A Windows overlay for the ten stages of [Caliath’s Ember Fusillade and Firestorm build](https://mobalytics.gg/poe-2/profile/stone-shield-jtunq9/builds/87510d85-bad1-4c12-8e3f-fcf644249130).
 
-**[Download the Windows EXE](https://raw.githubusercontent.com/Fulgrim92/poe2-tool/main/dist/EmberGuide-6.1.0.exe)** · [Instructions](START-HERE.txt) · [Update manifest](update.json)
+**[Download the Windows EXE](https://raw.githubusercontent.com/Fulgrim92/poe2-tool/main/dist/EmberGuide-6.2.0.exe)** · [Instructions](START-HERE.txt) · [Update manifest](update.json)
 
 Windows 10 or 11 x64, .NET Framework 4.8, English game and Windows English OCR. The EXE is unsigned. Exit any older copy from the left bar before opening this one. Your saved settings stay in the same profile directory.
 
 ## Start playing
 
 1. Run the EXE. On first launch choose **Follow level and act from Client.txt**, or enter the level and click **Apply**. Check your act and bonus points, then choose **Play**.
-2. Open the passive tree with **P**. The guide takes one snapshot. Gold numbers mark up to three connected steps. Teal shows the level target. Press **Ctrl + Alt + I** to refresh after panning. **Esc** dismisses the snapshot. Turn P detection off under Settings if desired.
-3. Choose the tree on the left bar to see the full route. The star marks your level target. The in-app checklist is separate from the screenshot. All allocations stay manual.
+2. Press **P** in PoE 2 and hold the view still. The double gold ring marks your next passive. Click through it to allocate the point yourself. Smaller rings mark up to two more connected steps when visible. A teal line leads from a recognised allocated neighbour.
+3. After spending a point, zooming or panning, **click the tree icon on the left bar** or press **Ctrl + Alt + T** with PoE 2 in front. Markers use a single snapshot and expire after ten seconds. They stay at the original screen coordinates until refreshed or dismissed. **Ctrl + Alt + X** clears them. **Shift-click** the tree icon to open the full planner and its separate checklist.
 4. Right-click the bar and choose **Check for updates**. A new version can be saved beside your current EXE. Exit and open the downloaded version yourself.
 
 ![Simulated level 8 passive guidance](docs/passive-guide.png)

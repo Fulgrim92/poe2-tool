@@ -7,42 +7,6 @@ using System.Windows.Media;
 using System.Windows.Input;
 
 namespace Ember {
-public partial class GuideLayer {
-    void DrawLevelCard(Frame f,LevelRoute route,double dpi){
-        var box=new StackPanel();
-        Action<string,Brush,double> line=(label,brush,size)=>box.Children.Add(new TextBlock{
-            Text=label,TextWrapping=TextWrapping.Wrap,FontSize=size,Foreground=brush,
-            FontFamily=new FontFamily(size>16?"Georgia":"Segoe UI"),FontWeight=FontWeights.SemiBold,
-            Margin=new Thickness(0,0,0,4)});
-        line("EMBER    ◆    "+Plan.Stages[route.Stage].ToUpperInvariant()+"    /    LV "+route.Level+"  ·  "+route.Source.ToUpperInvariant(),Cyan,12);
-        line(route.Steps.Count>0?"Next    "+route.Describe(route.Steps[0]):
-            route.Unspent==0?"No points available":route.Budget==0?"First point at level 2":
-            route.VisibleTaken>=route.Budget?"Level target covered":"Check the route",Amber,18);
-        line(route.Hint,Brushes.White,12.5);
-        if(route.Steps.Count>1)line(string.Join("     ›     ",route.Steps.Skip(1).Select((id,i)=>(i+2)+"   "+route.Describe(id))),Amber,13);
-        int target=route.Due.Count;
-        if(route.Order.Count>0){
-            var rail=new Grid{Height=4,Background=ColorOf("#4C4033"),Margin=new Thickness(0,4,0,7)};
-            rail.ColumnDefinitions.Add(new ColumnDefinition{Width=new GridLength(target,GridUnitType.Star)});
-            rail.ColumnDefinitions.Add(new ColumnDefinition{Width=new GridLength(route.Order.Count-target,GridUnitType.Star)});
-            rail.Children.Add(new Border{Background=Cyan});box.Children.Add(rail);
-        }
-        line("Target "+target+" / "+route.Order.Count+"   ·   "+(route.Level-1)+" level + "+route.Bonus+" bonus"+(route.Unspent.HasValue?"   ·   "+route.Unspent+" free":""),Cyan,12);
-        if(route.Later!=null)line("Later    "+route.Describe(route.Later),Muted,12);
-        line("10s snapshot    /    Ctrl + Alt + I to refresh",Muted,11);
-        double width=Math.Min(f.Width/dpi-20,364);
-        var panel=new Border{Width=width,Child=box,BorderBrush=ColorOf("#AC844B"),BorderThickness=new Thickness(1),Background=Shadow,Padding=new Thickness(14,11,14,7)};
-        panel.Measure(new Size(width,600));
-        double w=f.Width/dpi,h=f.Height/dpi,height=panel.DesiredSize.Height;
-        var positions=new[]{new Point(Math.Min(76,w-width-10),h-height-38),new Point(w-width-25,h-height-38),new Point(Math.Min(76,w-width-10),52),new Point(w-width-25,52)};
-        var place=positions.OrderBy(a=>f.Nodes.Sum(k=>{
-            var s=k.Value;double unit=1/(dpi*f.Ratio);
-            var rect=new Rect(a.X-28,a.Y-28,width+56,height+56);
-            return rect.Contains(new Point(s.X*unit,s.Y*unit))?(route.Steps.Contains(k.Key)?200:1):0;
-        })).First();
-        Put(panel,Math.Max(5,place.X),Math.Max(5,place.Y));
-    }
-}
 public partial class Overlay {
     static TextBox SmallNumber(int value,int digits){
         return new TextBox{Text=value.ToString(),Width=54,Height=29,FontSize=14,Background=B(Card),Foreground=B(White),BorderBrush=B(Line),CaretBrush=B(Gold),VerticalContentAlignment=VerticalAlignment.Center,HorizontalContentAlignment=HorizontalAlignment.Center,MaxLength=digits};
@@ -65,7 +29,7 @@ public partial class Overlay {
         Add(content,Txt(p.BonusOverride>=0?"Manual bonus. Include only points used on the main tree.":"Bonus follows checked two-point rewards. Adjust for other rewards and weapon sets.",12,Dim,false,3));
         if(p.BonusOverride>=0)ActionRow(content,"Use checked quest rewards",()=>{p.BonusOverride=-1;Save();Render(true);});
         ActionRow(content,p.TreeOnP?"P   ·   Tree guide on    /    Disable":"P   ·   Enable automatic tree guidance",ToggleTree);
-        Add(content,Txt("P reads one game image per press. Gold numbers mark the next steps. Teal shows your level target. Press Ctrl + Alt + I after panning.",12,Dim,false,6));
+        Add(content,Txt("P highlights your next passive directly in game. After panning or spending a point, click the tree icon or press Ctrl + Alt + T. Shift-click opens the full planner.",12,Dim,false,6));
         ActionRow(content,p.Auto&&!logError?"Following Client.txt   /   Turn off":"Follow level and act from Client.txt",()=>{if(p.Auto&&!logError){p.Auto=p.LogConsent=false;reader=new LogReader();Save();Render(true);}else EnableLog();});
         if(logError)Add(content,Txt("Log missing. Use Locate Client.txt below or enter your level.",12,Gold,false,5));
         var controls=Row();controls.Margin=new Thickness(0,8,0,0);

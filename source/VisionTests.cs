@@ -35,7 +35,7 @@ class VisionTests {
                 if(res==null||Math.Abs(res.Scale-z)>.002||Math.Abs(res.Px(new Site{X=cx})-553)>3||Math.Abs(res.Py(new Site{Y=cy})-315)>3)throw new Exception("Test alignment "+i);
                 if(v.Match(spots,res)==null)throw new Exception("Tracking");
                 if(i==1){
-                    var frame=new Frame{Width=1100,Height=630,Fit=res,Ratio=1};
+                    var frame=new Frame{Width=1100,Height=630,Fit=res,Ratio=1,Detected=spots};
                     foreach(var id in Plan.All[stage].Ids){
                         var spot=v.Hit(res,Vision.ById[id]);
                         if(spot!=null){spot.Gold=Vision.ById[id].Y>-2700;frame.Nodes[id]=spot;}
@@ -46,6 +46,9 @@ class VisionTests {
                     var layer=new GuideLayer();
                     layer.Draw(frame,stage,1);
                     var surface=layer.Surface;
+                    var tags=surface.Children.OfType<System.Windows.Controls.Border>()
+                        .Select(b=>((System.Windows.Controls.TextBlock)b.Child).Text).ToArray();
+                    if(!new[]{"1","2","3"}.All(tags.Contains))throw new Exception("Missing step in simulated cluster: "+string.Join(",",tags));
                     var bg=new System.Windows.Controls.Canvas{Background=new System.Windows.Media.SolidColorBrush(System.Windows.Media.Color.FromRgb(14,22,32))};
                     foreach(var n in Vision.World){
                         double x=a.Px(n),y=a.Py(n);
@@ -56,7 +59,7 @@ class VisionTests {
                         System.Windows.Controls.Canvas.SetLeft(circle,x-radius);System.Windows.Controls.Canvas.SetTop(circle,y-radius);
                         bg.Children.Add(circle);
                     }
-                    var label=new System.Windows.Controls.TextBlock{Text="DETECTION TEST    /    SIMULATED TREE",Foreground=System.Windows.Media.Brushes.White,FontSize=14,Background=bg.Background};
+                    var label=new System.Windows.Controls.TextBlock{Text="SIMULATED TREE    /    LEVEL 8",Foreground=System.Windows.Media.Brushes.White,FontSize=14,Background=bg.Background};
                     System.Windows.Controls.Canvas.SetLeft(label,24);System.Windows.Controls.Canvas.SetTop(label,20);bg.Children.Add(label);
                     var bitmap=new System.Windows.Media.Imaging.RenderTargetBitmap(1100,630,96,96,System.Windows.Media.PixelFormats.Pbgra32);
                     foreach(var c in new[]{bg,surface}){

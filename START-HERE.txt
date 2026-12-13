@@ -1,11 +1,11 @@
-EMBER GUIDE 6.1.0   /   WINDOWS x64
+EMBER GUIDE 6.2.0   /   WINDOWS x64
 Caliath's Ember Fusillade + Firestorm Stormweaver
 Windows 10 or 11 x64, .NET Framework 4.8, English game text
 
 ONE FILE    /    START HERE
 
 1. Close any previous version using Exit on the left bar. Run the new
-   EmberGuide-6.1.0.exe. It is unsigned. No installer is required.
+   EmberGuide-6.2.0.exe. It is unsigned. No installer is required.
    All ten build plans, detection geometry, item filter templates,
    trade search logic and guide screens are embedded in this EXE.
    Optional tools, game files and online artwork remain separate.
@@ -16,9 +16,13 @@ ONE FILE    /    START HERE
    can be enabled separately in Settings or from the bar's menu.
    Each supported key can request one image while PoE 2 is in front.
    Avoid private windows over your game. Use windowed fullscreen.
-3. Press P in game to open Passives. Gold numbers show up to three
-   connected steps when visible. G requests the Skills guide. I checks
-   Inventory if other menu snapshots are on. One read per press. A missed
+3. Press P to open Passives. Hold the view still. Click through the
+   double gold ring to take the next point. After allocating, zooming
+   or panning, click the tree icon or press Ctrl + Alt + T to refresh.
+   Shift-click the icon for the full passive planner. If detection fails,
+   center your last allocated point, zoom out slightly and refresh.
+   With other menu snapshots enabled, G checks Skills. I checks
+   Inventory. One read per press. A missed
    menu or rebinding needs Ctrl + Alt + I while the menu is visible.
    Hover an item and use that same shortcut to highlight recognised
    useful modifiers. For Gemcutting, inspect once when the list is open.
@@ -187,7 +191,7 @@ Online artwork         Action from top to bottom
 
 Firestorm              Build overview
 Act and level          Choose the active build stage
-Potent Incantation     Passive tree and next point
+Potent Incantation     Refresh passive rings or Shift-click for full planner
 Uncut Skill Gem        Skill, support and Spirit recommendations
 Horned Crown           Equipment targets
 Waystone               Campaign checkpoints
@@ -248,7 +252,7 @@ B    Full guide with ten campaign and mapping stages. Escape returns.
 I    Inspect the visible tree, Skills, Gemcutting, vendor or inventory once.
 X    Clear the snapshot and vendor comparison. Use when changing shops.
 S    Skills and links checklist
-T    Passive plan and imports
+T    Refresh passive rings in PoE 2. Outside the game, show native plans.
 V    Compare the item you manually copied with Ctrl + C
 U    Trade, price checks, sell review and upgrade search
 A    Ember Aura settings and preview
@@ -270,11 +274,13 @@ Click-through is disabled when the unlock shortcut cannot register.
 
 PASSIVES
 
-The native planner follows the in-game tree. For a separate recommendation
-hold the view still and inspect once. Rings show the recognised snapshot for
-ten seconds. They do not move after panning. Inspect again if needed.
-Gold is a suggested connected step, teal is new, blue is retained. The app
-can misread highlighted nodes. Verify your actual points and requirements.
+Press P or refresh the tree while PoE 2 is in front. The click-through
+layer shows a double gold ring at your next point and smaller rings for
+up to two more steps. Teal connects a recognised allocated neighbour.
+Only connected visible steps in your level target are suggested.
+Rings expire after ten seconds. They stay fixed while you pan or zoom.
+Refresh with Ctrl + Alt + T or the left-bar tree icon. Ctrl + Alt + X
+clears the layer. Check your points and requirements before allocating.
 The full guide's Passives page has a separate manual route with undo. Start
 from the prior act only if your main passives match it. Confirm one step at
 a time after allocating it in game. The order is inferred from connected

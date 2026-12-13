@@ -50,6 +50,7 @@ public class Tests {
         Expect(Verdict.Check(staff+"\nGain 22% of Damage as Extra Fire Damage",9,97).Score==120,"extra damage");
         ShadowTests.Run(Expect,staff,boots);
         LevelTests.Run(dir,Expect);
+        TreeOverlayTests.Run(Expect);
         TimingTests.Run(Expect);
         IntegratedTests.Run(dir,Expect);
         for(int i=0;i<10;i++)for(int t=0;t<3;t++)win.Screenshot(Path.Combine(dir,"stage"+i+"-"+t+".png"),t,i,new[]{2,16,41,46,54,60,67,77,90,97}[i],staff);

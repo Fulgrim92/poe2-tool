@@ -20,6 +20,8 @@ public class Frame {
     public int X,Y,Width,Height;
     public double Ratio;
     public Alignment Fit;
+    public List<Spot> Detected;
+    public string TreeMessage;
     public Dictionary<string,Spot> Nodes=new Dictionary<string,Spot>();
     public string Error;
     public Menu Panel;
@@ -90,7 +92,7 @@ public class Scanner {
                     g.DrawImage(src,new D.Rectangle(0,0,small.Width,small.Height));
                 }
                 if(vision==null||last!=stage||active!=Plan.All[stage].passives){active=Plan.All[stage].passives;vision=new Vision(stage);last=stage;}
-                var dots=vision.Find(small);
+                var dots=f.Detected=vision.Find(small);
                 f.Fit=vision.Match(dots,null);
                 if(f.Fit!=null)foreach(string id in (f.Route==null?Plan.All[stage].Ids:f.Route.Order.AsEnumerable())){
                     Spot spot=vision.Hit(f.Fit,Vision.ById[id]);
@@ -168,71 +170,7 @@ public partial class GuideLayer:Window {
     public void Draw(Frame f,int stage,double dpi){
         Surface.Children.Clear();
         if(f.Panel!=null){DrawMenu(f,stage,dpi);return;}
-        double unit=1/(f.Ratio*dpi);
-        var route=f.Route;
-        var ids=route==null?Plan.All[stage].Ids.ToArray():route.Order.ToArray();
-        var old=new HashSet<string>(stage==0?new string[0]:Plan.All[stage-1].Ids);
-        var labels=new List<Rect>();
-        var candidates=ids.Where(id=>f.Nodes.ContainsKey(id)).ToList();
-        var best=f.Choice;
-        string next=best==null?null:best.Id;
-        var dim=ColorOf("#85796650");
-        foreach(string id in candidates){
-            var n=Vision.ById[id];var s=f.Nodes[id];
-            foreach(string k in n.Links){
-                if(!f.Nodes.ContainsKey(k)||string.CompareOrdinal(k,id)<=0||route!=null&&(!route.Due.Contains(id)||!route.Due.Contains(k)))continue;
-                var t=f.Nodes[k];
-                if(Math.Sqrt((s.X-t.X)*(s.X-t.X)+(s.Y-t.Y)*(s.Y-t.Y))>9*(s.R+t.R))continue;
-                Surface.Children.Add(new Line{X1=s.X*unit,Y1=s.Y*unit,X2=t.X*unit,Y2=t.Y*unit,Stroke=route!=null?(s.Gold&&t.Gold?Muted:Cyan):old.Contains(k)&&old.Contains(id)?Muted:Cyan,StrokeThickness=2,Opacity=.48,StrokeDashArray=new DoubleCollection{3,3}});
-            }
-        }
-        foreach(string id in candidates){
-            var s=f.Nodes[id];double x=s.X*unit,y=s.Y*unit,r=s.R*unit+4;
-            if(route!=null&&!route.Due.Contains(id)){if(id==route.Later)Ring(x,y,r,dim,1.4);continue;}
-            Ring(x,y,r,Shadow,4.5);Ring(x,y,r,id==next?Amber:(route!=null?s.Gold:old.Contains(id))?Muted:Cyan,2.4);
-            if(id==next)Ring(x,y,r+5,Amber,1.7);
-        }
-        foreach(string id in candidates.OrderByDescending(t=>t==next?5:Vision.ById[t].Rank)){
-            var n=Vision.ById[id];var s=f.Nodes[id];
-            if(route!=null&&!route.Due.Contains(id)||id!=next&&n.Rank<2)continue;
-            string name=(id==next?"★   ":"")+n.Name;
-            var text=new Border{Background=Shadow,CornerRadius=new CornerRadius(5),Padding=new Thickness(7,3,7,3),
-                Child=new TextBlock{Text=name,FontSize=13,FontWeight=FontWeights.SemiBold,Foreground=id==next?Amber:Cyan}};
-            text.Measure(new Size(450,45));
-            if(labels.Count>=9)break;
-            double span=s.R*unit+13,tw=text.DesiredSize.Width,th=text.DesiredSize.Height;
-            foreach(double dx in new[]{span,-span-tw}){
-                double x=s.X*unit+dx,y=s.Y*unit-th/2;
-                var rect=new Rect(x,y,tw,th);
-                if(labels.Any(r=>r.IntersectsWith(rect))||x<0||y<0||rect.Right>f.Width/dpi||rect.Bottom>f.Height/dpi)continue;
-                if(candidates.Any(k=>{
-                    if(k==id)return false;
-                    var target=f.Nodes[k];double rr=target.R*unit+6;
-                    return rect.IntersectsWith(new Rect(target.X*unit-rr,target.Y*unit-rr,2*rr,2*rr));
-                }))continue;
-                labels.Add(rect);Put(text,x,y);break;
-            }
-        }
-        var steps=route!=null?route.Steps:ShadowRoute.Steps(f,stage);
-        for(int i=0;i<steps.Count;i++){
-            var s=f.Nodes[steps[i]];double x=s.X*unit,y=s.Y*unit;
-            if(i>0){
-                var last=f.Nodes[steps[i-1]];
-                Put(new Line{X1=last.X*unit,Y1=last.Y*unit,X2=x,Y2=y,Stroke=Amber,StrokeThickness=2,Opacity=.85,StrokeDashArray=new DoubleCollection{3,3}},0,0);
-                Ring(x,y,s.R*unit+7,Amber,1.3);
-            }
-            double d=s.R*unit*.76+6;
-            Put(new Border{Background=i==0?Amber:Shadow,BorderBrush=Amber,BorderThickness=new Thickness(1.5),Width=23,Height=23,CornerRadius=new CornerRadius(12),
-                Child=new TextBlock{Text=(i+1).ToString(),Foreground=i==0?Shadow:Amber,HorizontalAlignment=HorizontalAlignment.Center,VerticalAlignment=VerticalAlignment.Center,FontSize=14,FontWeight=FontWeights.Bold}},x-d-11,y-d-11);
-        }
-        if(route!=null){DrawLevelCard(f,route,dpi);return;}
-        var badge=new StackPanel();
-        badge.Children.Add(new TextBlock{Text="EMBER    /    "+Plan.Stages[stage].ToUpperInvariant()+"    •    "+candidates.Count+" VISIBLE  ·  5s SNAPSHOT",Foreground=Cyan,FontSize=13,FontWeight=FontWeights.Bold});
-        var nextRow=new DockPanel();if(best!=null){var symbol=Overlay.Icon("Passive-"+best.Id,28);symbol.Margin=new Thickness(0,3,8,0);DockPanel.SetDock(symbol,Dock.Left);nextRow.Children.Add(symbol);}
-        badge.Children.Add(nextRow);nextRow.Children.Add(new TextBlock{Text=best==null?"Pan to the last allocated node":"★  NEXT    /    "+best.Name,Foreground=Amber,FontSize=16,FontWeight=FontWeights.SemiBold,Margin=new Thickness(0,4,0,0)});
-        badge.Children.Add(new TextBlock{Text=best==null?"No clear next connection in view.":best.Why,Foreground=Brushes.White,FontSize=12,TextWrapping=TextWrapping.Wrap,MaxWidth=340,Margin=new Thickness(0,4,0,0)});
-        if(steps.Count>1)badge.Children.Add(new TextBlock{Text=string.Join("    ›    ",steps.Skip(1).Select((id,n)=>(n+2)+"   "+Vision.ById[id].Name)),Foreground=Amber,FontSize=13,TextWrapping=TextWrapping.Wrap,MaxWidth=340,Margin=new Thickness(0,5,0,0)});
-        Put(new Border{Background=Shadow,Padding=new Thickness(14,9,14,9),CornerRadius=new CornerRadius(2),BorderThickness=new Thickness(1),BorderBrush=Amber,Child=badge},Math.Max(12,Math.Min(77,f.Width/dpi-390)),f.Height/dpi-156);
+        DrawTreeOverlay(f,dpi);
     }
 }
 public class Follow {
@@ -269,7 +207,7 @@ public class Follow {
     public void Reset(bool keepReference=false){revision++;Dismiss();visit.Best=null;if(!keepReference)panel.Data.Best=null;State="Ctrl + Alt + I   /   Inspect once";}
     public void Stop(){closed=true;Reset();if(layer!=null)layer.Close();if(strip!=null)strip.Close();}
     void Set(string state){if(State!=state){State=state;if(Changed!=null)Changed();}}
-    public async void Inspect(string requested=null){
+    public async void Inspect(string requested=null,bool explicitTree=false){
         if(closed||busy)return;
         Dismiss();
         var game=Scanner.GetForegroundWindow();
@@ -294,7 +232,11 @@ public class Follow {
                 var target=Market.Targets(stage,p.Level,p.MarketBudget,panel.Pins).FirstOrDefault();
                 f.Panel=new Menu{Kind="Inventory",Hint=(target==null?"Check equipped gear":target.Slot+"    ·    "+target.Criteria)+"\nHover and press Ctrl + Alt + I to compare. Ctrl + C then Ctrl + Alt + V to pin."};
             }
-            if(!MenuKeys.Matches(requested,f)){Set("Menu unclear. Ctrl + Alt + I to inspect.");return;}
+            if(!MenuKeys.Matches(requested,f)){
+                if(!explicitTree){Set("Menu unclear. Ctrl + Alt + I to inspect.");return;}
+                f.TreeMessage=f.Error??"Open Passives with P and center your last allocated point.";
+                f.Panel=null;
+            }
             if(f.Panel!=null){
                 if(f.Panel.Kind=="Vendor"||f.Panel.Inventory){
                     if(DateTime.UtcNow>visitEnd)visit.Best=null;
@@ -316,7 +258,10 @@ public class Follow {
             }else{
                 visit.Best=null;
                 if(f.Fit==null||f.Fit.Votes<10||f.Nodes.Count<2){
-                    if(f.TreeTitle&&requested=="Tree")f.Nodes.Clear();
+                    if((f.TreeTitle||explicitTree)&&requested=="Tree"){
+                        f.Nodes.Clear();
+                        if(f.TreeMessage==null)f.TreeMessage="Zoom out slightly and center your last allocated point.";
+                    }
                     else{
                         Set(f.Error??(NoText?"English OCR unavailable. Use guide tabs.":"Unclear view. Reposition and inspect again."));return;
                     }
@@ -329,6 +274,7 @@ public class Follow {
                 f.Choice=f.Route.PickVisible(f);
             }
             if(layer==null)layer=new GuideLayer();
+            if(f.Panel==null&&f.TreeMessage==null)panel.ClearForTree();
             layer.Place(f,stage);
             snapshot=new Frame{Game=f.Game,X=f.X,Y=f.Y,Width=f.Width,Height=f.Height};
             deadline=DateTime.UtcNow.AddSeconds(f.Panel==null?10:5);expiry.Start();

@@ -71,7 +71,21 @@ public partial class Overlay {
             barHidden=true;BarOnly();
         }
     }
+    internal void ClearForTree(){
+        if(!PlannerOpen&&PanelShown)BarOnly();
+    }
+    void InspectTree(){
+        pendingMenu=null;
+        if(PlannerOpen){BarOnly();return;}
+        if(follow!=null)follow.Inspect("Tree",true);
+    }
+    internal static int BarTarget(int id,bool shift){
+        if(id==3&&!shift)return 89;
+        if(id==12&&shift)return 9;
+        return id;
+    }
     void OpenFromBar(int target){
+        if(target==89){InspectTree();return;}
         if(target==90){Fold();return;}
         if(target==91){RunKey(10);return;}
         if(target==92){AllVisibility();return;}
@@ -108,7 +122,7 @@ public partial class Overlay {
         const double thickness=44;
         bool vertical {get{return !host.p.BarAtTop;}}
         public Rect ClientArea {get;private set;}
-        static readonly string[] labels={"Build overview","Skill gems","Equipment","Passives","Path of Building","Campaign","Tools","Loot filter","Ember Aura","Trade & upgrades"};
+        static readonly string[] labels={"Build overview","Skill gems","Equipment","Full passive planner","Path of Building","Campaign","Tools","Loot filter","Ember Aura","Trade & upgrades"};
         public QuickBar(Overlay owner){
             host=owner;
             WindowStyle=WindowStyle.None;AllowsTransparency=true;ResizeMode=ResizeMode.NoResize;ShowInTaskbar=false;
@@ -169,7 +183,10 @@ public partial class Overlay {
                 e.Handled=true;if(!button.IsMouseCaptured)return;
                 button.ReleaseMouseCapture();
                 if(!button.IsMouseOver)return;
-                if(id==99)Menu();else if(id==12&&(Keyboard.Modifiers&ModifierKeys.Shift)!=0)host.OpenFromBar(9);else if(id==8&&(Keyboard.Modifiers&ModifierKeys.Shift)!=0)host.RunKey(14);else host.OpenFromBar(id);
+                bool shift=(Keyboard.Modifiers&ModifierKeys.Shift)!=0;
+                if(id==99)Menu();
+                else if(id==8&&shift)host.RunKey(14);
+                else host.OpenFromBar(BarTarget(id,shift));
             };
             return tip;
         }
@@ -222,7 +239,7 @@ public partial class Overlay {
                 act.MouseEnter+=delegate{act.Background=Paint("#303341");};act.MouseLeave+=delegate{act.Background=Brushes.Transparent;};
                 Bind(act,"Choose stage  ·  "+Plan.Stages[host.stage],Coach.Now(host.stage,p.Level)+"\n"+p.Tip(),14);Add(line,act);
                 Add(line,Divider());
-                Add(line,Orb(3,"Passive tree","Level target and checklist. P for the in-game guide. Right-click for native plans.","#86F2C2",current==3||current==11));
+                Add(line,Orb(3,"Highlight next passive","Open P in PoE 2, then click to refresh the gold rings. Shift-click for the full passive planner.","#86F2C2",current==3||current==11));
                 Add(line,Orb(1,"Skill gems","Choose a Skill, Support or Spirit gem.","#8EDCFF",current==1||current==10));
                 Add(line,Orb(2,"Equipment","Compare guide rolls with your latest item.","#F2C186",current==2));
                 Add(line,Orb(5,"Campaign",p.Tip(),"#F2DC93",current==5));
@@ -270,7 +287,7 @@ public partial class Overlay {
             for(int i=0;i<labels.Length;i++){int j=i;Entry(m,labels[j],()=>host.OpenFromBar(j),j==0?"Ctrl+Alt+B":j==7?"Ctrl+Alt+F":j==8?"Ctrl+Alt+A":j==9?"Ctrl+Alt+U":"");}
             m.Items.Add(new Separator());
             Entry(m,"Skills checklist",()=>host.OpenFromBar(10),"Ctrl+Alt+S");
-            Entry(m,"Native plans",()=>host.OpenFromBar(11),"Ctrl+Alt+T");
+            Entry(m,"Native plans",()=>host.OpenFromBar(11));
             Entry(m,"PoB import and MultiTool",()=>host.OpenFromBar(16));
             Entry(m,"Shop",()=>host.OpenFromBar(12));
             Entry(m,"Compare copied item",()=>host.OpenFromBar(94),"Ctrl+Alt+V");
