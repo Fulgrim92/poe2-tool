@@ -38,7 +38,7 @@ internal static class ShadowTests {
         foreach(var text in new[]{"Disenchant Items","Gamble","Buyback"}){
             lines[0].Text=text;expect(!classify().ShopSearch,"exclude "+text);
         }
-        lines.RemoveAt(0);expect(classify()==null,"inventory cannot enable paste");
+        lines.RemoveAt(0);expect(classify()==null,"inventory cannot enable vendor search");
         var pins=new Dictionary<string,string>();
         for(int s=0;s<10;s++){
             var items=Market.Targets(s,100,15,pins);expect(items.Count>0,"targets "+s);

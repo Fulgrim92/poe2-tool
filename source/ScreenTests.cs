@@ -85,7 +85,7 @@ public class ScreenTests {
                 var layer=new GuideLayer();layer.Draw(f,1,1);
                 var c=layer.Surface;
                 if(i==0){
-                    var strip=Overlay.VendorBody(1,18,true,x=>{},()=>{});strip.Width=355;
+                    var strip=Overlay.VendorBody(1,18,x=>{},()=>{});strip.Width=355;
                     System.Windows.Controls.Canvas.SetLeft(strip,572);System.Windows.Controls.Canvas.SetTop(strip,113);
                     c.Children.Add(strip);
                 }

@@ -292,7 +292,7 @@ public class Follow {
             deadline=DateTime.UtcNow.AddSeconds(f.Panel==null?10:5);expiry.Start();
             if(f.Panel!=null&&f.Panel.ShopSearch){
                 if(strip==null)strip=new Overlay.SearchStrip();
-                strip.Present(f,stage,requested=="Vendor",()=>!closed&&token==revision&&snapshot!=null&&DateTime.UtcNow<deadline&&SameWindow(f)&&!panel.PlannerOpen,()=>{Dismiss();Set("Ctrl + Alt + I   /   Inspect once");});
+                strip.Present(f,stage,()=>!closed&&token==revision&&snapshot!=null&&DateTime.UtcNow<deadline&&SameWindow(f)&&!panel.PlannerOpen,()=>{Dismiss();Set("Ctrl + Alt + I   /   Inspect once");});
             }
             Set(f.Panel==null?"Tree   /   Level "+f.Route.Level+"   ·   10s":f.Panel.Kind+"   /   Snapshot · 5s");
         }catch{Reset();Set("Inspection failed. Try the native planner.");}

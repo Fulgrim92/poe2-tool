@@ -84,7 +84,7 @@ public partial class Overlay {
         Helpers(col);
         Label(right,"SHADOW GUIDE",0);
         ActionRow(right,p.ShadowMenus?"Disable menu snapshots":"Enable menu snapshots",ToggleShadow,Gold,Ink);
-        Add(right,Txt("P for passives, G for skills and I for inventory. Each key requests one screen read. Enter pauses or resumes reading for chat. Esc resets it. Ctrl + F checks for a shop and offers one paste per click. Esc dismisses.",12,Dim,false,7));
+        Add(right,Txt("P for passives, G for skills and I for inventory. Each key requests one screen read. Enter pauses or resumes reading for chat. Esc resets it. Ctrl + F shows vendor searches. Click to copy, then paste with Ctrl + V. Esc dismisses.",12,Dim,false,7));
         ActionRow(right,"Trade & upgrades   /   Ctrl + Alt + U",()=>OpenPage(9));
         Label(right,"QUICK ACCESS");
         ActionRow(right,"Check copied item   /   Ctrl + Alt + V",()=>{returnToBar=false;TogglePlanner();Check();});

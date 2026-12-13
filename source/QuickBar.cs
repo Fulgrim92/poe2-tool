@@ -246,7 +246,7 @@ public partial class Overlay {
                 Add(line,Orb(4,"Path of Building","Tree variants, build notes and saved stats.","#D5B8FF",current==4||current==16));
                 Add(line,Divider());
                 Add(line,Orb(91,"Inspect once  ·  Ctrl + Alt + I",host.Inspecting?"Snapshot active. Use Clear in the bar menu.":host.follow!=null&&host.follow.State!="Ctrl + Alt + I   /   Inspect once"?host.follow.State:"One game snapshot. Close the full guide and focus PoE 2 first.","#82FAF2",host.Inspecting));
-                Add(line,Orb(12,"Shop    ·    Shift-click for Trade","Ctrl + Alt + D prices the hovered item. Ctrl + Alt + V compares copied gear. Ctrl + Alt + U opens upgrades.","#FFCC61",current==12||current==9));
+                Add(line,Orb(12,"Shop    ·    Shift-click for Trade","Copy with Ctrl + C, then Ctrl + Alt + D for prices. Ctrl + Alt + V compares copied gear. Ctrl + Alt + U opens upgrades.","#FFCC61",current==12||current==9));
                 Add(line,Orb(7,"Loot filter  ·  Ctrl + Alt + F",Loot.Names[Loot.Mode(host.stage)]+"  /  "+Loot.Style(p)+"  ·  Install filter and native plans.","#AAC4FF",current==7));
                 Add(line,Orb(8,"Ember Aura  ·  "+Combat.Status(p),"Ctrl + Alt + A for the meter. Shift-click or Ctrl + Alt + G to magnify the top-left buffs once.","#FF7735",current==8||p.AuraEnabled));
                 Add(line,Divider());
